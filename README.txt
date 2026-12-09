@@ -44,3 +44,11 @@ EXPECTED JSON SHAPE
     }
   ]
 }
+
+UPDATE EXISTING GITHUB PAGES APP
+1. Unzip the updated package.
+2. Open your GitHub repository in a browser.
+3. Choose Add file > Upload files.
+4. Upload/replace all files from the unzipped folder, including app.js, index.html, styles.css, sw.js, manifest.json and icons.
+5. Commit the changes to the main branch.
+6. Wait a minute, then close and reopen the installed app. The service worker cache version has been updated to v2.
