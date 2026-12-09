@@ -1,55 +1,27 @@
-MY VEGAN KITCHEN — VERSION 4.2
+MY VEGAN KITCHEN — VERSION 4.5 PATCH
 
 WHAT'S NEW
-- Already In kitchen inventory with quantities and measurements.
-- Shopping list automatically subtracts matching stock.
-- Add bought lets you record the actual quantity or pack size purchased.
-- Mark cooked deducts the planned recipe quantities from stock once.
-- Surplus remains in Already In. Example: buy 400g mushrooms, cook a meal using 200g, and 200g remains.
-- Inventory suggests saved recipes that use ingredients you have.
-- Find recipes with AI and Search online buttons use your current inventory as the starting point.
-- Online recipe source links are retained when sourceUrl is included in imported JSON.
-- Weekly menu prompt now includes the current Already In inventory quantities and saved recipe titles, with guidance to use stock naturally while protecting variety.
-- Weekly menus are created in this ChatGPT conversation and imported manually. The app no longer depends on the Sunday GitHub automation.
+- Removed the Discover tab and its separate search/create tools to simplify the app.
+- The This week page now has one clear button: Generate weekly meal prompt.
+- The prompt button opens a small customisation form. Choose 3–7 meals, servings, preferred cooking time, recipe mix, and optional weekly notes.
+- The generated prompt includes the current Already In stock quantities and the existing cookbook titles.
+- The prompt asks ChatGPT to create mostly fresh recipes (online discoveries and/or original recipes), avoid repeating the built-in cookbook, and return import-ready JSON.
+- The existing import flow remains. After importing, the app automatically calculates the shopping list and deducts stock already in Already In.
+- My Recipes and the built-in cookbook remain available as backup/replacement meals.
+- Existing recipes, favourites, weekly plan and inventory remain in the same localStorage key. Do not clear browser/app data.
 
-UPDATING YOUR EXISTING APP
-1. Keep the same GitHub repository and upload the contents of this folder to its root (the same place as index.html).
-2. Choose to replace/overwrite the existing files when GitHub asks.
-3. Do NOT delete browser data, clear Chrome site storage, or uninstall/reset the app. Existing recipes and weekly data are kept under the same localStorage key: myVeganKitchen_v1.
-4. The service worker cache is updated to v4 so the new app files replace the old cached version.
-5. If the old GitHub Actions Sunday workflow is still in your repository, delete .github/workflows/weekly-menu.yml to stop that unused automation. The app itself no longer uses it.
-6. Open the installed app while online. If it still shows the old version, fully close it and reopen it once more.
-
-WEEKLY MENUS FROM CHATGPT
-- In This week, tap Create weekly menu prompt using my stock. The prompt includes current Already In quantities and saved recipe titles.
-- Paste the prompt into this ChatGPT conversation. We can research fresh online recipes and create original AI recipes, then return seven dinners in the app's JSON format.
-- Copy the JSON response, tap Import 7-meal menu from ChatGPT, paste it and tap Save menu to My Vegan Kitchen.
-- The app saves the recipes in My recipes and builds a shopping list.
-
-ALREADY IN / LEFTOVERS
-- Add stock using a name, quantity and unit. Supported common units include g, kg, ml, l, tbsp, tsp, tin, pack and item. Other units can be entered as text.
-- Shopping list quantities are reduced by compatible stock (g/kg, ml/l, tbsp/tsp are converted for comparisons).
-- When you shop, tap Add bought and enter how much you bought in the unit shown.
-- After cooking a meal in This week, tap Mark cooked. The app deducts that recipe's quantities from stock and marks the meal so it cannot be deducted twice.
-- If some ingredients are not recorded in stock, the app warns you and asks before deducting only the amounts it can find.
-- Stock, saved recipes and plans are stored on this device. They are not automatically synced to other devices.
+INSTALL / UPDATE
+1. Extract this ZIP.
+2. Upload the five files in this ZIP to the root of your existing GitHub Pages repository, replacing files with the same names:
+   index.html
+   app.js
+   sw.js
+   recipe-bank.json
+   README.txt
+3. Commit the changes to the main branch.
+4. Open or refresh My Vegan Kitchen. If the old screen remains, fully close and reopen the installed app, or open the website in Chrome and reload it. Do not clear site data.
 
 IMPORTANT
-- Ingredient quantities are parsed from standard recipe lines such as "400g mushrooms", "1 onion", "250ml oat milk", "2 tbsp soy sauce" and "1 tin tomatoes".
-- For best stock calculations, use a quantity and unit at the start of each ingredient line. Ingredients written only as "salt to taste" cannot be automatically measured or deducted.
-
-
-VERSION 4.3 UPDATE
-- Optional best-before/use-by dates on stock entries.
-- Use Soon section lists stock expiring or best-before within the next 7 days, with expired items first.
-- When cooking a planned meal, stock is deducted once and the quantities/batches consumed are recorded.
-- Stock is consumed from the earliest-dated batch first.
-- Replacing an un-cooked meal leaves stock untouched and recalculates the shopping list from the new recipe and current inventory.
-- Replacing a meal already marked cooked keeps its used ingredients deducted (because they have been consumed), marks the replacement as not cooked, and recalculates the shopping list.
-- The weekly shopping list continues to subtract current stock, and Add bought records the amount purchased plus an optional date.
-
-Install by uploading and overwriting index.html, app.js, sw.js and README.txt at the repository root. Do not clear site data; recipes and inventory remain in localStorage.
-
-
-MEGA RECIPE COLLECTION
-The built-in recipe bank now contains 115 complete vegan recipes (including the original starter collection). Most are designed for 15–35 minute weeknight cooking with common UK supermarket ingredients. Built-in recipes are copied into the local cookbook on first load, can be favourited and used in meal replacement, and are protected from accidental deletion.
+- Keep your existing styles.css, manifest.json and icon files in the repository; they are not replaced by this patch.
+- This patch preserves the existing storage key: myVeganKitchen_v1.
+- The weekly prompt is copied to your clipboard where permitted. If clipboard access is blocked, the prompt appears in a text box so you can copy it manually.
