@@ -36,3 +36,10 @@ ALREADY IN / LEFTOVERS
 IMPORTANT
 - Ingredient quantities are parsed from standard recipe lines such as "400g mushrooms", "1 onion", "250ml oat milk", "2 tbsp soy sauce" and "1 tin tomatoes".
 - For best stock calculations, use a quantity and unit at the start of each ingredient line. Ingredients written only as "salt to taste" cannot be automatically measured or deducted.
+
+
+VERSION 4.1 — AI DISCOVERY IMPORT FIX
+- Find recipes with AI now requests four complete recipes in a strict JSON recipes[] format, including two researched online recipes with source URLs and two original recipes.
+- In Already In, use “Import discovered recipes from ChatGPT” to paste the complete JSON response.
+- “Save recipes to My Recipes” stores discoveries in the cookbook only. It does not overwrite or change the weekly plan.
+- Existing localStorage key and user data remain unchanged.
