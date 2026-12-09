@@ -37,3 +37,15 @@ ALREADY IN / LEFTOVERS
 IMPORTANT
 - Ingredient quantities are parsed from standard recipe lines such as "400g mushrooms", "1 onion", "250ml oat milk", "2 tbsp soy sauce" and "1 tin tomatoes".
 - For best stock calculations, use a quantity and unit at the start of each ingredient line. Ingredients written only as "salt to taste" cannot be automatically measured or deducted.
+
+
+VERSION 4.3 UPDATE
+- Optional best-before/use-by dates on stock entries.
+- Use Soon section lists stock expiring or best-before within the next 7 days, with expired items first.
+- When cooking a planned meal, stock is deducted once and the quantities/batches consumed are recorded.
+- Stock is consumed from the earliest-dated batch first.
+- Replacing an un-cooked meal leaves stock untouched and recalculates the shopping list from the new recipe and current inventory.
+- Replacing a meal already marked cooked keeps its used ingredients deducted (because they have been consumed), marks the replacement as not cooked, and recalculates the shopping list.
+- The weekly shopping list continues to subtract current stock, and Add bought records the amount purchased plus an optional date.
+
+Install by uploading and overwriting index.html, app.js, sw.js and README.txt at the repository root. Do not clear site data; recipes and inventory remain in localStorage.
