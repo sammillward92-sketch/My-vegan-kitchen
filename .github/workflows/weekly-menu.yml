@@ -1,0 +1,34 @@
+
+name: Publish weekly vegan menu
+
+on:
+  schedule:
+    - cron: "17 7 * * 0"
+      timezone: "Europe/London"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-menu:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the app
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Choose seven fresh recipes
+        run: python generate_week.py
+
+      - name: Publish the new plan
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add weekly-plan.json recipe-history.json
+          git diff --cached --quiet || git commit -m "Publish weekly vegan menu"
+          git push
