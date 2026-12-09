@@ -1,38 +1,38 @@
-MY VEGAN KITCHEN — VERSION 3 (FREE AUTOMATIC WEEKLY MENU)
+MY VEGAN KITCHEN — VERSION 4
 
 WHAT'S NEW
-- GitHub Actions publishes a new seven-dinner menu every Sunday at 07:17 UK time.
-- The app checks weekly-plan.json whenever it opens and loads a new week automatically.
-- Replace any day with a recipe from your saved cookbook or the built-in recipe bank.
-- Surprise me selects an alternative automatically.
-- The combined shopping list is recalculated after every replacement.
-- Existing saved recipes are preserved using the same localStorage key as Version 2.
-- The service worker is updated to v3 and checks online for fresh files/menu data.
+- Already In kitchen inventory with quantities and measurements.
+- Shopping list automatically subtracts matching stock.
+- Add bought lets you record the actual quantity or pack size purchased.
+- Mark cooked deducts the planned recipe quantities from stock once.
+- Surplus remains in Already In. Example: buy 400g mushrooms, cook a meal using 200g, and 200g remains.
+- Inventory suggests saved recipes that use ingredients you have.
+- Find recipes with AI and Search online buttons use your current inventory as the starting point.
+- Online recipe source links are retained when sourceUrl is included in imported JSON.
+- Weekly menus are now created in the ChatGPT conversation and imported manually. The app no longer depends on the Sunday GitHub automation.
 
-IMPORTANT FREE-SERVICE LIMITATION
-This version does not call a paid AI API. The automatic Sunday schedule rotates through 24 complete, pre-written vegan recipes in recipe-bank.json. It avoids repeating a recipe until the bank has been used. After the pool is exhausted, it starts another rotation. To expand the pool, add more complete recipe objects to recipe-bank.json. New AI-created recipes can still be generated in ChatGPT and imported manually.
+UPDATING YOUR EXISTING APP
+1. Keep the same GitHub repository and upload the contents of this folder to its root (the same place as index.html).
+2. Choose to replace/overwrite the existing files when GitHub asks.
+3. Do NOT delete browser data, clear Chrome site storage, or uninstall/reset the app. Existing recipes and weekly data are kept under the same localStorage key: myVeganKitchen_v1.
+4. The service worker cache is updated to v4 so the new app files replace the old cached version.
+5. If the old GitHub Actions Sunday workflow is still in your repository, delete .github/workflows/weekly-menu.yml to stop that unused automation. The app itself no longer uses it.
+6. Open the installed app while online. If it still shows the old version, fully close it and reopen it once more.
 
-GITHUB SETUP (ONE-TIME)
-1. Open your existing public repository: my-vegan-kitchen.
-2. Upload and replace the files in this folder at the repository root. Keep the .github/workflows/weekly-menu.yml path exactly as shown; on GitHub, enable viewing hidden files if necessary.
-3. Commit the changes to the main branch.
-4. Open the repository's Actions tab. Enable workflows if GitHub asks.
-5. Select "Publish weekly vegan menu" and press Run workflow once to test it immediately.
-6. Wait for the run to finish successfully. It creates weekly-plan.json and recipe-history.json automatically.
-7. Open your installed My Vegan Kitchen app while online. It checks for the new plan and loads it.
+WEEKLY MENUS FROM CHATGPT
+- In This week, tap Copy weekly menu prompt.
+- Paste the prompt into this ChatGPT conversation. We can research fresh online recipes and create original AI recipes, then return seven dinners in the app's JSON format.
+- Copy the JSON response, tap Import weekly plan, paste it and import.
+- The app saves the recipes in My recipes and builds a shopping list.
 
-SCHEDULE
-The workflow is set to Sunday 07:17 in Europe/London. GitHub scheduled workflows can be delayed during busy periods. The app fetches the published plan when opened; it cannot silently refresh while fully closed on Android.
+ALREADY IN / LEFTOVERS
+- Add stock using a name, quantity and unit. Supported common units include g, kg, ml, l, tbsp, tsp, tin, pack and item. Other units can be entered as text.
+- Shopping list quantities are reduced by compatible stock (g/kg, ml/l, tbsp/tsp are converted for comparisons).
+- When you shop, tap Add bought and enter how much you bought in the unit shown.
+- After cooking a meal in This week, tap Mark cooked. The app deducts that recipe's quantities from stock and marks the meal so it cannot be deducted twice.
+- If some ingredients are not recorded in stock, the app warns you and asks before deducting only the amounts it can find.
+- Stock, saved recipes and plans are stored on this device. They are not automatically synced to other devices.
 
-MEAL REPLACEMENT
-On This week, tap Replace beside any day. Choose a recipe from your saved cookbook or the built-in recipe library, or tap Surprise me. The selected recipe is saved to your cookbook and the shopping list recalculates. Your other six days are not changed.
-
-DATA SAFETY
-The app keeps the same localStorage key (myVeganKitchen_v1), so saved recipes and favourites from Version 2 remain. Do not clear Chrome site storage. Weekly plan data is stored separately from your saved cookbook.
-
-FILES
-- index.html, styles.css, app.js, manifest.json, sw.js, icons
-- recipe-bank.json: the free built-in recipe collection
-- generate_week.py: chooses seven recipes and updates the rotation
-- .github/workflows/weekly-menu.yml: Sunday automation
-- weekly-plan.json and recipe-history.json: created by the first workflow run
+IMPORTANT
+- Ingredient quantities are parsed from standard recipe lines such as "400g mushrooms", "1 onion", "250ml oat milk", "2 tbsp soy sauce" and "1 tin tomatoes".
+- For best stock calculations, use a quantity and unit at the start of each ingredient line. Ingredients written only as "salt to taste" cannot be automatically measured or deducted.
