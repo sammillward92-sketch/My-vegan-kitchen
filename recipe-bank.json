@@ -1,6 +1,1909 @@
 {
   "recipes": [
     {
+      "title": "Chilli Crisp Sesame Spaghetti",
+      "servings": 4,
+      "time": "15 minutes",
+      "description": "A fast, punchy noodle supper with garlic, soy and a little chilli heat.",
+      "category": "Noodles",
+      "ingredients": [
+        "350g spaghetti",
+        "2 tbsp soy sauce",
+        "1 tbsp chilli crisp or chilli oil",
+        "1 tbsp sesame oil",
+        "2 garlic cloves, finely grated",
+        "1 tbsp maple syrup",
+        "2 spring onions, sliced",
+        "1 tbsp sesame seeds",
+        "1 lime"
+      ],
+      "steps": [
+        "Cook spaghetti in salted boiling water until tender; reserve a little cooking water.",
+        "Whisk soy sauce, chilli crisp, sesame oil, garlic and maple syrup in a large bowl.",
+        "Add hot drained spaghetti and toss thoroughly, loosening with pasta water.",
+        "Stir through half the spring onions and squeeze over the lime.",
+        "Serve with sesame seeds and remaining spring onions."
+      ],
+      "id": "builtin-chilli-crisp-sesame-spaghetti",
+      "builtIn": true
+    },
+    {
+      "title": "Mediterranean Chickpea and Olive Flatbreads",
+      "servings": 4,
+      "time": "15 minutes",
+      "description": "Warm flatbreads topped with lemony chickpeas, olives and hummus.",
+      "category": "Flatbread",
+      "ingredients": [
+        "4 vegan flatbreads",
+        "1 x 400g tin chickpeas, drained",
+        "80g pitted olives, sliced",
+        "150g hummus",
+        "200g cherry tomatoes, chopped",
+        "1 cucumber, chopped",
+        "1 lemon",
+        "1 tsp dried oregano",
+        "1 tbsp olive oil"
+      ],
+      "steps": [
+        "Warm flatbreads according to the packet.",
+        "Toss chickpeas with olive oil, oregano and lemon zest.",
+        "Mix tomatoes, cucumber, olives and lemon juice.",
+        "Spread each flatbread with hummus.",
+        "Top with chickpeas and chopped salad, then serve."
+      ],
+      "id": "builtin-mediterranean-chickpea-and-olive-flatbreads",
+      "builtIn": true
+    },
+    {
+      "title": "Speedy Miso Mushroom Udon",
+      "servings": 4,
+      "time": "15 minutes",
+      "description": "Chewy noodles with browned mushrooms in a savoury miso broth.",
+      "category": "Noodles",
+      "ingredients": [
+        "600g ready-to-use udon noodles",
+        "300g mushrooms, sliced",
+        "2 spring onions, sliced",
+        "2 garlic cloves, minced",
+        "1 tbsp white miso",
+        "2 tbsp soy sauce",
+        "600ml vegetable stock",
+        "1 tsp sesame oil",
+        "100g spinach"
+      ],
+      "steps": [
+        "Mix the miso with a few tablespoons of warm stock until smooth.",
+        "Heat the sesame oil in a wok and stir-fry the mushrooms for 5 minutes until browned.",
+        "Add garlic and the white parts of the spring onions; cook for 30 seconds.",
+        "Pour in the remaining stock, miso mixture and soy sauce. Simmer for 3 minutes.",
+        "Add udon and spinach; heat until the noodles are hot and the spinach wilts. Finish with spring onion greens."
+      ],
+      "id": "builtin-speedy-miso-mushroom-udon",
+      "builtIn": true
+    },
+    {
+      "title": "Sticky Sesame Edamame Fried Rice",
+      "servings": 4,
+      "time": "15 minutes",
+      "description": "A speedy fried rice with edamame, peas and sesame.",
+      "category": "Rice bowl",
+      "ingredients": [
+        "600g cooked cold rice",
+        "150g frozen edamame",
+        "100g frozen peas",
+        "2 spring onions, sliced",
+        "2 tbsp soy sauce",
+        "1 tbsp sesame oil",
+        "1 tsp maple syrup",
+        "1 garlic clove, minced",
+        "1 tsp sesame seeds"
+      ],
+      "steps": [
+        "Heat sesame oil in a large wok or frying pan.",
+        "Add spring onions and garlic and stir-fry for 30 seconds.",
+        "Add edamame and peas and cook for 3 minutes.",
+        "Add cold rice, soy sauce and maple syrup; stir-fry until piping hot, breaking up clumps.",
+        "Finish with sesame seeds and extra spring onion."
+      ],
+      "id": "builtin-sticky-sesame-edamame-fried-rice",
+      "builtIn": true
+    },
+    {
+      "title": "Warm Pesto Butter Bean and Tomato Toasts",
+      "servings": 4,
+      "time": "15 minutes",
+      "description": "Creamy beans and tomatoes piled onto crisp sourdough.",
+      "category": "Toast",
+      "ingredients": [
+        "1 x 400g tin butter beans, drained",
+        "200g cherry tomatoes, halved",
+        "2 tbsp vegan pesto",
+        "1 tbsp olive oil",
+        "1 garlic clove",
+        "4 thick sourdough slices",
+        "1 tbsp lemon juice",
+        "15g basil"
+      ],
+      "steps": [
+        "Toast sourdough until crisp. Rub each slice lightly with the cut garlic clove.",
+        "Heat olive oil in a frying pan and cook tomatoes for 4 minutes until softened.",
+        "Add butter beans and warm for 3 minutes, gently crushing a few beans.",
+        "Stir through pesto and lemon juice.",
+        "Spoon over toast and finish with basil and black pepper."
+      ],
+      "id": "builtin-warm-pesto-butter-bean-and-tomato-toasts",
+      "builtIn": true
+    },
+    {
+      "title": "15-Minute Coconut Chickpea Curry",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "A gentle, creamy coconut curry made from cupboard staples.",
+      "category": "Curry",
+      "ingredients": [
+        "1 tbsp vegetable oil",
+        "1 onion, diced",
+        "2 tbsp mild curry paste",
+        "1 x 400g tin chickpeas, drained",
+        "1 x 400ml tin coconut milk",
+        "200g spinach",
+        "250g microwave basmati rice",
+        "1 lime"
+      ],
+      "steps": [
+        "Heat oil in a saucepan and cook onion for 4 minutes until soft.",
+        "Stir in curry paste and cook for 1 minute until fragrant.",
+        "Add chickpeas and coconut milk; simmer for 8 minutes.",
+        "Stir through spinach until wilted and squeeze in lime juice.",
+        "Serve with hot basmati rice."
+      ],
+      "id": "builtin-15-minute-coconut-chickpea-curry",
+      "builtIn": true
+    },
+    {
+      "title": "Chickpea and Spinach Coconut Soup",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "A warming coconut broth with chickpeas, spinach and curry spices.",
+      "category": "Soup",
+      "ingredients": [
+        "1 tbsp oil",
+        "1 onion, diced",
+        "2 garlic cloves",
+        "1 tsp curry powder",
+        "1 x 400g tin chickpeas, drained",
+        "400ml coconut milk",
+        "500ml vegetable stock",
+        "100g spinach",
+        "1 lime",
+        "15g coriander"
+      ],
+      "steps": [
+        "Heat oil in a saucepan and cook onion for 4 minutes.",
+        "Add garlic and curry powder and stir for 30 seconds.",
+        "Add chickpeas, coconut milk and stock; simmer for 10 minutes.",
+        "Stir in spinach until wilted.",
+        "Finish with lime juice and coriander; serve with flatbread."
+      ],
+      "id": "builtin-chickpea-and-spinach-coconut-soup",
+      "builtIn": true
+    },
+    {
+      "title": "Coconut Lime Black Bean Rice",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "Creamy coconut rice with black beans, lime and coriander.",
+      "category": "Rice",
+      "ingredients": [
+        "250g basmati rice",
+        "200ml coconut milk",
+        "300ml vegetable stock",
+        "1 x 400g tin black beans, drained",
+        "100g sweetcorn",
+        "1 lime",
+        "15g coriander",
+        "1 tsp ground cumin",
+        "1 spring onion"
+      ],
+      "steps": [
+        "Rinse rice and place in a saucepan with coconut milk, stock and cumin.",
+        "Bring to a boil, cover and simmer gently for 12 minutes.",
+        "Stir in black beans and sweetcorn, cover and rest for 5 minutes.",
+        "Fluff rice and squeeze in lime juice.",
+        "Serve with coriander and sliced spring onion."
+      ],
+      "id": "builtin-coconut-lime-black-bean-rice",
+      "builtIn": true
+    },
+    {
+      "title": "Creamy Broccoli and White Bean Soup",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "A smooth, filling green soup made creamy with cannellini beans.",
+      "category": "Soup",
+      "ingredients": [
+        "1 tbsp olive oil",
+        "1 onion, diced",
+        "1 garlic clove",
+        "500g broccoli, chopped",
+        "1 x 400g tin cannellini beans, drained",
+        "750ml vegetable stock",
+        "100ml oat cream",
+        "1 lemon",
+        "2 tbsp nutritional yeast"
+      ],
+      "steps": [
+        "Heat oil in a saucepan and cook onion for 4 minutes. Add garlic for 30 seconds.",
+        "Add broccoli, beans and stock. Simmer for 10–12 minutes until broccoli is tender.",
+        "Blend until smooth, adding oat cream and nutritional yeast.",
+        "Stir in lemon juice and season generously.",
+        "Serve with black pepper and crusty bread."
+      ],
+      "id": "builtin-creamy-broccoli-and-white-bean-soup",
+      "builtIn": true
+    },
+    {
+      "title": "Creamy Lemon Pea and Spinach Linguine",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "Fresh lemon, sweet peas and spinach in a quick creamy sauce.",
+      "category": "Pasta",
+      "ingredients": [
+        "350g linguine",
+        "150g frozen peas",
+        "100g baby spinach",
+        "150ml oat cream",
+        "1 lemon, zest and juice",
+        "2 garlic cloves, minced",
+        "2 tbsp nutritional yeast",
+        "1 tbsp olive oil",
+        "Salt and black pepper"
+      ],
+      "steps": [
+        "Cook the linguine in salted boiling water according to the packet; add the peas for the final 3 minutes.",
+        "Heat the oil in a large pan and soften the garlic for 30 seconds.",
+        "Pour in the oat cream, lemon zest, lemon juice and nutritional yeast. Warm gently for 2 minutes.",
+        "Add the spinach and stir until wilted, then add the drained pasta and peas.",
+        "Loosen with a little pasta water, season generously and serve."
+      ],
+      "id": "builtin-creamy-lemon-pea-and-spinach-linguine",
+      "builtIn": true
+    },
+    {
+      "title": "Easy Tomato and Chickpea Coconut Stew",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "A comforting tomato-coconut stew with chickpeas and spinach.",
+      "category": "Stew",
+      "ingredients": [
+        "1 tbsp oil",
+        "1 onion, diced",
+        "2 garlic cloves",
+        "1 tsp ground cumin",
+        "1 x 400g tin chopped tomatoes",
+        "1 x 400g tin chickpeas, drained",
+        "200ml coconut milk",
+        "100g spinach",
+        "1 lime",
+        "250g rice"
+      ],
+      "steps": [
+        "Cook rice according to the packet.",
+        "Heat oil in a saucepan and cook onion for 4 minutes; add garlic and cumin.",
+        "Add tomatoes, chickpeas and coconut milk. Simmer for 10 minutes.",
+        "Stir in spinach until wilted and add lime juice.",
+        "Season and serve with rice."
+      ],
+      "id": "builtin-easy-tomato-and-chickpea-coconut-stew",
+      "builtIn": true
+    },
+    {
+      "title": "Ginger Peanut Broccoli Noodles",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "A savoury peanut and ginger sauce with plenty of broccoli.",
+      "category": "Noodles",
+      "ingredients": [
+        "300g noodles",
+        "250g broccoli florets",
+        "3 tbsp peanut butter",
+        "2 tbsp soy sauce",
+        "1 tbsp lime juice",
+        "1 tsp grated ginger",
+        "1 tsp maple syrup",
+        "150ml hot water",
+        "2 spring onions"
+      ],
+      "steps": [
+        "Cook noodles according to the packet. Add broccoli to the same pan for the final 3 minutes; drain.",
+        "Whisk peanut butter, soy sauce, lime, ginger, maple syrup and hot water until smooth.",
+        "Return noodles and broccoli to the pan over low heat.",
+        "Pour over the sauce and toss until everything is coated and hot.",
+        "Serve with sliced spring onions."
+      ],
+      "id": "builtin-ginger-peanut-broccoli-noodles",
+      "builtIn": true
+    },
+    {
+      "title": "Golden Turmeric Chickpea Rice",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "A bright one-pan rice with chickpeas, turmeric and lemon.",
+      "category": "Rice",
+      "ingredients": [
+        "1 tbsp oil",
+        "1 onion, diced",
+        "1 tsp ground turmeric",
+        "1 tsp ground cumin",
+        "250g basmati rice",
+        "1 x 400g tin chickpeas, drained",
+        "500ml vegetable stock",
+        "100g frozen peas",
+        "1 lemon",
+        "15g parsley"
+      ],
+      "steps": [
+        "Rinse rice under cold water and drain.",
+        "Cook onion in oil for 4 minutes; stir in turmeric and cumin.",
+        "Add rice, chickpeas and stock. Bring to a boil, cover and simmer for 12 minutes.",
+        "Add peas for the final 3 minutes if needed; rest covered for 5 minutes.",
+        "Fluff with a fork and finish with lemon juice and parsley."
+      ],
+      "id": "builtin-golden-turmeric-chickpea-rice",
+      "builtIn": true
+    },
+    {
+      "title": "Lemongrass-Style Coconut Noodle Soup",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "A fragrant coconut broth with noodles, mushrooms and greens.",
+      "category": "Noodle soup",
+      "ingredients": [
+        "200g rice noodles",
+        "200g mushrooms, sliced",
+        "1 x 400ml tin coconut milk",
+        "600ml vegetable stock",
+        "1 tbsp soy sauce",
+        "1 tsp grated ginger",
+        "1 garlic clove, minced",
+        "1 lime",
+        "100g pak choi",
+        "2 spring onions"
+      ],
+      "steps": [
+        "Cook rice noodles according to the packet and drain.",
+        "Bring coconut milk and stock to a simmer in a saucepan.",
+        "Add mushrooms, ginger, garlic and soy sauce; simmer for 5 minutes.",
+        "Add pak choi and cook for 2 minutes until just wilted.",
+        "Divide noodles into bowls, ladle over broth and finish with lime and spring onions."
+      ],
+      "id": "builtin-lemongrass-style-coconut-noodle-soup",
+      "builtIn": true
+    },
+    {
+      "title": "Lemony Courgette and White Bean Linguine",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "Silky courgette ribbons, white beans and lemon make a light but filling pasta.",
+      "category": "Pasta",
+      "ingredients": [
+        "350g linguine",
+        "2 courgettes, grated",
+        "1 x 400g tin cannellini beans, drained",
+        "2 garlic cloves, minced",
+        "1 lemon, zest and juice",
+        "2 tbsp olive oil",
+        "100ml oat cream",
+        "15g fresh parsley"
+      ],
+      "steps": [
+        "Cook linguine in salted boiling water until al dente; reserve pasta water.",
+        "Heat oil in a wide pan and cook grated courgette for 5 minutes until soft.",
+        "Add garlic and beans and cook for 2 minutes.",
+        "Stir in oat cream, lemon zest and juice, then add drained linguine.",
+        "Toss with pasta water until glossy; finish with parsley and black pepper."
+      ],
+      "id": "builtin-lemony-courgette-and-white-bean-linguine",
+      "builtIn": true
+    },
+    {
+      "title": "Loaded Nacho Sweetcorn and Bean Skillet",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "A fast cheesy-style bean skillet topped with crunchy tortilla chips.",
+      "category": "One-pan",
+      "ingredients": [
+        "1 x 400g tin black beans, drained",
+        "150g sweetcorn",
+        "200g salsa",
+        "1 tsp smoked paprika",
+        "1 tsp ground cumin",
+        "100g grated vegan cheese",
+        "100g tortilla chips",
+        "1 avocado",
+        "1 lime",
+        "15g coriander"
+      ],
+      "steps": [
+        "Heat oven grill to medium-high.",
+        "Warm black beans, sweetcorn, salsa, paprika and cumin in an ovenproof frying pan for 5 minutes.",
+        "Scatter vegan cheese over the top and grill for 2–3 minutes until melted.",
+        "Add tortilla chips around the edges and diced avocado.",
+        "Finish with lime juice and coriander; serve straight from the pan."
+      ],
+      "id": "builtin-loaded-nacho-sweetcorn-and-bean-skillet",
+      "builtIn": true
+    },
+    {
+      "title": "Mediterranean Hummus and Falafel Bowls",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "Shop-bought falafel with hummus, crunchy salad and lemony grains.",
+      "category": "Bowl",
+      "ingredients": [
+        "8 vegan falafel",
+        "200g cooked couscous",
+        "150g hummus",
+        "1 cucumber, diced",
+        "200g cherry tomatoes, halved",
+        "1 small red onion, thinly sliced",
+        "1 lemon",
+        "15g parsley",
+        "1 tbsp olive oil"
+      ],
+      "steps": [
+        "Cook falafel according to the packet.",
+        "Prepare couscous according to the packet and fluff with a fork.",
+        "Mix cucumber, tomatoes and red onion with lemon juice, olive oil and parsley.",
+        "Divide couscous between bowls and add hummus and salad.",
+        "Top with warm falafel and extra lemon."
+      ],
+      "id": "builtin-mediterranean-hummus-and-falafel-bowls",
+      "builtIn": true
+    },
+    {
+      "title": "Mild Butter Bean and Spinach Curry",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "A creamy, mild curry using inexpensive cupboard ingredients.",
+      "category": "Curry",
+      "ingredients": [
+        "1 tbsp oil",
+        "1 onion, diced",
+        "1 tbsp mild curry powder",
+        "1 x 400g tin butter beans, drained",
+        "1 x 400g tin chopped tomatoes",
+        "150ml coconut milk",
+        "100g spinach",
+        "1 tsp mango chutney",
+        "250g rice"
+      ],
+      "steps": [
+        "Cook rice according to the packet.",
+        "Soften onion in oil for 4 minutes, then stir in curry powder.",
+        "Add butter beans, tomatoes and coconut milk. Simmer for 10 minutes.",
+        "Stir in spinach and mango chutney until the spinach wilts.",
+        "Season and serve with rice."
+      ],
+      "id": "builtin-mild-butter-bean-and-spinach-curry",
+      "builtIn": true
+    },
+    {
+      "title": "One-Pan Tomato Basil Gnocchi",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "Soft gnocchi simmered directly in a fragrant tomato sauce.",
+      "category": "Gnocchi",
+      "ingredients": [
+        "500g vegan potato gnocchi",
+        "1 tbsp olive oil",
+        "1 small onion, finely diced",
+        "2 garlic cloves, minced",
+        "1 x 400g tin chopped tomatoes",
+        "150ml vegetable stock",
+        "1 tsp dried oregano",
+        "20g fresh basil",
+        "2 tbsp nutritional yeast"
+      ],
+      "steps": [
+        "Heat the oil in a deep frying pan and cook the onion for 4 minutes.",
+        "Add garlic and oregano; stir for 30 seconds.",
+        "Pour in tomatoes and stock, then bring to a gentle simmer.",
+        "Add gnocchi and cook for 5–7 minutes, stirring, until tender and the sauce thickens.",
+        "Stir through basil and nutritional yeast; season and serve."
+      ],
+      "id": "builtin-one-pan-tomato-basil-gnocchi",
+      "builtIn": true
+    },
+    {
+      "title": "Peanut Lime Noodles with Crunchy Cucumber",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "A creamy, tangy peanut dressing coats noodles with crisp cucumber.",
+      "category": "Noodles",
+      "ingredients": [
+        "300g dried rice noodles",
+        "3 tbsp smooth peanut butter",
+        "2 tbsp soy sauce",
+        "1 lime, juice",
+        "1 tbsp maple syrup",
+        "1 tsp sesame oil",
+        "1 cucumber, half-moon slices",
+        "1 carrot, grated",
+        "2 spring onions, sliced",
+        "100ml hot water"
+      ],
+      "steps": [
+        "Cook the rice noodles according to the packet, rinse briefly and drain.",
+        "Whisk peanut butter, soy sauce, lime juice, maple syrup, sesame oil and hot water into a smooth dressing.",
+        "Toss the warm noodles with most of the dressing.",
+        "Fold through cucumber and carrot, adding a splash more water if the sauce is too thick.",
+        "Top with spring onions and the remaining dressing."
+      ],
+      "id": "builtin-peanut-lime-noodles-with-crunchy-cucumber",
+      "builtIn": true
+    },
+    {
+      "title": "Quick Creamy Spinach and White Bean Gnocchi",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "Soft gnocchi in a creamy garlic sauce with white beans and spinach.",
+      "category": "Gnocchi",
+      "ingredients": [
+        "500g vegan potato gnocchi",
+        "1 tbsp olive oil",
+        "2 garlic cloves, minced",
+        "1 x 400g tin cannellini beans, drained",
+        "150ml oat cream",
+        "150ml vegetable stock",
+        "100g baby spinach",
+        "2 tbsp nutritional yeast",
+        "1 lemon"
+      ],
+      "steps": [
+        "Cook gnocchi according to the packet; drain.",
+        "Heat olive oil in a deep frying pan and cook garlic for 30 seconds.",
+        "Add cannellini beans, oat cream and stock. Simmer for 4 minutes.",
+        "Stir in gnocchi, spinach and nutritional yeast until hot and the spinach wilts.",
+        "Finish with lemon juice and black pepper."
+      ],
+      "id": "builtin-quick-creamy-spinach-and-white-bean-gnocchi",
+      "builtIn": true
+    },
+    {
+      "title": "Quick Miso Sweetcorn and Tofu Soup",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "A comforting Japanese-inspired soup with tofu, sweetcorn and greens.",
+      "category": "Soup",
+      "ingredients": [
+        "700ml vegetable stock",
+        "1 tbsp white miso",
+        "200g firm tofu, cubed",
+        "150g sweetcorn",
+        "100g mushrooms, sliced",
+        "100g pak choi, chopped",
+        "1 tsp grated ginger",
+        "2 spring onions",
+        "150g cooked noodles"
+      ],
+      "steps": [
+        "Warm stock in a saucepan with ginger; do not boil hard.",
+        "Whisk miso with a little hot stock until smooth, then stir it back into the pan.",
+        "Add mushrooms and sweetcorn and simmer for 4 minutes.",
+        "Add tofu, pak choi and cooked noodles; heat gently for 3 minutes.",
+        "Serve with sliced spring onions."
+      ],
+      "id": "builtin-quick-miso-sweetcorn-and-tofu-soup",
+      "builtIn": true
+    },
+    {
+      "title": "Sesame Peanut Lettuce Cups",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "A quick savoury tofu and vegetable filling served in crisp lettuce leaves.",
+      "category": "Bowl",
+      "ingredients": [
+        "280g firm tofu, crumbled",
+        "1 tbsp oil",
+        "1 carrot, grated",
+        "150g mushrooms, finely chopped",
+        "2 tbsp soy sauce",
+        "2 tbsp peanut butter",
+        "1 tbsp lime juice",
+        "1 tsp maple syrup",
+        "1 little gem lettuce",
+        "2 spring onions"
+      ],
+      "steps": [
+        "Heat oil in a frying pan and cook mushrooms for 4 minutes.",
+        "Add crumbled tofu and carrot; stir-fry for 5 minutes until hot and lightly browned.",
+        "Whisk soy sauce, peanut butter, lime, maple syrup and 2 tbsp hot water.",
+        "Pour sauce over tofu mixture and stir until coated.",
+        "Spoon into separated lettuce leaves and top with spring onions."
+      ],
+      "id": "builtin-sesame-peanut-lettuce-cups",
+      "builtIn": true
+    },
+    {
+      "title": "Smoky Black Bean and Corn Quesadillas",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "Crisp tortillas filled with smoky beans, sweetcorn and vegan cheese.",
+      "category": "Wraps",
+      "ingredients": [
+        "4 large flour tortillas",
+        "1 x 400g tin black beans, drained",
+        "150g sweetcorn",
+        "1 red pepper, diced",
+        "1 tsp smoked paprika",
+        "100g grated vegan cheese",
+        "1 tbsp oil",
+        "1 lime",
+        "15g coriander"
+      ],
+      "steps": [
+        "Mash half the black beans with a fork. Mix with remaining beans, sweetcorn, pepper, paprika and lime juice.",
+        "Lay filling over half of each tortilla and sprinkle with vegan cheese and coriander.",
+        "Fold tortillas over to make half-moons.",
+        "Cook in a dry frying pan for 2–3 minutes per side until crisp and golden.",
+        "Cut into wedges and serve hot."
+      ],
+      "id": "builtin-smoky-black-bean-and-corn-quesadillas",
+      "builtIn": true
+    },
+    {
+      "title": "Spicy Bean and Avocado Burritos",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "A filling bean burrito with smoky rice and creamy avocado.",
+      "category": "Wraps",
+      "ingredients": [
+        "4 large tortilla wraps",
+        "1 x 400g tin mixed beans, drained",
+        "250g cooked rice",
+        "150g salsa",
+        "1 tsp smoked paprika",
+        "1 tsp ground cumin",
+        "1 avocado",
+        "1 lime",
+        "100g shredded lettuce"
+      ],
+      "steps": [
+        "Warm beans in a saucepan with salsa, paprika and cumin for 5 minutes.",
+        "Warm the rice and tortillas.",
+        "Mash avocado with lime juice and a pinch of salt.",
+        "Layer rice, beans, avocado and lettuce down the centre of each wrap.",
+        "Fold in the sides and roll tightly. Toast seam-side down in a dry pan if desired."
+      ],
+      "id": "builtin-spicy-bean-and-avocado-burritos",
+      "builtIn": true
+    },
+    {
+      "title": "Spinach and Tomato Cream Cheese Pasta",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "Comforting tomato pasta made creamy with vegan cream cheese.",
+      "category": "Pasta",
+      "ingredients": [
+        "350g pasta shells",
+        "1 tbsp olive oil",
+        "2 garlic cloves, minced",
+        "250g cherry tomatoes, halved",
+        "100g vegan cream cheese",
+        "100g baby spinach",
+        "1 tsp dried basil",
+        "2 tbsp pasta water",
+        "Salt and black pepper"
+      ],
+      "steps": [
+        "Cook pasta shells in salted boiling water until tender; reserve a little water.",
+        "Heat oil in a frying pan and cook tomatoes for 5 minutes until they soften and release juice.",
+        "Add garlic and dried basil and cook for 30 seconds.",
+        "Stir in vegan cream cheese and pasta water until a smooth sauce forms.",
+        "Fold through spinach until wilted, add pasta and season well."
+      ],
+      "id": "builtin-spinach-and-tomato-cream-cheese-pasta",
+      "builtIn": true
+    },
+    {
+      "title": "Sweet Chilli Tofu Rice Noodles",
+      "servings": 4,
+      "time": "20 minutes",
+      "description": "A colourful sweet chilli noodle bowl with crisp vegetables.",
+      "category": "Noodles",
+      "ingredients": [
+        "250g rice noodles",
+        "280g firm tofu, cubed",
+        "3 tbsp sweet chilli sauce",
+        "1 tbsp soy sauce",
+        "1 tbsp lime juice",
+        "1 tbsp oil",
+        "1 red pepper, thinly sliced",
+        "150g mangetout",
+        "2 spring onions"
+      ],
+      "steps": [
+        "Soak or cook rice noodles following the packet instructions, then drain.",
+        "Fry tofu in oil for 6–8 minutes until golden on all sides.",
+        "Add pepper and mangetout and stir-fry for 3 minutes.",
+        "Mix sweet chilli sauce, soy sauce and lime juice; pour into the pan.",
+        "Add noodles and toss until hot and glossy. Top with spring onions."
+      ],
+      "id": "builtin-sweet-chilli-tofu-rice-noodles",
+      "builtIn": true
+    },
+    {
+      "title": "Broccoli and Almond Pesto Fusilli",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A bright green broccoli pesto with lemon and toasted almonds.",
+      "category": "Pasta",
+      "ingredients": [
+        "350g fusilli",
+        "250g broccoli florets",
+        "40g flaked almonds",
+        "20g fresh basil",
+        "1 lemon, zest and juice",
+        "2 tbsp olive oil",
+        "2 tbsp nutritional yeast",
+        "1 garlic clove",
+        "Salt and black pepper"
+      ],
+      "steps": [
+        "Cook fusilli in salted boiling water. Add broccoli for the final 4 minutes, then drain, reserving a mug of water.",
+        "Toast the almonds in a dry pan for 2 minutes until golden.",
+        "Blend half the broccoli with basil, almonds, lemon, oil, nutritional yeast and garlic. Add water to make a spoonable pesto.",
+        "Toss the pasta with pesto and remaining broccoli, adding pasta water as needed.",
+        "Season with black pepper and extra lemon."
+      ],
+      "id": "builtin-broccoli-and-almond-pesto-fusilli",
+      "builtIn": true
+    },
+    {
+      "title": "Cajun Sweetcorn and Black Bean Mac",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A creamy, smoky macaroni with sweetcorn and black beans.",
+      "category": "Pasta",
+      "ingredients": [
+        "350g macaroni",
+        "1 x 400g tin black beans, drained",
+        "150g sweetcorn",
+        "1 red pepper, diced",
+        "1 tbsp olive oil",
+        "1 tsp Cajun seasoning",
+        "200ml oat milk",
+        "2 tbsp nutritional yeast",
+        "1 tbsp plain flour"
+      ],
+      "steps": [
+        "Cook macaroni in salted boiling water until just tender; drain.",
+        "Cook pepper in oil for 4 minutes, then stir in Cajun seasoning.",
+        "Sprinkle over flour and stir for 30 seconds. Gradually whisk in oat milk until smooth and thickened.",
+        "Add nutritional yeast, black beans and sweetcorn; warm through for 3 minutes.",
+        "Fold in macaroni, loosen with a splash of water and season."
+      ],
+      "id": "builtin-cajun-sweetcorn-and-black-bean-mac",
+      "builtIn": true
+    },
+    {
+      "title": "Chunky Tomato, Butter Bean and Orzo Soup",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A thick, hearty tomato soup with butter beans and tiny pasta.",
+      "category": "Soup",
+      "ingredients": [
+        "1 tbsp olive oil",
+        "1 onion, diced",
+        "2 carrots, diced",
+        "2 garlic cloves, minced",
+        "1 x 400g tin chopped tomatoes",
+        "1 x 400g tin butter beans, drained",
+        "100g orzo",
+        "800ml vegetable stock",
+        "1 tsp dried oregano",
+        "15g parsley"
+      ],
+      "steps": [
+        "Heat oil in a large saucepan and cook onion and carrots for 5 minutes.",
+        "Add garlic and oregano and stir for 30 seconds.",
+        "Add tomatoes and stock; bring to a simmer.",
+        "Stir in orzo and cook for 8 minutes, then add butter beans and cook for 3 minutes more.",
+        "Season well and finish with parsley."
+      ],
+      "id": "builtin-chunky-tomato-butter-bean-and-orzo-soup",
+      "builtIn": true
+    },
+    {
+      "title": "Creamy Pesto Broccoli and Pea Pasta",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A quick green pasta with basil pesto, tender broccoli, peas and a creamy lemon finish.",
+      "category": "Pasta",
+      "ingredients": [
+        "350g fusilli pasta",
+        "1 large broccoli, cut into small florets",
+        "150g frozen peas",
+        "120g vegan basil pesto",
+        "150ml unsweetened oat cream",
+        "1 lemon",
+        "2 garlic cloves, minced",
+        "1 tbsp olive oil",
+        "Salt and black pepper"
+      ],
+      "steps": [
+        "Bring a large saucepan of salted water to the boil.",
+        "Add the pasta and cook according to the packet instructions.",
+        "Add the broccoli to the pasta pan for the final 4 minutes of cooking.",
+        "Add the frozen peas for the final 2 minutes.",
+        "Reserve a mug of pasta water, then drain the pasta and vegetables.",
+        "Heat the olive oil in the empty pan over low heat.",
+        "Add the garlic and stir for 30 seconds.",
+        "Stir in the pesto, oat cream and zest of the lemon.",
+        "Return the pasta, broccoli and peas to the pan and toss, adding pasta water to loosen the sauce.",
+        "Add lemon juice, season and serve."
+      ],
+      "id": "builtin-creamy-pesto-broccoli-and-pea-pasta",
+      "builtIn": true
+    },
+    {
+      "title": "Creamy Spinach and Butter Bean Gnocchi",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "Pillowy gnocchi in a creamy garlic and spinach sauce with butter beans for extra substance.",
+      "category": "Pasta",
+      "ingredients": [
+        "500g vegan potato gnocchi",
+        "1 x 400g tin butter beans, drained",
+        "150g fresh spinach",
+        "1 small onion, diced",
+        "3 garlic cloves, minced",
+        "200ml oat cream",
+        "150ml vegetable stock",
+        "2 tbsp nutritional yeast",
+        "1 tbsp olive oil",
+        "1 tsp dried oregano",
+        "Salt and black pepper"
+      ],
+      "steps": [
+        "Heat the olive oil in a large frying pan over medium heat.",
+        "Add the onion and cook for 4 minutes until soft.",
+        "Add the garlic and oregano and stir for 30 seconds.",
+        "Pour in the vegetable stock and oat cream.",
+        "Stir in the nutritional yeast and drained butter beans.",
+        "Add the gnocchi and simmer gently for 5–7 minutes, stirring often, until tender (7 min).",
+        "Stir in the spinach until wilted.",
+        "Season with salt and black pepper.",
+        "Serve immediately while the sauce is creamy."
+      ],
+      "id": "builtin-creamy-spinach-and-butter-bean-gnocchi",
+      "builtIn": true
+    },
+    {
+      "title": "Creamy Sun-Dried Tomato Orzo with Kale",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "One-pan orzo with tangy tomatoes and greens.",
+      "category": "Pasta",
+      "ingredients": [
+        "300g orzo",
+        "1 tbsp oil from sun-dried tomatoes",
+        "1 small onion, diced",
+        "2 garlic cloves, minced",
+        "60g sun-dried tomatoes, chopped",
+        "750ml vegetable stock",
+        "100ml oat cream",
+        "100g kale, finely sliced",
+        "2 tbsp nutritional yeast"
+      ],
+      "steps": [
+        "Heat the tomato oil in a deep frying pan and cook the onion for 4 minutes.",
+        "Add garlic and sun-dried tomatoes and stir for 1 minute.",
+        "Tip in the orzo and stock. Simmer for 10–12 minutes, stirring regularly, until the orzo is tender.",
+        "Stir in oat cream, kale and nutritional yeast; cook for 2–3 minutes until the kale softens.",
+        "Season with black pepper and serve while creamy."
+      ],
+      "id": "builtin-creamy-sun-dried-tomato-orzo-with-kale",
+      "builtIn": true
+    },
+    {
+      "title": "Creamy Tomato and Red Pepper Lentil Soup",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A velvety tomato soup made filling with red lentils.",
+      "category": "Soup",
+      "ingredients": [
+        "1 tbsp olive oil",
+        "1 onion, diced",
+        "1 red pepper, diced",
+        "2 garlic cloves",
+        "150g red lentils, rinsed",
+        "1 x 400g tin chopped tomatoes",
+        "800ml vegetable stock",
+        "1 tsp dried basil",
+        "100ml oat cream"
+      ],
+      "steps": [
+        "Heat oil in a saucepan and cook onion and pepper for 5 minutes.",
+        "Add garlic and basil and stir for 30 seconds.",
+        "Add lentils, tomatoes and stock. Simmer for 18 minutes until lentils are soft.",
+        "Blend until smooth and stir in oat cream.",
+        "Season with black pepper and serve with toast."
+      ],
+      "id": "builtin-creamy-tomato-and-red-pepper-lentil-soup",
+      "builtIn": true
+    },
+    {
+      "title": "Crispy Chickpea Shawarma Pitta",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "Spiced crunchy chickpeas with salad and garlic tahini.",
+      "category": "Wraps",
+      "ingredients": [
+        "1 x 400g tin chickpeas, drained",
+        "1 tbsp olive oil",
+        "1 tsp ground cumin",
+        "1 tsp smoked paprika",
+        "1 tsp ground coriander",
+        "4 pitta breads",
+        "1 cucumber, diced",
+        "150g cherry tomatoes, halved",
+        "3 tbsp tahini",
+        "1 lemon",
+        "1 garlic clove, grated"
+      ],
+      "steps": [
+        "Heat oven to 220°C fan. Toss chickpeas with oil, cumin, paprika and coriander.",
+        "Roast chickpeas for 18 minutes until crisp, shaking once.",
+        "Mix tahini, lemon juice, garlic and 3 tbsp water until pourable.",
+        "Warm pitta breads and fill with cucumber, tomatoes and chickpeas.",
+        "Drizzle generously with garlic tahini."
+      ],
+      "id": "builtin-crispy-chickpea-shawarma-pitta",
+      "builtIn": true
+    },
+    {
+      "title": "Crispy Potato and Chickpea Breakfast-for-Dinner Hash",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "Golden potatoes with chickpeas, peppers and smoky seasoning.",
+      "category": "One-pan",
+      "ingredients": [
+        "500g potatoes, 1cm cubes",
+        "1 tbsp oil",
+        "1 red pepper, diced",
+        "1 small onion, diced",
+        "1 x 400g tin chickpeas, drained",
+        "1 tsp smoked paprika",
+        "1 tsp garlic granules",
+        "100g spinach",
+        "1 tbsp lemon juice"
+      ],
+      "steps": [
+        "Parboil potato cubes for 6 minutes, then drain and steam-dry.",
+        "Heat oil in a large frying pan and cook potatoes for 8–10 minutes until crisp, turning occasionally.",
+        "Add pepper and onion and cook for 4 minutes.",
+        "Stir in chickpeas, paprika and garlic granules; cook until hot and lightly crisp.",
+        "Fold through spinach until wilted and finish with lemon juice."
+      ],
+      "id": "builtin-crispy-potato-and-chickpea-breakfast-for-dinner-hash",
+      "builtIn": true
+    },
+    {
+      "title": "Crispy Potato, Pepper and Kidney Bean Hash",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "Golden potatoes and peppers with a smoky bean topping.",
+      "category": "One-pan",
+      "ingredients": [
+        "600g potatoes, 1cm cubes",
+        "1 tbsp oil",
+        "1 red pepper, diced",
+        "1 onion, diced",
+        "1 x 400g tin kidney beans, drained",
+        "1 tsp smoked paprika",
+        "1 tsp garlic granules",
+        "100g passata",
+        "15g parsley"
+      ],
+      "steps": [
+        "Parboil potatoes for 6 minutes and drain well.",
+        "Heat oil in a large frying pan and cook potatoes for 8–10 minutes until crisp.",
+        "Add pepper and onion and cook for 4 minutes.",
+        "Stir in kidney beans, paprika, garlic granules and passata; cook for 5 minutes until hot.",
+        "Finish with parsley and black pepper."
+      ],
+      "id": "builtin-crispy-potato-pepper-and-kidney-bean-hash",
+      "builtIn": true
+    },
+    {
+      "title": "Crispy Tofu Fajita Wraps",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "Spiced tofu strips with peppers and onions in warm wraps.",
+      "category": "Wraps",
+      "ingredients": [
+        "280g firm tofu, pressed and sliced",
+        "1 tbsp oil",
+        "2 tsp fajita seasoning",
+        "1 red pepper, sliced",
+        "1 yellow pepper, sliced",
+        "1 onion, sliced",
+        "4 tortilla wraps",
+        "1 avocado",
+        "1 lime"
+      ],
+      "steps": [
+        "Toss tofu with half the fajita seasoning.",
+        "Heat oil in a large pan and fry tofu for 5 minutes until golden; remove.",
+        "Cook peppers and onion for 6 minutes with remaining seasoning.",
+        "Return tofu to the pan and squeeze over lime juice.",
+        "Fill warm wraps with tofu, vegetables and sliced avocado."
+      ],
+      "id": "builtin-crispy-tofu-fajita-wraps",
+      "builtIn": true
+    },
+    {
+      "title": "Garlicky Tomato and Butter Bean Spaghetti",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A glossy tomato-garlic sauce with creamy butter beans and parsley.",
+      "category": "Pasta",
+      "ingredients": [
+        "350g spaghetti",
+        "1 tbsp olive oil",
+        "4 garlic cloves, thinly sliced",
+        "1 x 400g tin chopped tomatoes",
+        "1 x 400g tin butter beans, drained",
+        "1 tsp dried oregano",
+        "1 tbsp tomato purée",
+        "15g fresh parsley",
+        "Salt and black pepper"
+      ],
+      "steps": [
+        "Bring a large pan of salted water to the boil and cook the spaghetti until just tender; reserve a mug of pasta water.",
+        "Warm the oil in a frying pan and gently cook the garlic for 1 minute until fragrant, not browned.",
+        "Stir in the tomato purée, chopped tomatoes, oregano and butter beans. Simmer for 10 minutes.",
+        "Add the drained spaghetti and a splash of pasta water. Toss until the sauce clings to the pasta.",
+        "Season well and finish with chopped parsley."
+      ],
+      "id": "builtin-garlicky-tomato-and-butter-bean-spaghetti",
+      "builtIn": true
+    },
+    {
+      "title": "Ginger Carrot and Coconut Soup",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A naturally sweet carrot soup with ginger and creamy coconut.",
+      "category": "Soup",
+      "ingredients": [
+        "1 tbsp oil",
+        "1 onion, diced",
+        "600g carrots, sliced",
+        "1 tbsp grated ginger",
+        "700ml vegetable stock",
+        "200ml coconut milk",
+        "1 lime",
+        "1 tsp ground cumin",
+        "15g coriander"
+      ],
+      "steps": [
+        "Heat oil in a saucepan and cook onion for 4 minutes.",
+        "Add carrots, ginger and cumin and stir for 1 minute.",
+        "Pour in stock and simmer for 15 minutes until carrots are tender.",
+        "Blend until smooth, then stir in coconut milk.",
+        "Season with lime juice and serve with coriander."
+      ],
+      "id": "builtin-ginger-carrot-and-coconut-soup",
+      "builtIn": true
+    },
+    {
+      "title": "Harissa Chickpea Tomato Penne",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A warming tomato pasta with chickpeas and gentle harissa heat.",
+      "category": "Pasta",
+      "ingredients": [
+        "350g penne",
+        "1 tbsp olive oil",
+        "1 red onion, sliced",
+        "2 garlic cloves, minced",
+        "1 tbsp rose harissa",
+        "1 x 400g tin chopped tomatoes",
+        "1 x 400g tin chickpeas, drained",
+        "100g baby spinach",
+        "1 tsp sugar"
+      ],
+      "steps": [
+        "Cook penne in salted boiling water until al dente.",
+        "Cook the onion in oil for 5 minutes until soft, then add garlic and harissa.",
+        "Add chopped tomatoes, chickpeas and sugar. Simmer for 10 minutes.",
+        "Stir in spinach until wilted and season to taste.",
+        "Toss with the drained penne and a splash of pasta water."
+      ],
+      "id": "builtin-harissa-chickpea-tomato-penne",
+      "builtIn": true
+    },
+    {
+      "title": "Korean-Inspired Gochujang Tofu Rice Bowls",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "Sticky spicy-sweet tofu with rice and crunchy cucumber.",
+      "category": "Rice bowl",
+      "ingredients": [
+        "280g firm tofu, cubed",
+        "1 tbsp cornflour",
+        "1 tbsp oil",
+        "1 tbsp gochujang",
+        "2 tbsp soy sauce",
+        "1 tbsp maple syrup",
+        "1 tbsp rice vinegar",
+        "250g cooked rice",
+        "1 cucumber, sliced",
+        "1 carrot, grated"
+      ],
+      "steps": [
+        "Toss tofu with cornflour and fry in oil for 7–8 minutes until crisp.",
+        "Mix gochujang, soy sauce, maple syrup and rice vinegar.",
+        "Pour sauce over tofu and toss for 1–2 minutes until sticky.",
+        "Divide hot rice between bowls.",
+        "Top with tofu, cucumber and grated carrot."
+      ],
+      "id": "builtin-korean-inspired-gochujang-tofu-rice-bowls",
+      "builtIn": true
+    },
+    {
+      "title": "Lemony Courgette and Pea Fritters",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "Golden vegetable fritters with a quick dairy-free yoghurt dip.",
+      "category": "Fritters",
+      "ingredients": [
+        "2 courgettes, grated",
+        "150g frozen peas, thawed",
+        "100g plain flour",
+        "1 tsp baking powder",
+        "1 tbsp ground flaxseed mixed with 3 tbsp water",
+        "1 lemon, zest",
+        "2 tbsp oil",
+        "150g unsweetened vegan yoghurt",
+        "1 tbsp chopped mint"
+      ],
+      "steps": [
+        "Squeeze excess liquid from grated courgette using a clean tea towel.",
+        "Mix courgette, peas, flour, baking powder, flax mixture and lemon zest.",
+        "Heat a little oil in a frying pan and spoon in 8 small fritters.",
+        "Cook for 3 minutes per side until golden and cooked through, adding oil as needed.",
+        "Mix yoghurt with mint and lemon juice; serve alongside."
+      ],
+      "id": "builtin-lemony-courgette-and-pea-fritters",
+      "builtIn": true
+    },
+    {
+      "title": "Lime and Coriander Black Bean Tacos Pasta",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A fun taco-inspired pasta with black beans, tomato and lime.",
+      "category": "Pasta",
+      "ingredients": [
+        "350g pasta twists",
+        "1 x 400g tin black beans, drained",
+        "1 red pepper, diced",
+        "1 small onion, diced",
+        "1 x 200g tin sweetcorn, drained",
+        "1 tbsp olive oil",
+        "2 tsp fajita seasoning",
+        "200g passata",
+        "1 lime",
+        "15g coriander"
+      ],
+      "steps": [
+        "Cook pasta in salted boiling water until al dente.",
+        "Cook onion and pepper in olive oil for 5 minutes.",
+        "Stir in fajita seasoning, black beans, sweetcorn and passata. Simmer for 6 minutes.",
+        "Add drained pasta and a splash of pasta water; toss until coated.",
+        "Finish with lime juice and chopped coriander."
+      ],
+      "id": "builtin-lime-and-coriander-black-bean-tacos-pasta",
+      "builtIn": true
+    },
+    {
+      "title": "Mango Chutney Chickpea Biryani",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "An easy fragrant rice dish with chickpeas and sweet mango chutney.",
+      "category": "Rice",
+      "ingredients": [
+        "300g basmati rice",
+        "1 tbsp oil",
+        "1 onion, sliced",
+        "1 tbsp biryani or curry spice mix",
+        "1 x 400g tin chickpeas, drained",
+        "100g frozen peas",
+        "3 tbsp mango chutney",
+        "500ml vegetable stock",
+        "15g coriander",
+        "1 lemon"
+      ],
+      "steps": [
+        "Rinse rice until the water runs mostly clear.",
+        "Cook onion in oil for 5 minutes until golden. Stir in the spice mix.",
+        "Add rice, chickpeas, peas and stock. Bring to a boil, cover and simmer gently for 12 minutes.",
+        "Turn off the heat and leave covered for 5 minutes. Fluff with a fork.",
+        "Fold through mango chutney, lemon juice and coriander."
+      ],
+      "id": "builtin-mango-chutney-chickpea-biryani",
+      "builtIn": true
+    },
+    {
+      "title": "Mushroom Stroganoff Noodles",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A quick paprika and mustard mushroom sauce over noodles.",
+      "category": "Noodles",
+      "ingredients": [
+        "300g wide noodles",
+        "350g mushrooms, sliced",
+        "1 onion, sliced",
+        "1 tbsp olive oil",
+        "1 tsp smoked paprika",
+        "1 tbsp Dijon mustard",
+        "150ml oat cream",
+        "150ml vegetable stock",
+        "1 tbsp soy sauce",
+        "15g parsley"
+      ],
+      "steps": [
+        "Cook noodles according to the packet and drain.",
+        "Fry mushrooms in oil over a high heat for 6 minutes until browned.",
+        "Add onion and cook for 3 minutes, then stir in paprika and mustard.",
+        "Pour in stock, oat cream and soy sauce. Simmer for 4 minutes until creamy.",
+        "Toss with noodles and finish with parsley and black pepper."
+      ],
+      "id": "builtin-mushroom-stroganoff-noodles",
+      "builtIn": true
+    },
+    {
+      "title": "Mushroom and Pea Pilau",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "Fragrant one-pot rice with browned mushrooms and sweet peas.",
+      "category": "Rice",
+      "ingredients": [
+        "250g basmati rice",
+        "250g mushrooms, sliced",
+        "1 onion, sliced",
+        "1 tbsp oil",
+        "1 tsp cumin seeds",
+        "1 tsp garam masala",
+        "100g frozen peas",
+        "500ml vegetable stock",
+        "15g coriander"
+      ],
+      "steps": [
+        "Rinse rice until the water is mostly clear.",
+        "Heat oil in a saucepan and cook mushrooms for 5 minutes until browned.",
+        "Add onion and cumin seeds; cook for 3 minutes. Stir in garam masala.",
+        "Add rice, peas and stock. Cover and simmer gently for 12 minutes.",
+        "Rest covered for 5 minutes, fluff with a fork and add coriander."
+      ],
+      "id": "builtin-mushroom-and-pea-pilau",
+      "builtIn": true
+    },
+    {
+      "title": "One-Pot Tuscan Tomato and Lentil Soup",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A robust Italian-style soup with lentils, tomatoes and greens.",
+      "category": "Soup",
+      "ingredients": [
+        "1 tbsp olive oil",
+        "1 onion, diced",
+        "2 carrots, diced",
+        "2 garlic cloves",
+        "1 x 400g tin chopped tomatoes",
+        "1 x 400g tin green lentils, drained",
+        "800ml vegetable stock",
+        "1 tsp dried basil",
+        "100g kale",
+        "1 tbsp balsamic vinegar"
+      ],
+      "steps": [
+        "Heat oil in a saucepan and cook onion and carrots for 5 minutes.",
+        "Add garlic and basil and stir for 30 seconds.",
+        "Add tomatoes, lentils and stock. Simmer for 12 minutes.",
+        "Stir in kale and balsamic vinegar; cook for 3–4 minutes until kale is tender.",
+        "Season well and serve with bread."
+      ],
+      "id": "builtin-one-pot-tuscan-tomato-and-lentil-soup",
+      "builtIn": true
+    },
+    {
+      "title": "Quick Jerk Chickpea and Pineapple Rice",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "Sweet pineapple and smoky jerk spices make a lively one-pan rice.",
+      "category": "Rice",
+      "ingredients": [
+        "1 tbsp oil",
+        "1 red pepper, diced",
+        "1 small onion, diced",
+        "2 tsp jerk seasoning",
+        "1 x 400g tin chickpeas, drained",
+        "200g pineapple chunks",
+        "300g cooked rice",
+        "100ml vegetable stock",
+        "15g coriander",
+        "1 lime"
+      ],
+      "steps": [
+        "Heat oil in a large frying pan and cook pepper and onion for 5 minutes.",
+        "Add jerk seasoning and chickpeas; stir for 1 minute.",
+        "Add pineapple, rice and stock. Stir-fry until the rice is hot and the stock has evaporated.",
+        "Season with lime juice and chopped coriander.",
+        "Serve with extra lime wedges."
+      ],
+      "id": "builtin-quick-jerk-chickpea-and-pineapple-rice",
+      "builtIn": true
+    },
+    {
+      "title": "Quick Red Pepper and Tomato Soup with Crispy Chickpeas",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A silky roasted-pepper-style soup with crunchy paprika chickpeas.",
+      "category": "Soup",
+      "ingredients": [
+        "1 tbsp olive oil",
+        "1 onion, diced",
+        "2 garlic cloves",
+        "2 roasted red peppers from a jar",
+        "1 x 400g tin chopped tomatoes",
+        "500ml vegetable stock",
+        "1 x 400g tin chickpeas, drained",
+        "1 tsp smoked paprika",
+        "2 tbsp oat cream"
+      ],
+      "steps": [
+        "Heat oven to 220°C fan. Toss chickpeas with a little oil and smoked paprika; roast for 15 minutes.",
+        "Cook onion in olive oil for 4 minutes, then add garlic.",
+        "Add peppers, tomatoes and stock. Simmer for 10 minutes.",
+        "Blend soup until smooth and stir in oat cream.",
+        "Serve topped with crispy chickpeas and black pepper."
+      ],
+      "id": "builtin-quick-red-pepper-and-tomato-soup-with-crispy-chickpeas",
+      "builtIn": true
+    },
+    {
+      "title": "Quick Veggie Pad Thai",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A simple tamarind-lime noodle stir-fry with tofu and crunchy vegetables.",
+      "category": "Noodles",
+      "ingredients": [
+        "250g rice noodles",
+        "200g firm tofu, cubed",
+        "1 carrot, cut into matchsticks",
+        "150g beansprouts",
+        "2 tbsp soy sauce",
+        "1 tbsp tamarind paste",
+        "1 tbsp maple syrup",
+        "1 lime",
+        "1 tbsp oil",
+        "2 spring onions"
+      ],
+      "steps": [
+        "Soak rice noodles in hot water until just pliable, then drain.",
+        "Fry tofu in oil for 5 minutes until golden.",
+        "Mix soy sauce, tamarind, maple syrup and lime juice.",
+        "Add carrot and noodles to the pan; stir-fry for 2 minutes, then add sauce and beansprouts.",
+        "Toss until hot and finish with spring onions."
+      ],
+      "id": "builtin-quick-veggie-pad-thai",
+      "builtIn": true
+    },
+    {
+      "title": "Roasted Garlic and Butter Bean Tagliatelle",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A mellow, creamy butter bean sauce without dairy.",
+      "category": "Pasta",
+      "ingredients": [
+        "350g tagliatelle",
+        "1 x 400g tin butter beans, drained",
+        "3 garlic cloves",
+        "150ml oat milk",
+        "2 tbsp nutritional yeast",
+        "1 tbsp olive oil",
+        "1 lemon, juice",
+        "100g frozen peas",
+        "15g parsley"
+      ],
+      "steps": [
+        "Cook tagliatelle in salted boiling water; add peas for the final 3 minutes.",
+        "Gently fry garlic in olive oil for 1 minute without browning.",
+        "Blend butter beans, oat milk, nutritional yeast, lemon juice and garlic until smooth.",
+        "Warm the sauce in the pan, adding a little pasta water to loosen.",
+        "Toss with drained pasta and peas; finish with parsley and black pepper."
+      ],
+      "id": "builtin-roasted-garlic-and-butter-bean-tagliatelle",
+      "builtIn": true
+    },
+    {
+      "title": "Roasted Red Pepper and Cashew Pasta",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A sweet roasted pepper sauce made creamy with cashews.",
+      "category": "Pasta",
+      "ingredients": [
+        "350g penne",
+        "2 roasted red peppers from a jar, drained",
+        "50g cashews",
+        "2 garlic cloves",
+        "150ml oat milk",
+        "2 tbsp nutritional yeast",
+        "1 tbsp lemon juice",
+        "1 tbsp olive oil",
+        "100g spinach"
+      ],
+      "steps": [
+        "Cook penne in salted boiling water until al dente.",
+        "Blend peppers, cashews, garlic, oat milk, nutritional yeast and lemon until smooth.",
+        "Warm olive oil in a pan and pour in the sauce; simmer gently for 4 minutes.",
+        "Add spinach and stir until wilted.",
+        "Toss with drained penne, adding pasta water to loosen if needed."
+      ],
+      "id": "builtin-roasted-red-pepper-and-cashew-pasta",
+      "builtIn": true
+    },
+    {
+      "title": "Smoky BBQ Jackfruit Sloppy Joes",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "Pulled jackfruit in a rich barbecue sauce inside soft buns.",
+      "category": "Burgers",
+      "ingredients": [
+        "1 x 400g tin young green jackfruit in water, drained",
+        "1 small onion, sliced",
+        "1 tbsp oil",
+        "1 tsp smoked paprika",
+        "150ml vegan BBQ sauce",
+        "100ml vegetable stock",
+        "4 burger buns",
+        "150g white cabbage, shredded",
+        "3 tbsp vegan mayonnaise"
+      ],
+      "steps": [
+        "Drain jackfruit and pull apart the pieces with two forks, removing any hard core.",
+        "Cook onion in oil for 4 minutes, then add jackfruit and smoked paprika.",
+        "Add BBQ sauce and stock; simmer for 12 minutes, mashing lightly as it softens.",
+        "Mix cabbage with vegan mayonnaise for a quick slaw.",
+        "Pile jackfruit into toasted buns and top with slaw."
+      ],
+      "id": "builtin-smoky-bbq-jackfruit-sloppy-joes",
+      "builtIn": true
+    },
+    {
+      "title": "Smoky Sausage and White Bean Skillet",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "Vegan sausages simmered with beans in a smoky tomato sauce.",
+      "category": "One-pan",
+      "ingredients": [
+        "6 vegan sausages, sliced",
+        "1 tbsp oil",
+        "1 onion, sliced",
+        "1 red pepper, diced",
+        "1 tsp smoked paprika",
+        "1 x 400g tin chopped tomatoes",
+        "1 x 400g tin cannellini beans, drained",
+        "150ml vegetable stock",
+        "15g parsley"
+      ],
+      "steps": [
+        "Brown sausage slices in oil for 5 minutes; remove and set aside.",
+        "Cook onion and pepper in the same pan for 5 minutes.",
+        "Stir in smoked paprika, tomatoes, beans and stock.",
+        "Return sausages and simmer for 8 minutes until the sauce thickens.",
+        "Finish with parsley and serve with bread or mash."
+      ],
+      "id": "builtin-smoky-sausage-and-white-bean-skillet",
+      "builtIn": true
+    },
+    {
+      "title": "Speedy Moroccan Chickpea and Carrot Stew",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A gently spiced tomato stew with chickpeas and sweet carrots.",
+      "category": "Stew",
+      "ingredients": [
+        "1 tbsp oil",
+        "1 onion, diced",
+        "2 carrots, sliced",
+        "1 tsp ground cumin",
+        "1 tsp ground cinnamon",
+        "1 x 400g tin chopped tomatoes",
+        "1 x 400g tin chickpeas, drained",
+        "250ml vegetable stock",
+        "100g spinach",
+        "200g couscous"
+      ],
+      "steps": [
+        "Heat oil in a saucepan and cook onion and carrots for 5 minutes.",
+        "Add cumin and cinnamon and stir for 30 seconds.",
+        "Add tomatoes, chickpeas and stock. Simmer for 15 minutes until carrots are tender.",
+        "Stir through spinach until wilted.",
+        "Prepare couscous according to the packet and serve with the stew."
+      ],
+      "id": "builtin-speedy-moroccan-chickpea-and-carrot-stew",
+      "builtIn": true
+    },
+    {
+      "title": "Spiced Cauliflower and Lentil Pitta",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "Warm spiced lentils and cauliflower with cool yoghurt sauce.",
+      "category": "Wraps",
+      "ingredients": [
+        "1 small cauliflower, florets",
+        "1 x 400g tin green lentils, drained",
+        "1 tbsp oil",
+        "1 tsp ground cumin",
+        "1 tsp smoked paprika",
+        "4 pitta breads",
+        "150g vegan yoghurt",
+        "1 lemon",
+        "1 cucumber, grated",
+        "15g mint"
+      ],
+      "steps": [
+        "Heat oven to 220°C fan. Toss cauliflower with oil, cumin and paprika; roast for 18 minutes.",
+        "Warm lentils in a saucepan with a splash of water and a pinch of salt.",
+        "Mix vegan yoghurt, grated cucumber, lemon juice and chopped mint.",
+        "Warm pitta breads.",
+        "Fill with lentils and cauliflower and spoon over the yoghurt sauce."
+      ],
+      "id": "builtin-spiced-cauliflower-and-lentil-pitta",
+      "builtIn": true
+    },
+    {
+      "title": "Sticky BBQ Tofu and Slaw Burgers",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "Golden tofu steaks glazed in barbecue sauce with crunchy slaw.",
+      "category": "Burgers",
+      "ingredients": [
+        "280g firm tofu, cut into 4 slabs",
+        "2 tbsp cornflour",
+        "1 tbsp oil",
+        "4 tbsp vegan BBQ sauce",
+        "4 vegan burger buns",
+        "150g white cabbage, shredded",
+        "1 carrot, grated",
+        "3 tbsp vegan mayonnaise",
+        "1 tsp apple cider vinegar"
+      ],
+      "steps": [
+        "Pat tofu dry and coat lightly in cornflour.",
+        "Pan-fry in oil for 4 minutes per side until crisp and golden.",
+        "Brush both sides with BBQ sauce and cook for 1 minute more until sticky.",
+        "Mix cabbage and carrot with vegan mayonnaise and vinegar.",
+        "Toast buns and fill with BBQ tofu and slaw."
+      ],
+      "id": "builtin-sticky-bbq-tofu-and-slaw-burgers",
+      "builtIn": true
+    },
+    {
+      "title": "Sticky Miso Mushroom Noodles",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "Glossy noodles with deeply savoury miso mushrooms, spring onions and sesame.",
+      "category": "Asian",
+      "ingredients": [
+        "300g medium egg-free noodles",
+        "400g chestnut mushrooms, sliced",
+        "4 spring onions, sliced",
+        "2 garlic cloves, minced",
+        "1 tbsp fresh ginger, grated",
+        "2 tbsp white miso paste",
+        "2 tbsp soy sauce",
+        "1 tbsp maple syrup",
+        "1 tbsp rice vinegar",
+        "1 tbsp sesame oil",
+        "1 tbsp vegetable oil",
+        "1 tbsp sesame seeds"
+      ],
+      "steps": [
+        "Cook the noodles according to the packet instructions, then drain and reserve a little cooking water.",
+        "Mix the miso, soy sauce, maple syrup, rice vinegar and 3 tbsp hot water in a small bowl.",
+        "Heat the vegetable oil in a large frying pan over high heat.",
+        "Add the mushrooms and cook for 6–8 minutes until browned and their liquid has evaporated (8 min).",
+        "Add the garlic and ginger and stir for 30 seconds.",
+        "Pour in the miso sauce and simmer for 1 minute.",
+        "Add the noodles and sesame oil and toss until coated, adding noodle water if needed.",
+        "Stir through most of the spring onions.",
+        "Serve with the remaining spring onions and sesame seeds."
+      ],
+      "id": "builtin-sticky-miso-mushroom-noodles",
+      "builtIn": true
+    },
+    {
+      "title": "Sticky Teriyaki Tofu Noodles",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "Crispy tofu and noodles coated in a quick homemade teriyaki glaze.",
+      "category": "Noodles",
+      "ingredients": [
+        "300g medium egg-free noodles",
+        "280g firm tofu, cubed",
+        "1 tbsp cornflour",
+        "1 tbsp vegetable oil",
+        "3 tbsp soy sauce",
+        "2 tbsp maple syrup",
+        "1 tbsp rice vinegar",
+        "1 tsp grated ginger",
+        "1 carrot, cut into matchsticks",
+        "150g broccoli"
+      ],
+      "steps": [
+        "Cook noodles according to the packet and drain. Steam or boil broccoli for 3 minutes.",
+        "Toss tofu with cornflour, then fry in oil for 6–8 minutes until crisp.",
+        "Mix soy sauce, maple syrup, vinegar and ginger; pour around the tofu and bubble until sticky.",
+        "Add carrot, broccoli and noodles; toss for 2 minutes until coated and hot.",
+        "Serve immediately with sesame seeds if available."
+      ],
+      "id": "builtin-sticky-teriyaki-tofu-noodles",
+      "builtIn": true
+    },
+    {
+      "title": "Szechuan-Style Chilli Garlic Tofu",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "Crisp tofu in a garlicky, tangy sauce with a gentle chilli kick.",
+      "category": "Rice bowl",
+      "ingredients": [
+        "280g firm tofu, cubed",
+        "1 tbsp cornflour",
+        "1 tbsp oil",
+        "3 garlic cloves, minced",
+        "1 tbsp soy sauce",
+        "1 tbsp rice vinegar",
+        "1 tbsp maple syrup",
+        "1 tsp chilli flakes",
+        "1 red pepper, sliced",
+        "250g cooked rice"
+      ],
+      "steps": [
+        "Toss tofu in cornflour and fry in oil until golden, about 8 minutes.",
+        "Add red pepper and cook for 3 minutes.",
+        "Mix garlic, soy sauce, rice vinegar, maple syrup and chilli flakes with 3 tbsp water.",
+        "Pour sauce into the pan and bubble for 2 minutes until glossy.",
+        "Serve over hot rice."
+      ],
+      "id": "builtin-szechuan-style-chilli-garlic-tofu",
+      "builtIn": true
+    },
+    {
+      "title": "Thai Green Tofu and Vegetable Curry",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A fragrant green curry with tofu, green beans and coconut.",
+      "category": "Curry",
+      "ingredients": [
+        "280g firm tofu, cubed",
+        "1 tbsp oil",
+        "2 tbsp vegan Thai green curry paste",
+        "1 x 400ml tin coconut milk",
+        "150g green beans, trimmed",
+        "1 red pepper, sliced",
+        "150ml vegetable stock",
+        "1 lime",
+        "250g cooked jasmine rice",
+        "15g basil"
+      ],
+      "steps": [
+        "Pat tofu dry and fry in oil for 5 minutes until lightly golden.",
+        "Stir in curry paste and cook for 30 seconds.",
+        "Pour in coconut milk and stock, then bring to a gentle simmer.",
+        "Add green beans and pepper; simmer for 7 minutes until just tender.",
+        "Stir in lime juice and basil. Serve with jasmine rice."
+      ],
+      "id": "builtin-thai-green-tofu-and-vegetable-curry",
+      "builtIn": true
+    },
+    {
+      "title": "Thai Peanut Tofu and Broccoli Rice",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "Crispy tofu and broccoli in a quick peanut-lime sauce.",
+      "category": "Rice bowl",
+      "ingredients": [
+        "280g firm tofu, cubed",
+        "250g broccoli florets",
+        "1 tbsp oil",
+        "2 tbsp peanut butter",
+        "2 tbsp soy sauce",
+        "1 lime, juice",
+        "1 tsp maple syrup",
+        "100ml hot water",
+        "250g cooked rice",
+        "2 spring onions"
+      ],
+      "steps": [
+        "Fry tofu in oil for 7 minutes until golden.",
+        "Steam or microwave broccoli until just tender, about 4 minutes.",
+        "Whisk peanut butter, soy sauce, lime, maple syrup and hot water.",
+        "Add broccoli and sauce to the tofu and toss until hot and coated.",
+        "Serve over rice with spring onions."
+      ],
+      "id": "builtin-thai-peanut-tofu-and-broccoli-rice",
+      "builtIn": true
+    },
+    {
+      "title": "Tomato and Coconut Lentil Curry",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A mellow tomato curry with red lentils and creamy coconut.",
+      "category": "Curry",
+      "ingredients": [
+        "1 tbsp oil",
+        "1 onion, diced",
+        "2 garlic cloves, minced",
+        "1 tbsp curry powder",
+        "200g red lentils, rinsed",
+        "1 x 400g tin chopped tomatoes",
+        "400ml vegetable stock",
+        "200ml coconut milk",
+        "100g spinach",
+        "250g rice"
+      ],
+      "steps": [
+        "Cook rice according to the packet.",
+        "Heat oil and cook onion for 4 minutes; add garlic and curry powder.",
+        "Stir in lentils, tomatoes and stock. Simmer for 15 minutes, stirring occasionally.",
+        "Add coconut milk and cook for 3 minutes until creamy and lentils are tender.",
+        "Stir in spinach until wilted and serve with rice."
+      ],
+      "id": "builtin-tomato-and-coconut-lentil-curry",
+      "builtIn": true
+    },
+    {
+      "title": "Tomato, Spinach and Chickpea Shakshuka-Style Skillet",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A rich spiced tomato and chickpea skillet finished with spinach.",
+      "category": "One-pan",
+      "ingredients": [
+        "1 tbsp olive oil",
+        "1 onion, diced",
+        "1 red pepper, diced",
+        "2 garlic cloves",
+        "1 tsp ground cumin",
+        "1 tsp smoked paprika",
+        "1 x 400g tin chopped tomatoes",
+        "1 x 400g tin chickpeas, drained",
+        "100g spinach",
+        "15g parsley"
+      ],
+      "steps": [
+        "Heat oil in a large lidded frying pan and cook onion and pepper for 5 minutes.",
+        "Add garlic, cumin and paprika and stir for 30 seconds.",
+        "Add tomatoes and chickpeas; simmer uncovered for 12 minutes until thick.",
+        "Stir in spinach until wilted and season well.",
+        "Finish with parsley and serve with warm flatbread."
+      ],
+      "id": "builtin-tomato-spinach-and-chickpea-shakshuka-style-skillet",
+      "builtIn": true
+    },
+    {
+      "title": "Tuscan Butter Bean and Kale Pappardelle",
+      "servings": 4,
+      "time": "25 minutes",
+      "description": "A rustic tomato and bean sauce with ribbons of pasta and greens.",
+      "category": "Pasta",
+      "ingredients": [
+        "350g pappardelle",
+        "1 x 400g tin butter beans, drained",
+        "1 x 400g tin chopped tomatoes",
+        "1 small onion, diced",
+        "2 garlic cloves",
+        "100g kale, chopped",
+        "1 tsp dried rosemary",
+        "1 tbsp olive oil",
+        "1 tbsp balsamic vinegar"
+      ],
+      "steps": [
+        "Cook pappardelle in salted boiling water until tender.",
+        "Cook onion in olive oil for 4 minutes, then add garlic and rosemary.",
+        "Add tomatoes, butter beans and balsamic vinegar; simmer for 10 minutes.",
+        "Stir in kale and cook for 3 minutes until tender.",
+        "Toss with drained pasta and season with black pepper."
+      ],
+      "id": "builtin-tuscan-butter-bean-and-kale-pappardelle",
+      "builtIn": true
+    },
+    {
+      "title": "Aubergine and Chickpea Tomato Masala",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "Soft aubergine and chickpeas in a punchy tomato masala.",
+      "category": "Curry",
+      "ingredients": [
+        "1 aubergine, 2cm cubes",
+        "1 tbsp oil",
+        "1 onion, diced",
+        "2 garlic cloves, minced",
+        "1 tbsp garam masala",
+        "1 tsp ground cumin",
+        "1 x 400g tin chopped tomatoes",
+        "1 x 400g tin chickpeas, drained",
+        "100ml water",
+        "250g rice"
+      ],
+      "steps": [
+        "Heat oil in a wide pan and cook aubergine for 7 minutes until golden and softening.",
+        "Add onion and cook for 3 minutes, then stir in garlic and spices.",
+        "Add tomatoes, chickpeas and water. Simmer for 12–15 minutes until aubergine is tender.",
+        "Cook rice according to the packet while the curry simmers.",
+        "Season and serve together."
+      ],
+      "id": "builtin-aubergine-and-chickpea-tomato-masala",
+      "builtIn": true
+    },
+    {
+      "title": "Cajun Potato and Bean Skillet",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "Crispy potatoes with kidney beans, peppers and Cajun spice.",
+      "category": "One-pan",
+      "ingredients": [
+        "600g baby potatoes, halved",
+        "1 tbsp oil",
+        "1 red pepper, diced",
+        "1 onion, diced",
+        "1 x 400g tin kidney beans, drained",
+        "2 tsp Cajun seasoning",
+        "200g passata",
+        "100ml vegetable stock",
+        "15g parsley"
+      ],
+      "steps": [
+        "Parboil potatoes for 8 minutes, then drain.",
+        "Heat oil in a large lidded frying pan and cook potatoes cut-side down for 6 minutes until golden.",
+        "Add pepper and onion and cook for 4 minutes.",
+        "Stir in Cajun seasoning, kidney beans, passata and stock. Cover and simmer for 8 minutes.",
+        "Season and finish with parsley."
+      ],
+      "id": "builtin-cajun-potato-and-bean-skillet",
+      "builtIn": true
+    },
+    {
+      "title": "Creamy Leek and Potato Soup",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "A simple comforting soup with soft leeks and creamy potatoes.",
+      "category": "Soup",
+      "ingredients": [
+        "1 tbsp olive oil",
+        "2 leeks, sliced and washed",
+        "1 onion, diced",
+        "500g potatoes, peeled and diced",
+        "800ml vegetable stock",
+        "150ml oat cream",
+        "1 tsp dried thyme",
+        "15g chives"
+      ],
+      "steps": [
+        "Heat oil in a large saucepan and cook leeks and onion gently for 6 minutes.",
+        "Add potatoes, thyme and stock. Bring to a simmer.",
+        "Cook for 15 minutes until potatoes are very soft.",
+        "Blend half the soup for a chunky texture, or all of it for smooth soup.",
+        "Stir in oat cream, season and top with chives."
+      ],
+      "id": "builtin-creamy-leek-and-potato-soup",
+      "builtIn": true
+    },
+    {
       "title": "Creamy Lemon Orzo with Peas and Crispy Chickpeas",
       "servings": 4,
       "time": "30 minutes",
@@ -29,73 +1932,778 @@
         "Add the orzo and vegetable stock, then simmer for 10–12 minutes, stirring often (12 min).",
         "Stir in the peas and oat cream and cook for 3 minutes until hot (3 min).",
         "Add the zest and juice of the lemon, season to taste and serve topped with crispy chickpeas."
-      ]
+      ],
+      "id": "builtin-creamy-lemon-orzo-with-peas-and-crispy-chickpeas",
+      "builtIn": true
     },
     {
-      "title": "Smoky BBQ Jackfruit Loaded Potatoes",
+      "title": "Creamy Mushroom and Pea Pie Pots",
       "servings": 4,
-      "time": "55 minutes",
-      "description": "Fluffy baked potatoes loaded with smoky barbecue jackfruit, crunchy slaw and a cooling dairy-free dressing.",
-      "category": "Comfort Food",
+      "time": "30 minutes",
+      "description": "A quick creamy mushroom filling topped with crisp puff pastry squares.",
+      "category": "Bake",
       "ingredients": [
-        "4 large baking potatoes",
-        "2 x 400g tins young green jackfruit in water, drained",
-        "1 small red onion, sliced",
-        "150ml vegan BBQ sauce",
-        "1 tbsp tomato purée",
+        "300g mushrooms, sliced",
+        "1 onion, diced",
+        "1 tbsp olive oil",
+        "1 tbsp plain flour",
+        "250ml vegetable stock",
+        "100ml oat cream",
+        "100g frozen peas",
+        "1 tsp dried thyme",
+        "1 sheet vegan puff pastry",
+        "1 tbsp oat milk"
+      ],
+      "steps": [
+        "Heat oven to 220°C fan.",
+        "Cook mushrooms and onion in oil for 6 minutes until browned and soft.",
+        "Stir in flour, then gradually add stock and oat cream. Simmer until thick.",
+        "Stir in peas and thyme, divide between four ovenproof dishes and top with pastry squares.",
+        "Brush pastry with oat milk and bake for 12–15 minutes until puffed and golden."
+      ],
+      "id": "builtin-creamy-mushroom-and-pea-pie-pots",
+      "builtIn": true
+    },
+    {
+      "title": "Creamy Sweetcorn and Potato Chowder",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "A thick, comforting chowder with sweetcorn and tender potatoes.",
+      "category": "Soup",
+      "ingredients": [
+        "1 tbsp olive oil",
+        "1 onion, diced",
+        "400g potatoes, small cubes",
+        "200g sweetcorn",
+        "700ml vegetable stock",
+        "200ml oat milk",
         "1 tsp smoked paprika",
-        "2 tbsp olive oil",
-        "150g vegan yoghurt",
-        "150g white cabbage, finely shredded",
+        "2 spring onions, sliced",
+        "1 tbsp plain flour"
+      ],
+      "steps": [
+        "Heat oil in a saucepan and cook onion for 4 minutes.",
+        "Stir in flour and smoked paprika, then gradually add stock.",
+        "Add potatoes and simmer for 12–15 minutes until tender.",
+        "Add sweetcorn and oat milk; simmer gently for 4 minutes.",
+        "Mash a few potato pieces against the side to thicken, season and top with spring onions."
+      ],
+      "id": "builtin-creamy-sweetcorn-and-potato-chowder",
+      "builtIn": true
+    },
+    {
+      "title": "Crispy BBQ Chickpea Loaded Sweet Potatoes",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "Baked sweet potatoes topped with smoky barbecue chickpeas and slaw.",
+      "category": "Traybake",
+      "ingredients": [
+        "4 medium sweet potatoes",
+        "1 x 400g tin chickpeas, drained",
+        "3 tbsp vegan BBQ sauce",
+        "1 tsp smoked paprika",
+        "150g white cabbage, shredded",
         "1 carrot, grated",
-        "1 tbsp lemon juice",
+        "3 tbsp vegan mayonnaise",
+        "1 tsp lemon juice"
+      ],
+      "steps": [
+        "Heat oven to 220°C fan. Prick sweet potatoes and microwave for 8 minutes, turning halfway, then bake for 12 minutes until soft.",
+        "Toss chickpeas with BBQ sauce and smoked paprika; roast on a tray for 12 minutes.",
+        "Mix cabbage and carrot with vegan mayonnaise and lemon juice.",
+        "Split the sweet potatoes and fluff the centres with a fork.",
+        "Pile on BBQ chickpeas and crunchy slaw."
+      ],
+      "id": "builtin-crispy-bbq-chickpea-loaded-sweet-potatoes",
+      "builtIn": true
+    },
+    {
+      "title": "Crispy Gnocchi and Mediterranean Vegetable Tray",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "Gnocchi roasts until crisp with courgette, peppers and tomatoes.",
+      "category": "Traybake",
+      "ingredients": [
+        "500g vegan potato gnocchi",
+        "1 courgette, diced",
+        "1 red pepper, diced",
+        "200g cherry tomatoes",
+        "1 red onion, wedges",
+        "2 tbsp olive oil",
+        "1 tsp dried oregano",
+        "2 tbsp vegan pesto",
+        "15g basil"
+      ],
+      "steps": [
+        "Heat oven to 220°C fan.",
+        "Toss gnocchi, courgette, pepper, tomatoes and onion with olive oil and oregano.",
+        "Spread in a large roasting tray and roast for 20–22 minutes, turning once.",
+        "Dollop over vegan pesto and return to the oven for 2 minutes.",
+        "Finish with fresh basil and black pepper."
+      ],
+      "id": "builtin-crispy-gnocchi-and-mediterranean-vegetable-tray",
+      "builtIn": true
+    },
+    {
+      "title": "Crispy Gochujang Cauliflower Tacos",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "Crunchy cauliflower bites coated in a sticky Korean-inspired glaze.",
+      "category": "Tacos",
+      "ingredients": [
+        "1 cauliflower, small florets",
+        "3 tbsp plain flour",
+        "100ml oat milk",
+        "80g panko breadcrumbs",
+        "1 tbsp oil",
+        "1 tbsp gochujang",
+        "2 tbsp maple syrup",
+        "1 tbsp soy sauce",
+        "8 small tortillas",
+        "150g red cabbage, shredded"
+      ],
+      "steps": [
+        "Heat oven to 220°C fan. Dip cauliflower in oat milk, then flour, then panko.",
+        "Arrange on a lined tray, drizzle with oil and bake for 20 minutes, turning halfway.",
+        "Mix gochujang, maple syrup and soy sauce with 1 tbsp water.",
+        "Toss hot cauliflower in the glaze.",
+        "Serve in warm tortillas with shredded cabbage."
+      ],
+      "id": "builtin-crispy-gochujang-cauliflower-tacos",
+      "builtIn": true
+    },
+    {
+      "title": "Crispy Lentil and Carrot Burgers",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "Budget-friendly lentil patties with grated carrot and cumin.",
+      "category": "Burgers",
+      "ingredients": [
+        "1 x 400g tin green lentils, drained",
+        "1 carrot, grated",
+        "40g oats",
+        "1 tbsp tomato purée",
+        "1 tsp ground cumin",
+        "1 tsp smoked paprika",
+        "2 tbsp plain flour",
+        "1 tbsp oil",
+        "4 burger buns",
+        "1 lettuce"
+      ],
+      "steps": [
+        "Mash lentils roughly in a bowl, leaving some texture.",
+        "Mix in carrot, oats, tomato purée, cumin, paprika and flour. Shape into 4 firm patties.",
+        "Heat oil in a frying pan and cook patties for 4–5 minutes per side until browned and hot through.",
+        "Toast burger buns.",
+        "Serve patties in buns with lettuce and your favourite vegan sauce."
+      ],
+      "id": "builtin-crispy-lentil-and-carrot-burgers",
+      "builtIn": true
+    },
+    {
+      "title": "Crispy Panko Aubergine with Tomato Couscous",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "Crunchy aubergine slices with herby couscous and tomato salad.",
+      "category": "Bowl",
+      "ingredients": [
+        "1 large aubergine, 1cm slices",
+        "50g plain flour",
+        "100ml oat milk",
+        "80g panko breadcrumbs",
+        "1 tbsp oil",
+        "200g couscous",
+        "250ml vegetable stock",
+        "200g cherry tomatoes",
+        "15g parsley",
+        "1 lemon"
+      ],
+      "steps": [
+        "Heat oven to 220°C fan. Dip aubergine slices in flour, oat milk and panko.",
+        "Arrange on a lined tray, brush with oil and bake for 20 minutes, turning once.",
+        "Cover couscous with hot stock for 5 minutes, then fluff.",
+        "Mix chopped tomatoes with parsley and lemon juice and fold through couscous.",
+        "Serve crisp aubergine over the couscous."
+      ],
+      "id": "builtin-crispy-panko-aubergine-with-tomato-couscous",
+      "builtIn": true
+    },
+    {
+      "title": "Easy Vegan Enchilada Pasta Bake",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "A one-dish pasta bake with black beans, sweetcorn and enchilada flavours.",
+      "category": "Bake",
+      "ingredients": [
+        "300g pasta shapes",
+        "1 x 400g tin black beans, drained",
+        "150g sweetcorn",
+        "200g passata",
+        "150g salsa",
+        "1 tsp smoked paprika",
+        "1 tsp ground cumin",
+        "100g grated vegan cheese",
+        "1 red pepper, diced"
+      ],
+      "steps": [
+        "Heat oven to 200°C fan. Cook pasta for 2 minutes less than the packet instructions; drain.",
+        "Mix passata, salsa, paprika and cumin in a large bowl.",
+        "Stir in pasta, black beans, sweetcorn and pepper.",
+        "Transfer to an ovenproof dish and scatter over vegan cheese.",
+        "Bake for 15 minutes until bubbling and golden on top."
+      ],
+      "id": "builtin-easy-vegan-enchilada-pasta-bake",
+      "builtIn": true
+    },
+    {
+      "title": "Golden Cauliflower and Red Lentil Soup",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "A filling gently spiced soup with cauliflower and red lentils.",
+      "category": "Soup",
+      "ingredients": [
+        "1 tbsp oil",
+        "1 onion, diced",
+        "1 small cauliflower, florets",
+        "150g red lentils, rinsed",
+        "1 tsp ground turmeric",
+        "1 tsp ground cumin",
+        "900ml vegetable stock",
+        "100ml coconut milk",
+        "1 lemon"
+      ],
+      "steps": [
+        "Heat oil in a saucepan and cook onion for 4 minutes.",
+        "Add cauliflower, lentils, turmeric and cumin; stir for 1 minute.",
+        "Pour in stock and simmer for 18–20 minutes until lentils and cauliflower are soft.",
+        "Blend half the soup for a thick, textured finish.",
+        "Stir in coconut milk and lemon juice; season to taste."
+      ],
+      "id": "builtin-golden-cauliflower-and-red-lentil-soup",
+      "builtIn": true
+    },
+    {
+      "title": "Harissa Roasted Cauliflower Couscous",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "Spiced cauliflower with fluffy couscous and lemony chickpeas.",
+      "category": "Traybake",
+      "ingredients": [
+        "1 large cauliflower, florets",
+        "1 x 400g tin chickpeas, drained",
+        "1 tbsp rose harissa",
+        "2 tbsp olive oil",
+        "250g couscous",
+        "300ml vegetable stock",
+        "1 lemon",
+        "15g parsley",
+        "2 tbsp tahini"
+      ],
+      "steps": [
+        "Heat oven to 220°C fan. Toss cauliflower and chickpeas with harissa and olive oil.",
+        "Roast for 22–25 minutes, turning once, until browned and tender.",
+        "Put couscous in a bowl, pour over hot stock, cover for 5 minutes and fluff.",
+        "Mix tahini with lemon juice and 2 tbsp water to make a drizzle.",
+        "Serve roast vegetables over couscous with parsley and tahini sauce."
+      ],
+      "id": "builtin-harissa-roasted-cauliflower-couscous",
+      "builtIn": true
+    },
+    {
+      "title": "Lemon Garlic Butter Bean Orzo Bake",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "A bright one-pot orzo bake with creamy beans and lemon.",
+      "category": "Bake",
+      "ingredients": [
+        "250g orzo",
+        "1 x 400g tin butter beans, drained",
+        "1 courgette, diced",
+        "2 garlic cloves, minced",
+        "700ml vegetable stock",
+        "1 lemon, zest and juice",
+        "100g baby spinach",
+        "2 tbsp nutritional yeast",
+        "1 tbsp olive oil"
+      ],
+      "steps": [
+        "Heat oven to 200°C fan.",
+        "Mix orzo, butter beans, courgette, garlic, stock, lemon zest and olive oil in an ovenproof dish.",
+        "Bake uncovered for 20 minutes, stirring once halfway, until orzo is tender.",
+        "Stir in spinach, nutritional yeast and lemon juice.",
+        "Rest for 3 minutes to thicken, season and serve."
+      ],
+      "id": "builtin-lemon-garlic-butter-bean-orzo-bake",
+      "builtIn": true
+    },
+    {
+      "title": "Mediterranean Tomato and Butter Bean Bake",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "Butter beans baked in garlicky tomato sauce with olives and herbs.",
+      "category": "Bake",
+      "ingredients": [
+        "1 tbsp olive oil",
+        "1 red onion, sliced",
+        "3 garlic cloves, sliced",
+        "1 x 400g tin chopped tomatoes",
+        "2 x 400g tins butter beans, drained",
+        "60g pitted olives",
+        "1 tsp dried oregano",
+        "100g spinach",
+        "1 tbsp balsamic vinegar",
+        "15g parsley"
+      ],
+      "steps": [
+        "Heat oven to 200°C fan.",
+        "Cook onion in olive oil for 5 minutes, then add garlic for 1 minute.",
+        "Stir in tomatoes, butter beans, olives, oregano and balsamic vinegar.",
+        "Transfer to an ovenproof dish and bake for 15 minutes until bubbling.",
+        "Fold in spinach until wilted and finish with parsley."
+      ],
+      "id": "builtin-mediterranean-tomato-and-butter-bean-bake",
+      "builtIn": true
+    },
+    {
+      "title": "Miso Aubergine and Rice Bowls",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "Tender miso-glazed aubergine with rice and spring onions.",
+      "category": "Rice bowl",
+      "ingredients": [
+        "2 aubergines, cut into 2cm cubes",
+        "1 tbsp oil",
+        "1 tbsp white miso",
+        "2 tbsp soy sauce",
+        "1 tbsp maple syrup",
+        "1 tbsp rice vinegar",
+        "300g basmati rice",
+        "2 spring onions",
+        "1 tsp sesame seeds"
+      ],
+      "steps": [
+        "Heat oven to 220°C fan. Toss aubergine with oil and roast for 18–20 minutes until soft and browned.",
+        "Cook rice according to the packet.",
+        "Mix miso, soy sauce, maple syrup and rice vinegar with 2 tbsp water.",
+        "Toss hot aubergine with the glaze in a pan for 1 minute until coated.",
+        "Serve over rice with spring onions and sesame seeds."
+      ],
+      "id": "builtin-miso-aubergine-and-rice-bowls",
+      "builtIn": true
+    },
+    {
+      "title": "Peanut Coconut Sweet Potato Curry",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "A rich but balanced curry with peanut butter, coconut and sweet potato.",
+      "category": "Curry",
+      "ingredients": [
+        "1 tbsp oil",
+        "1 onion, diced",
+        "1 sweet potato, 2cm cubes",
+        "1 tbsp curry powder",
+        "1 x 400ml tin coconut milk",
+        "250ml vegetable stock",
+        "2 tbsp peanut butter",
+        "1 x 400g tin chickpeas, drained",
+        "100g spinach",
+        "250g rice"
+      ],
+      "steps": [
+        "Cook rice according to the packet.",
+        "Heat oil and soften onion for 4 minutes, then add curry powder.",
+        "Add sweet potato, coconut milk and stock. Simmer for 12 minutes.",
+        "Stir in peanut butter and chickpeas; cook for 5 minutes until the potato is tender.",
+        "Fold in spinach until wilted and serve with rice."
+      ],
+      "id": "builtin-peanut-coconut-sweet-potato-curry",
+      "builtIn": true
+    },
+    {
+      "title": "Quick Katsu-Style Crispy Tofu Bowls",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "Golden tofu with a simple sweet curry sauce and rice.",
+      "category": "Rice bowl",
+      "ingredients": [
+        "280g firm tofu, sliced",
+        "3 tbsp plain flour",
+        "60g panko breadcrumbs",
+        "1 tbsp oil",
+        "1 onion, diced",
+        "1 carrot, grated",
+        "1 tbsp mild curry powder",
+        "1 tbsp tomato purée",
+        "300ml vegetable stock",
+        "250g basmati rice"
+      ],
+      "steps": [
+        "Cook rice according to the packet.",
+        "Coat tofu slices in flour, dip in a little water, then press into panko.",
+        "Pan-fry tofu in oil for 3–4 minutes per side until crisp; set aside.",
+        "Cook onion and carrot in the same pan for 4 minutes. Stir in curry powder and tomato purée.",
+        "Add stock and simmer for 5 minutes until saucy. Serve sauce and crispy tofu over rice."
+      ],
+      "id": "builtin-quick-katsu-style-crispy-tofu-bowls",
+      "builtIn": true
+    },
+    {
+      "title": "Quick Smoky Three-Bean Chilli",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "A hearty three-bean chilli with smoky spices and simple toppings.",
+      "category": "Chilli",
+      "ingredients": [
+        "1 tbsp oil",
+        "1 onion, diced",
+        "1 red pepper, diced",
+        "2 tsp smoked paprika",
+        "1 tsp ground cumin",
+        "1 x 400g tin kidney beans, drained",
+        "1 x 400g tin black beans, drained",
+        "1 x 400g tin chopped tomatoes",
+        "150ml vegetable stock",
+        "250g rice"
+      ],
+      "steps": [
+        "Cook rice according to the packet.",
+        "Heat oil in a saucepan and cook onion and pepper for 5 minutes.",
+        "Add smoked paprika and cumin and stir for 30 seconds.",
+        "Add beans, tomatoes and stock. Simmer for 18 minutes until thick.",
+        "Season and serve with rice, avocado or coriander if available."
+      ],
+      "id": "builtin-quick-smoky-three-bean-chilli",
+      "builtIn": true
+    },
+    {
+      "title": "Quick Vegan Sausage and Mash with Onion Gravy",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "A classic comfort dinner with plant sausages and easy onion gravy.",
+      "category": "Comfort food",
+      "ingredients": [
+        "8 vegan sausages",
+        "700g potatoes, peeled and cubed",
+        "100ml oat milk",
+        "1 tbsp vegan butter",
+        "2 onions, thinly sliced",
+        "1 tbsp plain flour",
+        "500ml vegetable stock",
+        "1 tsp soy sauce",
+        "1 tsp balsamic vinegar"
+      ],
+      "steps": [
+        "Boil potatoes for 15 minutes until tender. Cook sausages according to the packet.",
+        "Drain potatoes and mash with oat milk, vegan butter and seasoning.",
+        "Meanwhile cook onions slowly in a frying pan for 8 minutes until golden.",
+        "Stir flour into onions, then gradually add stock, soy sauce and balsamic vinegar. Simmer until thick.",
+        "Serve sausages over mash with onion gravy."
+      ],
+      "id": "builtin-quick-vegan-sausage-and-mash-with-onion-gravy",
+      "builtIn": true
+    },
+    {
+      "title": "Roasted Veg and Hummus Couscous Wraps",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "Sweet roasted vegetables and hummus in soft wraps.",
+      "category": "Wraps",
+      "ingredients": [
+        "1 courgette, sliced",
+        "1 red pepper, sliced",
+        "1 red onion, wedges",
+        "1 tbsp olive oil",
+        "1 tsp smoked paprika",
+        "200g couscous",
+        "250ml vegetable stock",
+        "4 tortilla wraps",
+        "150g hummus",
+        "1 lemon"
+      ],
+      "steps": [
+        "Heat oven to 220°C fan. Toss courgette, pepper and onion with oil and paprika.",
+        "Roast vegetables for 18–20 minutes until tender and browned.",
+        "Cover couscous with hot stock for 5 minutes, then fluff with a fork and add lemon juice.",
+        "Spread hummus over wraps and add couscous and roasted vegetables.",
+        "Roll tightly and serve warm or cold."
+      ],
+      "id": "builtin-roasted-veg-and-hummus-couscous-wraps",
+      "builtIn": true
+    },
+    {
+      "title": "Smoky Lentil and Sweet Potato Chilli",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "A hearty chilli with sweet potato, lentils and warming spices.",
+      "category": "Chilli",
+      "ingredients": [
+        "1 tbsp oil",
+        "1 onion, diced",
+        "1 sweet potato, 1cm cubes",
+        "1 red pepper, diced",
+        "1 tsp smoked paprika",
+        "1 tsp ground cumin",
+        "150g red lentils, rinsed",
+        "1 x 400g tin chopped tomatoes",
+        "600ml vegetable stock",
+        "15g coriander"
+      ],
+      "steps": [
+        "Heat oil in a saucepan and cook onion, sweet potato and pepper for 5 minutes.",
+        "Add smoked paprika and cumin and stir for 30 seconds.",
+        "Add lentils, tomatoes and stock. Bring to a simmer.",
+        "Cook for 18–20 minutes, stirring often, until lentils and sweet potato are tender.",
+        "Season and serve with coriander and rice or bread."
+      ],
+      "id": "builtin-smoky-lentil-and-sweet-potato-chilli",
+      "builtIn": true
+    },
+    {
+      "title": "Smoky Red Pepper and Lentil Rigatoni",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "A smoky, hearty tomato sauce made substantial with lentils.",
+      "category": "Pasta",
+      "ingredients": [
+        "350g rigatoni",
+        "1 tbsp olive oil",
+        "1 red pepper, diced",
+        "1 red onion, diced",
+        "2 garlic cloves, minced",
+        "1 x 400g tin chopped tomatoes",
+        "1 x 400g tin green lentils, drained",
+        "1 tsp smoked paprika",
+        "1 tbsp tomato purée",
         "Salt and black pepper"
       ],
       "steps": [
-        "Heat the oven to 200°C fan.",
-        "Scrub the potatoes, prick them several times with a fork and rub with 1 tbsp oil and salt.",
-        "Bake the potatoes for 45–55 minutes until the centres are soft (50 min).",
-        "Pull the jackfruit pieces apart with two forks and remove any tough core pieces.",
-        "Heat the remaining oil in a frying pan over medium heat.",
-        "Cook the red onion for 4 minutes, then add jackfruit, tomato purée and smoked paprika.",
-        "Stir in the BBQ sauce and 3 tbsp water, then simmer for 12 minutes, breaking up the jackfruit as it softens (12 min).",
-        "Mix the cabbage and carrot with the vegan yoghurt and lemon juice; season lightly.",
-        "Split the baked potatoes, fluff the centres with a fork and spoon over the BBQ jackfruit.",
-        "Serve with the crunchy slaw."
-      ]
+        "Cook the rigatoni in salted boiling water until al dente.",
+        "Meanwhile heat the oil in a saucepan and cook the pepper and onion for 5 minutes.",
+        "Add garlic, paprika and tomato purée; stir for 30 seconds.",
+        "Add tomatoes and lentils, then simmer for 12 minutes until thick and rich.",
+        "Toss with the drained pasta, season and serve with black pepper."
+      ],
+      "id": "builtin-smoky-red-pepper-and-lentil-rigatoni",
+      "builtIn": true
     },
     {
-      "title": "Golden Cauliflower and Red Lentil Dahl",
+      "title": "Sticky Maple Mustard Tofu and Roast Carrots",
       "servings": 4,
-      "time": "40 minutes",
-      "description": "A warming, gently spiced red lentil dahl with roasted cauliflower and coconut, ideal with rice or flatbreads.",
-      "category": "Curry",
+      "time": "30 minutes",
+      "description": "Sweet mustard-glazed tofu with caramelised carrots and couscous.",
+      "category": "Traybake",
       "ingredients": [
-        "250g red split lentils, rinsed",
-        "1 medium cauliflower, cut into florets",
+        "280g firm tofu, cubed",
+        "400g carrots, cut into batons",
+        "1 tbsp olive oil",
+        "1 tbsp wholegrain mustard",
+        "1 tbsp maple syrup",
+        "1 tbsp soy sauce",
+        "200g couscous",
+        "250ml vegetable stock",
+        "15g parsley"
+      ],
+      "steps": [
+        "Heat oven to 220°C fan. Toss carrots with half the oil and roast for 10 minutes.",
+        "Mix mustard, maple syrup and soy sauce. Toss tofu in the glaze.",
+        "Add tofu to the tray and roast for 15 minutes more, turning once.",
+        "Cover couscous with hot stock for 5 minutes, then fluff.",
+        "Serve tofu and carrots over couscous with parsley."
+      ],
+      "id": "builtin-sticky-maple-mustard-tofu-and-roast-carrots",
+      "builtIn": true
+    },
+    {
+      "title": "Sweet Chilli Cauliflower Rice Bowls",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "Sticky roasted cauliflower with rice and crunchy cucumber.",
+      "category": "Bowl",
+      "ingredients": [
+        "1 cauliflower, florets",
+        "2 tbsp sweet chilli sauce",
+        "1 tbsp soy sauce",
+        "1 tbsp oil",
+        "250g basmati rice",
+        "1 cucumber, sliced",
+        "1 carrot, grated",
+        "2 spring onions",
+        "1 tsp sesame seeds"
+      ],
+      "steps": [
+        "Heat oven to 220°C fan. Toss cauliflower with oil and roast for 20 minutes until browned.",
+        "Mix sweet chilli sauce and soy sauce. Toss with the hot cauliflower and roast for 3 minutes more.",
+        "Cook rice according to the packet.",
+        "Divide rice between bowls and top with cauliflower, cucumber and carrot.",
+        "Finish with spring onions and sesame seeds."
+      ],
+      "id": "builtin-sweet-chilli-cauliflower-rice-bowls",
+      "builtIn": true
+    },
+    {
+      "title": "Sweet Chilli Tempeh and Crunchy Slaw Wraps",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "Crispy tempeh glazed with sweet chilli and lime, tucked into wraps with a fresh crunchy slaw.",
+      "category": "Wraps",
+      "ingredients": [
+        "400g tempeh",
+        "8 medium tortilla wraps",
+        "3 tbsp cornflour",
+        "2 tbsp vegetable oil",
+        "4 tbsp sweet chilli sauce",
+        "1 tbsp soy sauce",
+        "1 lime",
+        "150g white cabbage, shredded",
+        "1 carrot, grated",
+        "2 spring onions, sliced",
+        "100g vegan mayonnaise"
+      ],
+      "steps": [
+        "Cut the tempeh into thin bite-sized strips.",
+        "Toss the tempeh with cornflour until lightly coated.",
+        "Heat the vegetable oil in a frying pan over medium-high heat.",
+        "Fry the tempeh for 6–8 minutes, turning until golden and crisp (8 min).",
+        "Mix the sweet chilli sauce, soy sauce and juice of half the lime.",
+        "Pour the sauce over the tempeh and toss for 1 minute until sticky.",
+        "Mix the cabbage, carrot and spring onions with vegan mayonnaise and the remaining lime juice.",
+        "Warm the tortilla wraps in a dry pan for 20 seconds per side.",
+        "Fill the wraps with slaw and sticky tempeh, then serve."
+      ],
+      "id": "builtin-sweet-chilli-tempeh-and-crunchy-slaw-wraps",
+      "builtIn": true
+    },
+    {
+      "title": "Sweet Potato and Red Lentil Dhal",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "Soft sweet potato and red lentils in a warmly spiced one-pot dhal.",
+      "category": "Dhal",
+      "ingredients": [
+        "1 tbsp oil",
         "1 onion, diced",
-        "3 garlic cloves, minced",
+        "1 sweet potato, 2cm cubes",
+        "200g red lentils, rinsed",
+        "1 tbsp mild curry powder",
+        "1 x 400g tin chopped tomatoes",
+        "700ml vegetable stock",
+        "100ml coconut milk",
+        "15g coriander"
+      ],
+      "steps": [
+        "Heat oil in a saucepan and soften onion for 4 minutes.",
+        "Add curry powder and sweet potato; stir for 1 minute.",
+        "Add lentils, tomatoes and stock. Simmer for 20 minutes, stirring often, until lentils are soft.",
+        "Stir in coconut milk and simmer for 2 minutes. Add a splash of water if too thick.",
+        "Season and serve with coriander and rice or flatbreads."
+      ],
+      "id": "builtin-sweet-potato-and-red-lentil-dhal",
+      "builtIn": true
+    },
+    {
+      "title": "Thai Peanut Tofu and Vegetable Noodles",
+      "servings": 4,
+      "time": "30 minutes",
+      "description": "A creamy peanut-lime sauce coats noodles, tofu and colourful stir-fried vegetables.",
+      "category": "Asian",
+      "ingredients": [
+        "300g rice noodles",
+        "400g firm tofu",
+        "1 red pepper, sliced",
+        "1 carrot, cut into matchsticks",
+        "150g mangetout",
+        "3 tbsp smooth peanut butter",
+        "2 tbsp soy sauce",
+        "1 tbsp maple syrup",
+        "1 lime",
+        "1 garlic clove, minced",
         "1 tbsp fresh ginger, grated",
-        "400ml tin coconut milk",
-        "500ml vegetable stock",
-        "2 tbsp mild curry powder",
-        "1 tsp ground cumin",
         "1 tbsp vegetable oil",
+        "150ml hot water",
+        "2 tbsp chopped peanuts"
+      ],
+      "steps": [
+        "Drain and press the tofu for 10 minutes, then cut into cubes.",
+        "Prepare the noodles according to the packet instructions and drain.",
+        "Mix peanut butter, soy sauce, maple syrup, lime juice, garlic, ginger and hot water until smooth.",
+        "Heat the oil in a wok or large frying pan over medium-high heat.",
+        "Fry the tofu for 6–8 minutes until golden (8 min).",
+        "Add the pepper, carrot and mangetout and stir-fry for 4 minutes.",
+        "Add the noodles and peanut sauce.",
+        "Toss for 2 minutes until everything is hot and coated (2 min).",
+        "Serve with chopped peanuts."
+      ],
+      "id": "builtin-thai-peanut-tofu-and-vegetable-noodles",
+      "builtIn": true
+    },
+    {
+      "title": "Cajun Sweet Potato and Black Bean Rice Skillet",
+      "servings": 4,
+      "time": "35 minutes",
+      "description": "A one-pan smoky Cajun rice dish with sweet potato, black beans, peppers and a squeeze of lime.",
+      "category": "One Pot",
+      "ingredients": [
+        "250g long-grain rice",
+        "1 large sweet potato, peeled and diced small",
+        "1 x 400g tin black beans, drained",
+        "1 red pepper, diced",
+        "1 onion, diced",
+        "2 garlic cloves, minced",
+        "600ml vegetable stock",
+        "1 tbsp Cajun seasoning",
+        "1 tbsp tomato purée",
+        "1 tbsp olive oil",
         "1 lime",
         "Salt and black pepper"
       ],
       "steps": [
-        "Heat the oven to 210°C fan.",
-        "Toss the cauliflower with half the oil, half the cumin and a pinch of salt.",
-        "Roast the cauliflower for 20–25 minutes until golden and tender (25 min).",
-        "Heat the remaining oil in a saucepan over medium heat.",
-        "Add the onion and cook for 5 minutes until softened.",
-        "Stir in the garlic, ginger, curry powder and remaining cumin for 1 minute.",
-        "Add the lentils, coconut milk and vegetable stock.",
-        "Bring to a gentle boil, then simmer for 18–20 minutes, stirring often, until the lentils are soft (20 min).",
-        "Stir in the lime juice and season with salt and pepper.",
-        "Spoon the roasted cauliflower over the dahl and serve."
-      ]
+        "Heat the olive oil in a large lidded frying pan or saucepan.",
+        "Add the onion, pepper and sweet potato and cook for 6 minutes.",
+        "Stir in the garlic, Cajun seasoning and tomato purée for 1 minute.",
+        "Add the rice and stir until coated in the spices.",
+        "Pour in the vegetable stock and bring to a boil.",
+        "Cover, reduce the heat to low and cook for 15 minutes without stirring (15 min).",
+        "Stir in the black beans, cover again and cook for 5 minutes (5 min).",
+        "Turn off the heat and leave covered for 5 minutes.",
+        "Fluff with a fork, squeeze over lime juice and season to taste."
+      ],
+      "id": "builtin-cajun-sweet-potato-and-black-bean-rice-skillet",
+      "builtIn": true
+    },
+    {
+      "title": "Coconut Lime Tofu and Vegetable Curry",
+      "servings": 4,
+      "time": "35 minutes",
+      "description": "A fragrant coconut curry with golden tofu, peppers and green beans, brightened with fresh lime.",
+      "category": "Curry",
+      "ingredients": [
+        "400g firm tofu",
+        "1 red pepper, sliced",
+        "200g green beans, trimmed",
+        "1 onion, diced",
+        "3 garlic cloves, minced",
+        "1 tbsp fresh ginger, grated",
+        "400ml tin coconut milk",
+        "150ml vegetable stock",
+        "2 tbsp mild curry paste, vegan",
+        "1 tbsp vegetable oil",
+        "1 lime",
+        "300g basmati rice",
+        "Salt"
+      ],
+      "steps": [
+        "Drain and press the tofu for 10 minutes, then cut into cubes.",
+        "Rinse the rice and cook according to the packet instructions.",
+        "Heat the oil in a large frying pan and fry the tofu for 6–8 minutes until golden; set aside (8 min).",
+        "Add the onion and pepper to the pan and cook for 5 minutes.",
+        "Add the garlic, ginger and curry paste and stir for 1 minute.",
+        "Pour in the coconut milk and vegetable stock.",
+        "Add the green beans and simmer for 8 minutes until nearly tender (8 min).",
+        "Return the tofu to the pan and simmer for 3 minutes until hot (3 min).",
+        "Squeeze in the lime juice, season to taste and serve with rice."
+      ],
+      "id": "builtin-coconut-lime-tofu-and-vegetable-curry",
+      "builtIn": true
     },
     {
       "title": "Crispy Gochujang Tofu Rice Bowls",
@@ -128,7 +2736,168 @@
         "Mix gochujang, soy sauce, maple syrup, rice vinegar, garlic and sesame oil with 2 tbsp water.",
         "Pour the sauce over the tofu and toss for 1–2 minutes until sticky.",
         "Serve over rice with cucumber and carrot, then sprinkle with sesame seeds."
-      ]
+      ],
+      "id": "builtin-crispy-gochujang-tofu-rice-bowls",
+      "builtIn": true
+    },
+    {
+      "title": "Easy Lentil Shepherd’s Pie",
+      "servings": 4,
+      "time": "35 minutes",
+      "description": "A rich lentil and vegetable filling under quick mashed potato.",
+      "category": "Bake",
+      "ingredients": [
+        "700g potatoes, peeled and cubed",
+        "1 tbsp olive oil",
+        "1 onion, diced",
+        "2 carrots, diced",
+        "1 x 400g tin green lentils, drained",
+        "200g frozen peas",
+        "2 tbsp tomato purée",
+        "300ml vegetable stock",
+        "1 tsp dried thyme",
+        "100ml oat milk"
+      ],
+      "steps": [
+        "Boil potatoes for 15 minutes until tender; drain and mash with oat milk and seasoning.",
+        "Meanwhile cook onion and carrots in oil for 5 minutes.",
+        "Stir in tomato purée, lentils, peas, thyme and stock; simmer for 8 minutes.",
+        "Spoon filling into an ovenproof dish and spread mash over the top.",
+        "Grill for 5–7 minutes until golden, or bake at 220°C fan for 12 minutes."
+      ],
+      "id": "builtin-easy-lentil-shepherd-s-pie",
+      "builtIn": true
+    },
+    {
+      "title": "Greek-Style Lemon Potato and Butter Bean Tray",
+      "servings": 4,
+      "time": "35 minutes",
+      "description": "Golden lemon potatoes and butter beans with oregano and tomatoes.",
+      "category": "Traybake",
+      "ingredients": [
+        "600g baby potatoes, halved",
+        "1 x 400g tin butter beans, drained",
+        "200g cherry tomatoes",
+        "1 red onion, wedges",
+        "2 tbsp olive oil",
+        "1 lemon, juice",
+        "1 tsp dried oregano",
+        "150ml vegetable stock",
+        "15g parsley"
+      ],
+      "steps": [
+        "Heat oven to 220°C fan. Toss potatoes and onion with olive oil and oregano in a roasting tray.",
+        "Roast for 15 minutes until the potatoes begin to brown.",
+        "Add butter beans, tomatoes, stock and lemon juice. Toss carefully.",
+        "Roast for another 15–18 minutes until potatoes are tender and tomatoes burst.",
+        "Finish with chopped parsley and black pepper."
+      ],
+      "id": "builtin-greek-style-lemon-potato-and-butter-bean-tray",
+      "builtIn": true
+    },
+    {
+      "title": "Roasted Carrot, Red Lentil and Coconut Soup",
+      "servings": 4,
+      "time": "35 minutes",
+      "description": "Naturally sweet roasted carrots blended with red lentils, coconut milk and warming ginger.",
+      "category": "Soup",
+      "ingredients": [
+        "700g carrots, peeled and chopped",
+        "200g red split lentils, rinsed",
+        "1 onion, cut into wedges",
+        "2 garlic cloves",
+        "1 tbsp fresh ginger, grated",
+        "400ml tin coconut milk",
+        "800ml vegetable stock",
+        "1 tbsp olive oil",
+        "1 tsp ground cumin",
+        "1 lime",
+        "Salt and black pepper"
+      ],
+      "steps": [
+        "Heat the oven to 210°C fan.",
+        "Toss the carrots and onion with olive oil and roast for 20 minutes until tender (20 min).",
+        "Place the lentils, garlic, ginger, cumin and vegetable stock in a large saucepan.",
+        "Bring to the boil and simmer for 15 minutes until the lentils are soft (15 min).",
+        "Add the roasted carrots and onion to the saucepan.",
+        "Pour in the coconut milk.",
+        "Blend carefully until smooth, adding a splash of water if too thick.",
+        "Warm gently for 2 minutes.",
+        "Add lime juice, season with salt and pepper and serve."
+      ],
+      "id": "builtin-roasted-carrot-red-lentil-and-coconut-soup",
+      "builtIn": true
+    },
+    {
+      "title": "Sausage and Butter Bean Tomato Casserole",
+      "servings": 4,
+      "time": "35 minutes",
+      "description": "A rustic one-pan casserole with vegan sausages, butter beans, tomatoes and herbs.",
+      "category": "Comfort Food",
+      "ingredients": [
+        "8 vegan sausages",
+        "2 x 400g tins butter beans, drained",
+        "1 onion, sliced",
+        "2 carrots, diced",
+        "2 garlic cloves, minced",
+        "400g tin chopped tomatoes",
+        "300ml vegetable stock",
+        "1 tbsp tomato purée",
+        "1 tsp dried thyme",
+        "1 tsp smoked paprika",
+        "1 tbsp olive oil",
+        "150g spinach",
+        "Salt and black pepper"
+      ],
+      "steps": [
+        "Heat the olive oil in a large lidded frying pan or casserole dish.",
+        "Brown the vegan sausages for 5–7 minutes, turning regularly, then set aside (7 min).",
+        "Add the onion and carrots and cook for 5 minutes.",
+        "Add the garlic, tomato purée, thyme and smoked paprika and stir for 1 minute.",
+        "Pour in the chopped tomatoes and vegetable stock.",
+        "Add the butter beans and return the sausages to the pan.",
+        "Cover and simmer gently for 15 minutes until the carrots are tender and sausages are cooked through (15 min).",
+        "Stir in the spinach until wilted.",
+        "Season with black pepper and serve."
+      ],
+      "id": "builtin-sausage-and-butter-bean-tomato-casserole",
+      "builtIn": true
+    },
+    {
+      "title": "Spicy Peanut and Sweet Potato Stew",
+      "servings": 4,
+      "time": "35 minutes",
+      "description": "A creamy West African-inspired stew with sweet potato, chickpeas, peanut butter and tomatoes.",
+      "category": "Stew",
+      "ingredients": [
+        "2 medium sweet potatoes, peeled and cubed",
+        "1 x 400g tin chickpeas, drained",
+        "1 onion, diced",
+        "2 garlic cloves, minced",
+        "400g tin chopped tomatoes",
+        "600ml vegetable stock",
+        "3 tbsp smooth peanut butter",
+        "1 tsp ground cumin",
+        "1 tsp smoked paprika",
+        "100g spinach",
+        "1 tbsp vegetable oil",
+        "1 lime",
+        "Salt and black pepper"
+      ],
+      "steps": [
+        "Heat the vegetable oil in a large saucepan over medium heat.",
+        "Add the onion and cook for 5 minutes until soft.",
+        "Add the garlic, cumin and smoked paprika and stir for 1 minute.",
+        "Add the sweet potato, chopped tomatoes and vegetable stock.",
+        "Bring to a boil, then simmer for 15 minutes until the sweet potato is tender (15 min).",
+        "Stir the peanut butter with a ladle of hot stew liquid until smooth.",
+        "Return the peanut mixture to the pan with the chickpeas.",
+        "Simmer for 5 minutes until thick and hot (5 min).",
+        "Stir in the spinach until wilted.",
+        "Add lime juice, season and serve."
+      ],
+      "id": "builtin-spicy-peanut-and-sweet-potato-stew",
+      "builtIn": true
     },
     {
       "title": "Tuscan White Bean and Kale Stew",
@@ -161,7 +2930,81 @@
         "Stir in the kale and cook for 4–5 minutes until tender (5 min).",
         "Lightly mash a few beans against the side of the pan to thicken the stew.",
         "Add lemon juice, season with salt and pepper and serve."
-      ]
+      ],
+      "id": "builtin-tuscan-white-bean-and-kale-stew",
+      "builtIn": true
+    },
+    {
+      "title": "Crispy Potato and Chickpea Shawarma Bowls",
+      "servings": 4,
+      "time": "40 minutes",
+      "description": "Spiced crispy potatoes and chickpeas with salad, fluffy couscous and a tahini-lemon drizzle.",
+      "category": "Middle Eastern",
+      "ingredients": [
+        "700g potatoes, cut into small cubes",
+        "1 x 400g tin chickpeas, drained",
+        "1 tbsp olive oil",
+        "2 tsp ground cumin",
+        "1 tsp smoked paprika",
+        "1 tsp ground coriander",
+        "250g couscous",
+        "300ml boiling vegetable stock",
+        "1 cucumber, diced",
+        "2 tomatoes, diced",
+        "3 tbsp tahini",
+        "1 lemon",
+        "1 garlic clove, minced",
+        "150ml water",
+        "Salt and black pepper"
+      ],
+      "steps": [
+        "Heat the oven to 220°C fan.",
+        "Toss potatoes and chickpeas with olive oil, cumin, paprika, coriander, salt and pepper.",
+        "Roast for 30 minutes, turning halfway, until the potatoes are crisp (30 min).",
+        "Place the couscous in a bowl and pour over the boiling stock.",
+        "Cover for 5 minutes, then fluff with a fork (5 min).",
+        "Whisk tahini, lemon juice, garlic and water until smooth, adding water gradually.",
+        "Dice the cucumber and tomatoes.",
+        "Divide couscous between bowls and top with the roasted potatoes and chickpeas.",
+        "Add cucumber and tomato, then drizzle with tahini sauce."
+      ],
+      "id": "builtin-crispy-potato-and-chickpea-shawarma-bowls",
+      "builtIn": true
+    },
+    {
+      "title": "Golden Cauliflower and Red Lentil Dahl",
+      "servings": 4,
+      "time": "40 minutes",
+      "description": "A warming, gently spiced red lentil dahl with roasted cauliflower and coconut, ideal with rice or flatbreads.",
+      "category": "Curry",
+      "ingredients": [
+        "250g red split lentils, rinsed",
+        "1 medium cauliflower, cut into florets",
+        "1 onion, diced",
+        "3 garlic cloves, minced",
+        "1 tbsp fresh ginger, grated",
+        "400ml tin coconut milk",
+        "500ml vegetable stock",
+        "2 tbsp mild curry powder",
+        "1 tsp ground cumin",
+        "1 tbsp vegetable oil",
+        "1 lime",
+        "Salt and black pepper"
+      ],
+      "steps": [
+        "Heat the oven to 210°C fan.",
+        "Toss the cauliflower with half the oil, half the cumin and a pinch of salt.",
+        "Roast the cauliflower for 20–25 minutes until golden and tender (25 min).",
+        "Heat the remaining oil in a saucepan over medium heat.",
+        "Add the onion and cook for 5 minutes until softened.",
+        "Stir in the garlic, ginger, curry powder and remaining cumin for 1 minute.",
+        "Add the lentils, coconut milk and vegetable stock.",
+        "Bring to a gentle boil, then simmer for 18–20 minutes, stirring often, until the lentils are soft (20 min).",
+        "Stir in the lime juice and season with salt and pepper.",
+        "Spoon the roasted cauliflower over the dahl and serve."
+      ],
+      "id": "builtin-golden-cauliflower-and-red-lentil-dahl",
+      "builtIn": true
     },
     {
       "title": "Harissa Aubergine and Butter Bean Traybake",
@@ -193,37 +3036,43 @@
         "Mix the vegan yoghurt with the zest and juice of half the lemon.",
         "Season the traybake with salt and pepper.",
         "Scatter over parsley and serve with lemon yoghurt."
-      ]
+      ],
+      "id": "builtin-harissa-aubergine-and-butter-bean-traybake",
+      "builtIn": true
     },
     {
-      "title": "Creamy Pesto Broccoli and Pea Pasta",
+      "title": "Lemon Garlic Butter Bean and Asparagus Risotto",
       "servings": 4,
-      "time": "25 minutes",
-      "description": "A quick green pasta with basil pesto, tender broccoli, peas and a creamy lemon finish.",
-      "category": "Pasta",
+      "time": "40 minutes",
+      "description": "A creamy, bright risotto with butter beans, asparagus and lemon, made without dairy.",
+      "category": "Rice",
       "ingredients": [
-        "350g fusilli pasta",
-        "1 large broccoli, cut into small florets",
-        "150g frozen peas",
-        "120g vegan basil pesto",
-        "150ml unsweetened oat cream",
-        "1 lemon",
+        "300g risotto rice",
+        "1 x 400g tin butter beans, drained",
+        "200g asparagus, trimmed and cut into pieces",
+        "1 onion, finely diced",
         "2 garlic cloves, minced",
-        "1 tbsp olive oil",
+        "1.1 litres hot vegetable stock",
+        "100ml dry white wine or extra stock",
+        "2 tbsp olive oil",
+        "2 tbsp nutritional yeast",
+        "1 lemon",
         "Salt and black pepper"
       ],
       "steps": [
-        "Bring a large saucepan of salted water to the boil.",
-        "Add the pasta and cook according to the packet instructions.",
-        "Add the broccoli to the pasta pan for the final 4 minutes of cooking.",
-        "Add the frozen peas for the final 2 minutes.",
-        "Reserve a mug of pasta water, then drain the pasta and vegetables.",
-        "Heat the olive oil in the empty pan over low heat.",
-        "Add the garlic and stir for 30 seconds.",
-        "Stir in the pesto, oat cream and zest of the lemon.",
-        "Return the pasta, broccoli and peas to the pan and toss, adding pasta water to loosen the sauce.",
-        "Add lemon juice, season and serve."
-      ]
+        "Keep the vegetable stock hot in a saucepan over a low heat.",
+        "Heat the olive oil in a large heavy saucepan over medium heat.",
+        "Add the onion and cook for 5 minutes until soft.",
+        "Add the garlic and risotto rice and stir for 1 minute.",
+        "Pour in the wine or extra stock and stir until absorbed.",
+        "Add one ladle of hot stock and stir until nearly absorbed before adding the next.",
+        "Continue adding stock gradually for about 18 minutes, stirring often (18 min).",
+        "Add the asparagus for the final 5 minutes of cooking (5 min).",
+        "Stir in the butter beans, nutritional yeast, lemon zest and juice.",
+        "Season with salt and pepper and rest for 2 minutes before serving."
+      ],
+      "id": "builtin-lemon-garlic-butter-bean-and-asparagus-risotto",
+      "builtIn": true
     },
     {
       "title": "Mexican Three-Bean Chilli",
@@ -257,39 +3106,186 @@
         "Mash a few beans with the back of a spoon to thicken the chilli.",
         "Squeeze in the lime juice and season with salt and pepper.",
         "Serve with rice, jacket potatoes or tortilla chips."
-      ]
+      ],
+      "id": "builtin-mexican-three-bean-chilli",
+      "builtIn": true
     },
     {
-      "title": "Sticky Miso Mushroom Noodles",
+      "title": "Moroccan Chickpea and Apricot Tagine",
       "servings": 4,
-      "time": "25 minutes",
-      "description": "Glossy noodles with deeply savoury miso mushrooms, spring onions and sesame.",
-      "category": "Asian",
+      "time": "40 minutes",
+      "description": "A fragrant sweet-and-savoury tagine with chickpeas, dried apricots, carrots and warming spices.",
+      "category": "Moroccan",
       "ingredients": [
-        "300g medium egg-free noodles",
-        "400g chestnut mushrooms, sliced",
-        "4 spring onions, sliced",
-        "2 garlic cloves, minced",
-        "1 tbsp fresh ginger, grated",
-        "2 tbsp white miso paste",
-        "2 tbsp soy sauce",
-        "1 tbsp maple syrup",
-        "1 tbsp rice vinegar",
-        "1 tbsp sesame oil",
-        "1 tbsp vegetable oil",
-        "1 tbsp sesame seeds"
+        "2 x 400g tins chickpeas, drained",
+        "1 onion, diced",
+        "3 carrots, sliced",
+        "100g dried apricots, chopped",
+        "400g tin chopped tomatoes",
+        "300ml vegetable stock",
+        "1 tbsp olive oil",
+        "2 tsp ground cumin",
+        "1 tsp ground cinnamon",
+        "1 tsp ground paprika",
+        "1 tbsp tomato purée",
+        "200g couscous",
+        "1 lemon",
+        "15g coriander",
+        "Salt and black pepper"
       ],
       "steps": [
-        "Cook the noodles according to the packet instructions, then drain and reserve a little cooking water.",
-        "Mix the miso, soy sauce, maple syrup, rice vinegar and 3 tbsp hot water in a small bowl.",
-        "Heat the vegetable oil in a large frying pan over high heat.",
-        "Add the mushrooms and cook for 6–8 minutes until browned and their liquid has evaporated (8 min).",
-        "Add the garlic and ginger and stir for 30 seconds.",
-        "Pour in the miso sauce and simmer for 1 minute.",
-        "Add the noodles and sesame oil and toss until coated, adding noodle water if needed.",
-        "Stir through most of the spring onions.",
-        "Serve with the remaining spring onions and sesame seeds."
-      ]
+        "Heat the olive oil in a large saucepan over medium heat.",
+        "Add the onion and carrots and cook for 6 minutes.",
+        "Stir in cumin, cinnamon, paprika and tomato purée for 1 minute.",
+        "Add the chopped tomatoes, vegetable stock, chickpeas and apricots.",
+        "Bring to a gentle boil, then simmer for 25 minutes until the carrots are tender (25 min).",
+        "Place the couscous in a heatproof bowl and cover with 250ml boiling water.",
+        "Cover the couscous and leave for 5 minutes, then fluff with a fork (5 min).",
+        "Add lemon juice to the tagine and season with salt and pepper.",
+        "Serve over couscous with fresh coriander."
+      ],
+      "id": "builtin-moroccan-chickpea-and-apricot-tagine",
+      "builtIn": true
+    },
+    {
+      "title": "Roasted Red Pepper and Tomato Soup with Herby Croutons",
+      "servings": 4,
+      "time": "40 minutes",
+      "description": "A velvety roasted pepper and tomato soup with garlic and basil, topped with crunchy herby croutons.",
+      "category": "Soup",
+      "ingredients": [
+        "4 red peppers, deseeded and quartered",
+        "6 ripe tomatoes, halved",
+        "1 onion, cut into wedges",
+        "4 garlic cloves, unpeeled",
+        "700ml vegetable stock",
+        "2 tbsp olive oil",
+        "1 tsp dried oregano",
+        "4 slices crusty bread, cubed",
+        "1 tsp dried mixed herbs",
+        "100ml oat cream",
+        "Salt and black pepper"
+      ],
+      "steps": [
+        "Heat the oven to 210°C fan.",
+        "Place peppers, tomatoes, onion and garlic on a roasting tray.",
+        "Drizzle with 1 tbsp olive oil, sprinkle with oregano and season.",
+        "Roast for 25 minutes until soft and lightly charred (25 min).",
+        "Toss the bread cubes with the remaining oil and mixed herbs.",
+        "Bake the croutons on a separate tray for 8–10 minutes until crisp (10 min).",
+        "Squeeze the roasted garlic from its skins into a saucepan.",
+        "Add the roasted vegetables and vegetable stock to the saucepan.",
+        "Blend until smooth, then stir in the oat cream.",
+        "Warm gently for 3 minutes, season and serve with herby croutons."
+      ],
+      "id": "builtin-roasted-red-pepper-and-tomato-soup-with-herby-croutons",
+      "builtIn": true
+    },
+    {
+      "title": "Aubergine and Lentil Tomato Pasta Bake",
+      "servings": 4,
+      "time": "50 minutes",
+      "description": "A hearty baked pasta with tender aubergine, lentils and a rich tomato sauce under a crisp breadcrumb topping.",
+      "category": "Pasta",
+      "ingredients": [
+        "300g penne pasta",
+        "1 aubergine, diced",
+        "1 x 400g tin green lentils, drained",
+        "1 onion, diced",
+        "2 garlic cloves, minced",
+        "500g passata",
+        "1 tbsp tomato purée",
+        "1 tsp dried oregano",
+        "1 tsp smoked paprika",
+        "50g breadcrumbs",
+        "2 tbsp olive oil",
+        "60g vegan grated cheese",
+        "Salt and black pepper"
+      ],
+      "steps": [
+        "Heat the oven to 200°C fan.",
+        "Bring a saucepan of salted water to the boil and cook the pasta for 2 minutes less than the packet instructions.",
+        "Heat the olive oil in a frying pan and cook the aubergine for 7 minutes until browned.",
+        "Add the onion and cook for 4 minutes.",
+        "Stir in the garlic, tomato purée, oregano and smoked paprika.",
+        "Add the passata and lentils, then simmer for 8 minutes (8 min).",
+        "Drain the pasta and mix it with the sauce.",
+        "Transfer to an ovenproof dish and scatter over vegan cheese and breadcrumbs.",
+        "Bake for 20 minutes until bubbling and golden (20 min).",
+        "Rest for 5 minutes before serving."
+      ],
+      "id": "builtin-aubergine-and-lentil-tomato-pasta-bake",
+      "builtIn": true
+    },
+    {
+      "title": "Creamy Roasted Garlic and Mushroom Pie",
+      "servings": 4,
+      "time": "55 minutes",
+      "description": "A rich mushroom and leek filling in a creamy mustard sauce, topped with golden puff pastry.",
+      "category": "Comfort Food",
+      "ingredients": [
+        "500g chestnut mushrooms, sliced",
+        "1 leek, sliced",
+        "2 garlic bulbs",
+        "1 tbsp olive oil",
+        "1 tbsp plain flour",
+        "250ml vegetable stock",
+        "150ml oat cream",
+        "1 tsp Dijon mustard",
+        "1 tsp dried thyme",
+        "320g ready-rolled vegan puff pastry",
+        "1 tbsp plant milk",
+        "Salt and black pepper"
+      ],
+      "steps": [
+        "Heat the oven to 200°C fan.",
+        "Cut the tops from the garlic bulbs, drizzle with a little oil, wrap in foil and roast for 25 minutes (25 min).",
+        "Heat the remaining oil in a frying pan and cook the mushrooms for 7 minutes until browned.",
+        "Add the leek and thyme and cook for 4 minutes.",
+        "Squeeze the soft roasted garlic cloves into the pan and stir.",
+        "Sprinkle over the flour and stir for 1 minute.",
+        "Gradually add the stock, then stir in oat cream and Dijon mustard.",
+        "Simmer for 3 minutes until thickened, then season and transfer to a pie dish.",
+        "Lay the pastry over the filling, trim the edges and cut a small steam hole.",
+        "Brush with plant milk and bake for 20–25 minutes until puffed and golden (25 min)."
+      ],
+      "id": "builtin-creamy-roasted-garlic-and-mushroom-pie",
+      "builtIn": true
+    },
+    {
+      "title": "Smoky BBQ Jackfruit Loaded Potatoes",
+      "servings": 4,
+      "time": "55 minutes",
+      "description": "Fluffy baked potatoes loaded with smoky barbecue jackfruit, crunchy slaw and a cooling dairy-free dressing.",
+      "category": "Comfort Food",
+      "ingredients": [
+        "4 large baking potatoes",
+        "2 x 400g tins young green jackfruit in water, drained",
+        "1 small red onion, sliced",
+        "150ml vegan BBQ sauce",
+        "1 tbsp tomato purée",
+        "1 tsp smoked paprika",
+        "2 tbsp olive oil",
+        "150g vegan yoghurt",
+        "150g white cabbage, finely shredded",
+        "1 carrot, grated",
+        "1 tbsp lemon juice",
+        "Salt and black pepper"
+      ],
+      "steps": [
+        "Heat the oven to 200°C fan.",
+        "Scrub the potatoes, prick them several times with a fork and rub with 1 tbsp oil and salt.",
+        "Bake the potatoes for 45–55 minutes until the centres are soft (50 min).",
+        "Pull the jackfruit pieces apart with two forks and remove any tough core pieces.",
+        "Heat the remaining oil in a frying pan over medium heat.",
+        "Cook the red onion for 4 minutes, then add jackfruit, tomato purée and smoked paprika.",
+        "Stir in the BBQ sauce and 3 tbsp water, then simmer for 12 minutes, breaking up the jackfruit as it softens (12 min).",
+        "Mix the cabbage and carrot with the vegan yoghurt and lemon juice; season lightly.",
+        "Split the baked potatoes, fluff the centres with a fork and spoon over the BBQ jackfruit.",
+        "Serve with the crunchy slaw."
+      ],
+      "id": "builtin-smoky-bbq-jackfruit-loaded-potatoes",
+      "builtIn": true
     },
     {
       "title": "Shepherdless Pie with Smoky Aubergine Lentils",
@@ -325,467 +3321,9 @@
         "Drain the potatoes and mash with oat milk, vegan butter and Dijon mustard.",
         "Spoon the lentil filling into an ovenproof dish and spread the mash over the top.",
         "Bake for 20 minutes until the top is lightly golden (20 min)."
-      ]
-    },
-    {
-      "title": "Coconut Lime Tofu and Vegetable Curry",
-      "servings": 4,
-      "time": "35 minutes",
-      "description": "A fragrant coconut curry with golden tofu, peppers and green beans, brightened with fresh lime.",
-      "category": "Curry",
-      "ingredients": [
-        "400g firm tofu",
-        "1 red pepper, sliced",
-        "200g green beans, trimmed",
-        "1 onion, diced",
-        "3 garlic cloves, minced",
-        "1 tbsp fresh ginger, grated",
-        "400ml tin coconut milk",
-        "150ml vegetable stock",
-        "2 tbsp mild curry paste, vegan",
-        "1 tbsp vegetable oil",
-        "1 lime",
-        "300g basmati rice",
-        "Salt"
       ],
-      "steps": [
-        "Drain and press the tofu for 10 minutes, then cut into cubes.",
-        "Rinse the rice and cook according to the packet instructions.",
-        "Heat the oil in a large frying pan and fry the tofu for 6–8 minutes until golden; set aside (8 min).",
-        "Add the onion and pepper to the pan and cook for 5 minutes.",
-        "Add the garlic, ginger and curry paste and stir for 1 minute.",
-        "Pour in the coconut milk and vegetable stock.",
-        "Add the green beans and simmer for 8 minutes until nearly tender (8 min).",
-        "Return the tofu to the pan and simmer for 3 minutes until hot (3 min).",
-        "Squeeze in the lime juice, season to taste and serve with rice."
-      ]
-    },
-    {
-      "title": "Roasted Red Pepper and Tomato Soup with Herby Croutons",
-      "servings": 4,
-      "time": "40 minutes",
-      "description": "A velvety roasted pepper and tomato soup with garlic and basil, topped with crunchy herby croutons.",
-      "category": "Soup",
-      "ingredients": [
-        "4 red peppers, deseeded and quartered",
-        "6 ripe tomatoes, halved",
-        "1 onion, cut into wedges",
-        "4 garlic cloves, unpeeled",
-        "700ml vegetable stock",
-        "2 tbsp olive oil",
-        "1 tsp dried oregano",
-        "4 slices crusty bread, cubed",
-        "1 tsp dried mixed herbs",
-        "100ml oat cream",
-        "Salt and black pepper"
-      ],
-      "steps": [
-        "Heat the oven to 210°C fan.",
-        "Place peppers, tomatoes, onion and garlic on a roasting tray.",
-        "Drizzle with 1 tbsp olive oil, sprinkle with oregano and season.",
-        "Roast for 25 minutes until soft and lightly charred (25 min).",
-        "Toss the bread cubes with the remaining oil and mixed herbs.",
-        "Bake the croutons on a separate tray for 8–10 minutes until crisp (10 min).",
-        "Squeeze the roasted garlic from its skins into a saucepan.",
-        "Add the roasted vegetables and vegetable stock to the saucepan.",
-        "Blend until smooth, then stir in the oat cream.",
-        "Warm gently for 3 minutes, season and serve with herby croutons."
-      ]
-    },
-    {
-      "title": "Sweet Chilli Tempeh and Crunchy Slaw Wraps",
-      "servings": 4,
-      "time": "30 minutes",
-      "description": "Crispy tempeh glazed with sweet chilli and lime, tucked into wraps with a fresh crunchy slaw.",
-      "category": "Wraps",
-      "ingredients": [
-        "400g tempeh",
-        "8 medium tortilla wraps",
-        "3 tbsp cornflour",
-        "2 tbsp vegetable oil",
-        "4 tbsp sweet chilli sauce",
-        "1 tbsp soy sauce",
-        "1 lime",
-        "150g white cabbage, shredded",
-        "1 carrot, grated",
-        "2 spring onions, sliced",
-        "100g vegan mayonnaise"
-      ],
-      "steps": [
-        "Cut the tempeh into thin bite-sized strips.",
-        "Toss the tempeh with cornflour until lightly coated.",
-        "Heat the vegetable oil in a frying pan over medium-high heat.",
-        "Fry the tempeh for 6–8 minutes, turning until golden and crisp (8 min).",
-        "Mix the sweet chilli sauce, soy sauce and juice of half the lime.",
-        "Pour the sauce over the tempeh and toss for 1 minute until sticky.",
-        "Mix the cabbage, carrot and spring onions with vegan mayonnaise and the remaining lime juice.",
-        "Warm the tortilla wraps in a dry pan for 20 seconds per side.",
-        "Fill the wraps with slaw and sticky tempeh, then serve."
-      ]
-    },
-    {
-      "title": "Creamy Spinach and Butter Bean Gnocchi",
-      "servings": 4,
-      "time": "25 minutes",
-      "description": "Pillowy gnocchi in a creamy garlic and spinach sauce with butter beans for extra substance.",
-      "category": "Pasta",
-      "ingredients": [
-        "500g vegan potato gnocchi",
-        "1 x 400g tin butter beans, drained",
-        "150g fresh spinach",
-        "1 small onion, diced",
-        "3 garlic cloves, minced",
-        "200ml oat cream",
-        "150ml vegetable stock",
-        "2 tbsp nutritional yeast",
-        "1 tbsp olive oil",
-        "1 tsp dried oregano",
-        "Salt and black pepper"
-      ],
-      "steps": [
-        "Heat the olive oil in a large frying pan over medium heat.",
-        "Add the onion and cook for 4 minutes until soft.",
-        "Add the garlic and oregano and stir for 30 seconds.",
-        "Pour in the vegetable stock and oat cream.",
-        "Stir in the nutritional yeast and drained butter beans.",
-        "Add the gnocchi and simmer gently for 5–7 minutes, stirring often, until tender (7 min).",
-        "Stir in the spinach until wilted.",
-        "Season with salt and black pepper.",
-        "Serve immediately while the sauce is creamy."
-      ]
-    },
-    {
-      "title": "Moroccan Chickpea and Apricot Tagine",
-      "servings": 4,
-      "time": "40 minutes",
-      "description": "A fragrant sweet-and-savoury tagine with chickpeas, dried apricots, carrots and warming spices.",
-      "category": "Moroccan",
-      "ingredients": [
-        "2 x 400g tins chickpeas, drained",
-        "1 onion, diced",
-        "3 carrots, sliced",
-        "100g dried apricots, chopped",
-        "400g tin chopped tomatoes",
-        "300ml vegetable stock",
-        "1 tbsp olive oil",
-        "2 tsp ground cumin",
-        "1 tsp ground cinnamon",
-        "1 tsp ground paprika",
-        "1 tbsp tomato purée",
-        "200g couscous",
-        "1 lemon",
-        "Fresh coriander, chopped",
-        "Salt and black pepper"
-      ],
-      "steps": [
-        "Heat the olive oil in a large saucepan over medium heat.",
-        "Add the onion and carrots and cook for 6 minutes.",
-        "Stir in cumin, cinnamon, paprika and tomato purée for 1 minute.",
-        "Add the chopped tomatoes, vegetable stock, chickpeas and apricots.",
-        "Bring to a gentle boil, then simmer for 25 minutes until the carrots are tender (25 min).",
-        "Place the couscous in a heatproof bowl and cover with 250ml boiling water.",
-        "Cover the couscous and leave for 5 minutes, then fluff with a fork (5 min).",
-        "Add lemon juice to the tagine and season with salt and pepper.",
-        "Serve over couscous with fresh coriander."
-      ]
-    },
-    {
-      "title": "Cajun Sweet Potato and Black Bean Rice Skillet",
-      "servings": 4,
-      "time": "35 minutes",
-      "description": "A one-pan smoky Cajun rice dish with sweet potato, black beans, peppers and a squeeze of lime.",
-      "category": "One Pot",
-      "ingredients": [
-        "250g long-grain rice",
-        "1 large sweet potato, peeled and diced small",
-        "1 x 400g tin black beans, drained",
-        "1 red pepper, diced",
-        "1 onion, diced",
-        "2 garlic cloves, minced",
-        "600ml vegetable stock",
-        "1 tbsp Cajun seasoning",
-        "1 tbsp tomato purée",
-        "1 tbsp olive oil",
-        "1 lime",
-        "Salt and black pepper"
-      ],
-      "steps": [
-        "Heat the olive oil in a large lidded frying pan or saucepan.",
-        "Add the onion, pepper and sweet potato and cook for 6 minutes.",
-        "Stir in the garlic, Cajun seasoning and tomato purée for 1 minute.",
-        "Add the rice and stir until coated in the spices.",
-        "Pour in the vegetable stock and bring to a boil.",
-        "Cover, reduce the heat to low and cook for 15 minutes without stirring (15 min).",
-        "Stir in the black beans, cover again and cook for 5 minutes (5 min).",
-        "Turn off the heat and leave covered for 5 minutes.",
-        "Fluff with a fork, squeeze over lime juice and season to taste."
-      ]
-    },
-    {
-      "title": "Lemon Garlic Butter Bean and Asparagus Risotto",
-      "servings": 4,
-      "time": "40 minutes",
-      "description": "A creamy, bright risotto with butter beans, asparagus and lemon, made without dairy.",
-      "category": "Rice",
-      "ingredients": [
-        "300g risotto rice",
-        "1 x 400g tin butter beans, drained",
-        "200g asparagus, trimmed and cut into pieces",
-        "1 onion, finely diced",
-        "2 garlic cloves, minced",
-        "1.1 litres hot vegetable stock",
-        "100ml dry white wine or extra stock",
-        "2 tbsp olive oil",
-        "2 tbsp nutritional yeast",
-        "1 lemon",
-        "Salt and black pepper"
-      ],
-      "steps": [
-        "Keep the vegetable stock hot in a saucepan over a low heat.",
-        "Heat the olive oil in a large heavy saucepan over medium heat.",
-        "Add the onion and cook for 5 minutes until soft.",
-        "Add the garlic and risotto rice and stir for 1 minute.",
-        "Pour in the wine or extra stock and stir until absorbed.",
-        "Add one ladle of hot stock and stir until nearly absorbed before adding the next.",
-        "Continue adding stock gradually for about 18 minutes, stirring often (18 min).",
-        "Add the asparagus for the final 5 minutes of cooking (5 min).",
-        "Stir in the butter beans, nutritional yeast, lemon zest and juice.",
-        "Season with salt and pepper and rest for 2 minutes before serving."
-      ]
-    },
-    {
-      "title": "Aubergine and Lentil Tomato Pasta Bake",
-      "servings": 4,
-      "time": "50 minutes",
-      "description": "A hearty baked pasta with tender aubergine, lentils and a rich tomato sauce under a crisp breadcrumb topping.",
-      "category": "Pasta",
-      "ingredients": [
-        "300g penne pasta",
-        "1 aubergine, diced",
-        "1 x 400g tin green lentils, drained",
-        "1 onion, diced",
-        "2 garlic cloves, minced",
-        "500g passata",
-        "1 tbsp tomato purée",
-        "1 tsp dried oregano",
-        "1 tsp smoked paprika",
-        "50g breadcrumbs",
-        "2 tbsp olive oil",
-        "60g vegan grated cheese",
-        "Salt and black pepper"
-      ],
-      "steps": [
-        "Heat the oven to 200°C fan.",
-        "Bring a saucepan of salted water to the boil and cook the pasta for 2 minutes less than the packet instructions.",
-        "Heat the olive oil in a frying pan and cook the aubergine for 7 minutes until browned.",
-        "Add the onion and cook for 4 minutes.",
-        "Stir in the garlic, tomato purée, oregano and smoked paprika.",
-        "Add the passata and lentils, then simmer for 8 minutes (8 min).",
-        "Drain the pasta and mix it with the sauce.",
-        "Transfer to an ovenproof dish and scatter over vegan cheese and breadcrumbs.",
-        "Bake for 20 minutes until bubbling and golden (20 min).",
-        "Rest for 5 minutes before serving."
-      ]
-    },
-    {
-      "title": "Thai Peanut Tofu and Vegetable Noodles",
-      "servings": 4,
-      "time": "30 minutes",
-      "description": "A creamy peanut-lime sauce coats noodles, tofu and colourful stir-fried vegetables.",
-      "category": "Asian",
-      "ingredients": [
-        "300g rice noodles",
-        "400g firm tofu",
-        "1 red pepper, sliced",
-        "1 carrot, cut into matchsticks",
-        "150g mangetout",
-        "3 tbsp smooth peanut butter",
-        "2 tbsp soy sauce",
-        "1 tbsp maple syrup",
-        "1 lime",
-        "1 garlic clove, minced",
-        "1 tbsp fresh ginger, grated",
-        "1 tbsp vegetable oil",
-        "150ml hot water",
-        "2 tbsp chopped peanuts"
-      ],
-      "steps": [
-        "Drain and press the tofu for 10 minutes, then cut into cubes.",
-        "Prepare the noodles according to the packet instructions and drain.",
-        "Mix peanut butter, soy sauce, maple syrup, lime juice, garlic, ginger and hot water until smooth.",
-        "Heat the oil in a wok or large frying pan over medium-high heat.",
-        "Fry the tofu for 6–8 minutes until golden (8 min).",
-        "Add the pepper, carrot and mangetout and stir-fry for 4 minutes.",
-        "Add the noodles and peanut sauce.",
-        "Toss for 2 minutes until everything is hot and coated (2 min).",
-        "Serve with chopped peanuts."
-      ]
-    },
-    {
-      "title": "Roasted Carrot, Red Lentil and Coconut Soup",
-      "servings": 4,
-      "time": "35 minutes",
-      "description": "Naturally sweet roasted carrots blended with red lentils, coconut milk and warming ginger.",
-      "category": "Soup",
-      "ingredients": [
-        "700g carrots, peeled and chopped",
-        "200g red split lentils, rinsed",
-        "1 onion, cut into wedges",
-        "2 garlic cloves",
-        "1 tbsp fresh ginger, grated",
-        "400ml tin coconut milk",
-        "800ml vegetable stock",
-        "1 tbsp olive oil",
-        "1 tsp ground cumin",
-        "1 lime",
-        "Salt and black pepper"
-      ],
-      "steps": [
-        "Heat the oven to 210°C fan.",
-        "Toss the carrots and onion with olive oil and roast for 20 minutes until tender (20 min).",
-        "Place the lentils, garlic, ginger, cumin and vegetable stock in a large saucepan.",
-        "Bring to the boil and simmer for 15 minutes until the lentils are soft (15 min).",
-        "Add the roasted carrots and onion to the saucepan.",
-        "Pour in the coconut milk.",
-        "Blend carefully until smooth, adding a splash of water if too thick.",
-        "Warm gently for 2 minutes.",
-        "Add lime juice, season with salt and pepper and serve."
-      ]
-    },
-    {
-      "title": "Sausage and Butter Bean Tomato Casserole",
-      "servings": 4,
-      "time": "35 minutes",
-      "description": "A rustic one-pan casserole with vegan sausages, butter beans, tomatoes and herbs.",
-      "category": "Comfort Food",
-      "ingredients": [
-        "8 vegan sausages",
-        "2 x 400g tins butter beans, drained",
-        "1 onion, sliced",
-        "2 carrots, diced",
-        "2 garlic cloves, minced",
-        "400g tin chopped tomatoes",
-        "300ml vegetable stock",
-        "1 tbsp tomato purée",
-        "1 tsp dried thyme",
-        "1 tsp smoked paprika",
-        "1 tbsp olive oil",
-        "150g spinach",
-        "Salt and black pepper"
-      ],
-      "steps": [
-        "Heat the olive oil in a large lidded frying pan or casserole dish.",
-        "Brown the vegan sausages for 5–7 minutes, turning regularly, then set aside (7 min).",
-        "Add the onion and carrots and cook for 5 minutes.",
-        "Add the garlic, tomato purée, thyme and smoked paprika and stir for 1 minute.",
-        "Pour in the chopped tomatoes and vegetable stock.",
-        "Add the butter beans and return the sausages to the pan.",
-        "Cover and simmer gently for 15 minutes until the carrots are tender and sausages are cooked through (15 min).",
-        "Stir in the spinach until wilted.",
-        "Season with black pepper and serve."
-      ]
-    },
-    {
-      "title": "Crispy Potato and Chickpea Shawarma Bowls",
-      "servings": 4,
-      "time": "40 minutes",
-      "description": "Spiced crispy potatoes and chickpeas with salad, fluffy couscous and a tahini-lemon drizzle.",
-      "category": "Middle Eastern",
-      "ingredients": [
-        "700g potatoes, cut into small cubes",
-        "1 x 400g tin chickpeas, drained",
-        "1 tbsp olive oil",
-        "2 tsp ground cumin",
-        "1 tsp smoked paprika",
-        "1 tsp ground coriander",
-        "250g couscous",
-        "300ml boiling vegetable stock",
-        "1 cucumber, diced",
-        "2 tomatoes, diced",
-        "3 tbsp tahini",
-        "1 lemon",
-        "1 garlic clove, minced",
-        "150ml water",
-        "Salt and black pepper"
-      ],
-      "steps": [
-        "Heat the oven to 220°C fan.",
-        "Toss potatoes and chickpeas with olive oil, cumin, paprika, coriander, salt and pepper.",
-        "Roast for 30 minutes, turning halfway, until the potatoes are crisp (30 min).",
-        "Place the couscous in a bowl and pour over the boiling stock.",
-        "Cover for 5 minutes, then fluff with a fork (5 min).",
-        "Whisk tahini, lemon juice, garlic and water until smooth, adding water gradually.",
-        "Dice the cucumber and tomatoes.",
-        "Divide couscous between bowls and top with the roasted potatoes and chickpeas.",
-        "Add cucumber and tomato, then drizzle with tahini sauce."
-      ]
-    },
-    {
-      "title": "Creamy Roasted Garlic and Mushroom Pie",
-      "servings": 4,
-      "time": "55 minutes",
-      "description": "A rich mushroom and leek filling in a creamy mustard sauce, topped with golden puff pastry.",
-      "category": "Comfort Food",
-      "ingredients": [
-        "500g chestnut mushrooms, sliced",
-        "1 leek, sliced",
-        "2 garlic bulbs",
-        "1 tbsp olive oil",
-        "1 tbsp plain flour",
-        "250ml vegetable stock",
-        "150ml oat cream",
-        "1 tsp Dijon mustard",
-        "1 tsp dried thyme",
-        "320g ready-rolled vegan puff pastry",
-        "1 tbsp plant milk",
-        "Salt and black pepper"
-      ],
-      "steps": [
-        "Heat the oven to 200°C fan.",
-        "Cut the tops from the garlic bulbs, drizzle with a little oil, wrap in foil and roast for 25 minutes (25 min).",
-        "Heat the remaining oil in a frying pan and cook the mushrooms for 7 minutes until browned.",
-        "Add the leek and thyme and cook for 4 minutes.",
-        "Squeeze the soft roasted garlic cloves into the pan and stir.",
-        "Sprinkle over the flour and stir for 1 minute.",
-        "Gradually add the stock, then stir in oat cream and Dijon mustard.",
-        "Simmer for 3 minutes until thickened, then season and transfer to a pie dish.",
-        "Lay the pastry over the filling, trim the edges and cut a small steam hole.",
-        "Brush with plant milk and bake for 20–25 minutes until puffed and golden (25 min)."
-      ]
-    },
-    {
-      "title": "Spicy Peanut and Sweet Potato Stew",
-      "servings": 4,
-      "time": "35 minutes",
-      "description": "A creamy West African-inspired stew with sweet potato, chickpeas, peanut butter and tomatoes.",
-      "category": "Stew",
-      "ingredients": [
-        "2 medium sweet potatoes, peeled and cubed",
-        "1 x 400g tin chickpeas, drained",
-        "1 onion, diced",
-        "2 garlic cloves, minced",
-        "400g tin chopped tomatoes",
-        "600ml vegetable stock",
-        "3 tbsp smooth peanut butter",
-        "1 tsp ground cumin",
-        "1 tsp smoked paprika",
-        "100g spinach",
-        "1 tbsp vegetable oil",
-        "1 lime",
-        "Salt and black pepper"
-      ],
-      "steps": [
-        "Heat the vegetable oil in a large saucepan over medium heat.",
-        "Add the onion and cook for 5 minutes until soft.",
-        "Add the garlic, cumin and smoked paprika and stir for 1 minute.",
-        "Add the sweet potato, chopped tomatoes and vegetable stock.",
-        "Bring to a boil, then simmer for 15 minutes until the sweet potato is tender (15 min).",
-        "Stir the peanut butter with a ladle of hot stew liquid until smooth.",
-        "Return the peanut mixture to the pan with the chickpeas.",
-        "Simmer for 5 minutes until thick and hot (5 min).",
-        "Stir in the spinach until wilted.",
-        "Add lime juice, season and serve."
-      ]
+      "id": "builtin-shepherdless-pie-with-smoky-aubergine-lentils",
+      "builtIn": true
     }
   ]
 }

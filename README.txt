@@ -49,3 +49,7 @@ VERSION 4.3 UPDATE
 - The weekly shopping list continues to subtract current stock, and Add bought records the amount purchased plus an optional date.
 
 Install by uploading and overwriting index.html, app.js, sw.js and README.txt at the repository root. Do not clear site data; recipes and inventory remain in localStorage.
+
+
+MEGA RECIPE COLLECTION
+The built-in recipe bank now contains 115 complete vegan recipes (including the original starter collection). Most are designed for 15–35 minute weeknight cooking with common UK supermarket ingredients. Built-in recipes are copied into the local cookbook on first load, can be favourited and used in meal replacement, and are protected from accidental deletion.
