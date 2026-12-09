@@ -1,54 +1,38 @@
-MY VEGAN KITCHEN — FREE ANDROID-FRIENDLY APP (PWA)
+MY VEGAN KITCHEN — VERSION 3 (FREE AUTOMATIC WEEKLY MENU)
 
-FEATURES
-- Personal vegan recipe library saved in this browser on this device.
-- Search saved recipes and mark favourites.
-- Discover online recipe ideas through web search.
-- Create new recipes using ChatGPT (opens ChatGPT; no paid API key required).
-- Cook-along mode: one step at a time, progress bar and suggested timers.
-- Import a weekly meal plan, save all recipes and build a grouped shopping list.
-- Installable on Android once hosted on an HTTPS website.
+WHAT'S NEW
+- GitHub Actions publishes a new seven-dinner menu every Sunday at 07:17 UK time.
+- The app checks weekly-plan.json whenever it opens and loads a new week automatically.
+- Replace any day with a recipe from your saved cookbook or the built-in recipe bank.
+- Surprise me selects an alternative automatically.
+- The combined shopping list is recalculated after every replacement.
+- Existing saved recipes are preserved using the same localStorage key as Version 2.
+- The service worker is updated to v3 and checks online for fresh files/menu data.
 
-IMPORTANT
-This is a free-first starter app. It does not automatically connect to ChatGPT or synchronise across devices. Your existing Sunday ChatGPT plan remains the source of the weekly recipes. Import the plan using the JSON format below. Ingredient lines are grouped into categories but not intelligently quantity-merged, so review the list before ordering. Browser data can be lost if site data is cleared; a backup/export feature is a sensible next addition.
+IMPORTANT FREE-SERVICE LIMITATION
+This version does not call a paid AI API. The automatic Sunday schedule rotates through 24 complete, pre-written vegan recipes in recipe-bank.json. It avoids repeating a recipe until the bank has been used. After the pool is exhausted, it starts another rotation. To expand the pool, add more complete recipe objects to recipe-bank.json. New AI-created recipes can still be generated in ChatGPT and imported manually.
 
-INSTALL ON ANDROID
-The app needs to be hosted at an HTTPS address for PWA installation. One free option is GitHub Pages:
-1. Sign in or create a GitHub account.
-2. Create a new public repository called my-vegan-kitchen.
-3. Upload every file in this folder to the repository root.
-4. Open repository Settings > Pages.
-5. Under Build and deployment, select Deploy from a branch, choose main and /(root), then Save.
-6. Wait for GitHub Pages to publish your site. Open the HTTPS address in Chrome on your Android phone.
-7. In Chrome's three-dot menu choose Install app or Add to Home screen.
+GITHUB SETUP (ONE-TIME)
+1. Open your existing public repository: my-vegan-kitchen.
+2. Upload and replace the files in this folder at the repository root. Keep the .github/workflows/weekly-menu.yml path exactly as shown; on GitHub, enable viewing hidden files if necessary.
+3. Commit the changes to the main branch.
+4. Open the repository's Actions tab. Enable workflows if GitHub asks.
+5. Select "Publish weekly vegan menu" and press Run workflow once to test it immediately.
+6. Wait for the run to finish successfully. It creates weekly-plan.json and recipe-history.json automatically.
+7. Open your installed My Vegan Kitchen app while online. It checks for the new plan and loads it.
 
-WEEKLY IMPORT
-In this ChatGPT conversation, ask:
-“Give me this week's seven vegan dinners in My Vegan Kitchen import JSON format. Include exact ingredients as an array of strings and numbered cooking steps as an array of strings. Each recipe must have title, servings, time, description, category, ingredients and steps. Return valid JSON only.”
-Copy the JSON answer. In the app choose This week > Import weekly plan, paste it and tap Import plan.
+SCHEDULE
+The workflow is set to Sunday 07:17 in Europe/London. GitHub scheduled workflows can be delayed during busy periods. The app fetches the published plan when opened; it cannot silently refresh while fully closed on Android.
 
-EXPECTED JSON SHAPE
-{
-  "meals": [
-    {
-      "day": "Monday",
-      "recipe": {
-        "title": "Creamy chickpea curry",
-        "servings": 4,
-        "time": "30 minutes",
-        "description": "A comforting coconut curry.",
-        "category": "Curry",
-        "ingredients": ["2 tins chickpeas, drained", "1 onion, diced", "400ml coconut milk"],
-        "steps": ["Fry the onion for 5 minutes (5 min).", "Add chickpeas and coconut milk, then simmer for 15 minutes (15 min)."]
-      }
-    }
-  ]
-}
+MEAL REPLACEMENT
+On This week, tap Replace beside any day. Choose a recipe from your saved cookbook or the built-in recipe library, or tap Surprise me. The selected recipe is saved to your cookbook and the shopping list recalculates. Your other six days are not changed.
 
-UPDATE EXISTING GITHUB PAGES APP
-1. Unzip the updated package.
-2. Open your GitHub repository in a browser.
-3. Choose Add file > Upload files.
-4. Upload/replace all files from the unzipped folder, including app.js, index.html, styles.css, sw.js, manifest.json and icons.
-5. Commit the changes to the main branch.
-6. Wait a minute, then close and reopen the installed app. The service worker cache version has been updated to v2.
+DATA SAFETY
+The app keeps the same localStorage key (myVeganKitchen_v1), so saved recipes and favourites from Version 2 remain. Do not clear Chrome site storage. Weekly plan data is stored separately from your saved cookbook.
+
+FILES
+- index.html, styles.css, app.js, manifest.json, sw.js, icons
+- recipe-bank.json: the free built-in recipe collection
+- generate_week.py: chooses seven recipes and updates the rotation
+- .github/workflows/weekly-menu.yml: Sunday automation
+- weekly-plan.json and recipe-history.json: created by the first workflow run

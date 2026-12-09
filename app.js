@@ -1,4 +1,4 @@
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],KEY='myVeganKitchen_v1';let db=JSON.parse(localStorage.getItem(KEY)||'{"recipes":[],"week":[]}'),chosen=null,step=0,interval=null,filter='all',installPrompt=null;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],KEY='myVeganKitchen_v1';let db=JSON.parse(localStorage.getItem(KEY)||'{"recipes":[],"week":[]}'),chosen=null,step=0,interval=null,filter='all',installPrompt=null,recipeBank=[],replaceDay=null;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function persist(){localStorage.setItem(KEY,JSON.stringify(db));render()}function go(id){$$('.page').forEach(x=>x.classList.toggle('active',x.id===id));$$('.tab').forEach(x=>x.classList.toggle('active',x.dataset.tab===id));window.scrollTo(0,0)}$$('[data-tab]').forEach(b=>b.onclick=()=>go(b.dataset.tab));$$('[data-jump]').forEach(b=>b.onclick=()=>go(b.dataset.jump));
 function addDialog(){ $('#recipeForm').reset();$('#rServings').value=4;$('#editDialog').showModal()}$('#addRecipe').onclick=addDialog;$('#emptyAdd').onclick=addDialog;$('#addFromDiscover').onclick=addDialog;$('#closeEdit').onclick=()=>$('#editDialog').close();$('#recipeForm').onsubmit=e=>{e.preventDefault();db.recipes.unshift({id:crypto.randomUUID(),title:$('#rTitle').value.trim(),servings:+$('#rServings').value||4,time:$('#rTime').value,description:$('#rDesc').value,ingredients:$('#rIngredients').value.split('\n').map(x=>x.trim()).filter(Boolean),steps:$('#rSteps').value.split('\n').map(x=>x.trim()).filter(Boolean),category:$('#rCategory').value||'Other',favourite:false});persist();$('#editDialog').close();go('library')};
 function render(){ $('#countRecipes').textContent=db.recipes.length;$('#countWeek').textContent=db.week.length;$('#countFaves').textContent=db.recipes.filter(r=>r.favourite).length;let q=$('#filterText').value.toLowerCase();let arr=db.recipes.filter(r=>(filter!=='faves'||r.favourite)&&`${r.title} ${r.category} ${r.description}`.toLowerCase().includes(q));$('#recipes').innerHTML=arr.map(r=>`<article class="recipe"><div class="emoji">🥗</div><div class="recipe-info"><b>${esc(r.title)}</b><small>${esc(r.category||'Vegan')} · ${esc(r.time||'Time not set')} · ${r.servings||4} servings</small></div><button class="mini" data-detail="${r.id}">Open</button><button class="mini" data-fav="${r.id}">${r.favourite?'♥':'♡'}</button><button class="delete-card" data-delete="${r.id}" aria-label="Delete ${esc(r.title)}">🗑</button></article>`).join('');$('#empty').hidden=db.recipes.length>0;$$('[data-detail]').forEach(b=>b.onclick=()=>detail(b.dataset.detail));$$('[data-fav]').forEach(b=>b.onclick=()=>{let r=db.recipes.find(x=>x.id===b.dataset.fav);r.favourite=!r.favourite;persist()});$$('[data-delete]').forEach(b=>b.onclick=()=>deleteRecipe(b.dataset.delete));renderWeek()}
@@ -9,6 +9,57 @@ function minutes(s){let m=s.match(/\((\d+)\s*(?:min|mins|minute|minutes)\)/i)||s
 $('#toggleImport').onclick=()=>$('#importBox').hidden=!$('#importBox').hidden;
 $('#copySundayPrompt').onclick=()=>{const prompt='Please give me this week\'s seven vegan dinners in My Vegan Kitchen import JSON format. Return valid JSON only, with this structure: {"meals":[{"day":"Monday","recipe":{"title":"Recipe name","servings":4,"time":"30 minutes","description":"Short description","category":"Curry","ingredients":["exact quantity and ingredient"],"steps":["One clear cooking action. Simmer for 10 minutes (10 min)."]}}]}. Include complete ingredients and beginner-friendly numbered cooking steps for every meal. Combine duplicate ingredients in a separate consolidated shopping-list-ready field if possible. Use UK measurements and ingredients. Do not use markdown fences.';navigator.clipboard.writeText(prompt).then(()=>$('#copySundayPrompt').textContent='Prompt copied!').catch(()=>{ $('#importStatus').textContent='Copy was blocked by your browser. You can still ask ChatGPT: '+prompt;});};
 $('#doImport').onclick=()=>{try{let raw=$('#jsonInput').value.trim().replace(/^```(?:json)?\s*/i,'').replace(/\s*```$/,'');if(!raw.startsWith('{')){let a=raw.indexOf('{'),b=raw.lastIndexOf('}');if(a>=0&&b>a)raw=raw.slice(a,b+1)}let d=JSON.parse(raw);if(!Array.isArray(d.meals)||!d.meals.length)throw Error('No meals array found.');let w=[];for(let x of d.meals){let r=x.recipe||x;if(!r.title||!Array.isArray(r.ingredients)||!Array.isArray(r.steps))throw Error('Each recipe needs a title, ingredients and steps.');let found=db.recipes.find(z=>z.title.toLowerCase()===r.title.toLowerCase());if(found){Object.assign(found,{...r,id:found.id,servings:r.servings||found.servings||4,favourite:found.favourite||false});}else{found={...r,id:crypto.randomUUID(),servings:r.servings||4,favourite:false};db.recipes.unshift(found)}w.push({day:x.day||`Meal ${w.length+1}`,id:found.id})}db.week=w;persist();$('#importStatus').textContent=`Success — imported ${w.length} meals, saved or updated their recipes, and refreshed the shopping list.`;$('#jsonInput').value=''}catch(e){$('#importStatus').textContent='Import failed: '+e.message+'. Check that you copied the complete JSON.'}};
+// Version 3: meal replacement uses the built-in free recipe bank and the user's saved cookbook.
+function replacementCandidates(day){
+ const currentIds=new Set(db.week.filter(x=>x.day!==day).map(x=>x.id));
+ const currentTitles=new Set(db.week.filter(x=>x.day!==day).map(x=>db.recipes.find(r=>r.id===x.id)?.title?.toLowerCase()).filter(Boolean));
+ const candidates=[...db.recipes,...recipeBank].filter(r=>r&&r.title&&!currentTitles.has(r.title.toLowerCase()));
+ const seen=new Set();
+ return candidates.filter(r=>{const key=r.title.toLowerCase();if(seen.has(key))return false;seen.add(key);const existing=db.recipes.find(x=>x.title.toLowerCase()===key);return !existing||!currentIds.has(existing.id);});
+}
+function openReplace(day){
+ replaceDay=day;const candidates=replacementCandidates(day);const select=$('#replaceSelect');
+ select.innerHTML=candidates.map((r,i)=>`<option value="${i}">${esc(r.title)} · ${esc(r.time||'')}</option>`).join('');
+ $('#replaceStatus').textContent=candidates.length?`${candidates.length} alternatives available from your saved cookbook and the free recipe library.`:'No alternatives found. Add recipes to your library first.';
+ $('#confirmReplace').disabled=!candidates.length;$('#surpriseReplace').disabled=!candidates.length;
+ $('#replaceDialog').showModal();
+}
+function applyReplacement(recipe){
+ if(!recipe||!replaceDay)return;
+ let saved=db.recipes.find(r=>r.title.toLowerCase()===recipe.title.toLowerCase());
+ if(!saved){saved={...recipe,id:crypto.randomUUID(),favourite:false};db.recipes.unshift(saved);}
+ const slot=db.week.find(x=>x.day===replaceDay);
+ if(slot)slot.id=saved.id;else db.week.push({day:replaceDay,id:saved.id});
+ const day=replaceDay;replaceDay=null;$('#replaceDialog').close();persist();
+ $('#replaceStatus').textContent=`${day} has been updated. Your shopping list has been recalculated.`;
+}
+$('#confirmReplace').onclick=()=>{const list=replacementCandidates(replaceDay);const r=list[Number($('#replaceSelect').value)];if(r)applyReplacement(r)};
+$('#surpriseReplace').onclick=()=>{const list=replacementCandidates(replaceDay);if(list.length)applyReplacement(list[Math.floor(Math.random()*list.length)])};
+$('#cancelReplace').onclick=()=>$('#replaceDialog').close();
+
+// Fetch the public weekly-plan.json published by GitHub Actions. No API key or paid service is used.
+async function loadRecipeBank(){try{const res=await fetch('./recipe-bank.json?ts='+Date.now(),{cache:'no-store'});if(res.ok){const data=await res.json();recipeBank=Array.isArray(data.recipes)?data.recipes:[];}}catch(_){recipeBank=[];}}
+async function syncWeeklyPlan(showMessage=false){
+ const status=$('#syncStatus');if(status&&showMessage)status.textContent='Checking for the latest Sunday menu…';
+ try{
+  const res=await fetch('./weekly-plan.json?ts='+Date.now(),{cache:'no-store'});
+  if(!res.ok)throw new Error('No published weekly plan yet');
+  const data=await res.json();if(!Array.isArray(data.meals)||!data.weekId)throw new Error('Weekly plan format is not valid');
+  if(db.remoteWeekId===data.weekId){if(status)status.textContent='Your app already has the latest menu.';if($('#homeSyncStatus'))$('#homeSyncStatus').textContent='Your latest weekly menu is loaded.';return;}
+  const next=[];
+  for(const item of data.meals){const recipe=item.recipe||item;if(!recipe.title||!Array.isArray(recipe.ingredients)||!Array.isArray(recipe.steps))continue;
+   let saved=db.recipes.find(r=>r.title.toLowerCase()===recipe.title.toLowerCase());
+   if(saved){const id=saved.id,favourite=!!saved.favourite;Object.assign(saved,recipe,{id,favourite});}
+   else{saved={...recipe,id:crypto.randomUUID(),favourite:false};db.recipes.unshift(saved);}
+   next.push({day:item.day||`Meal ${next.length+1}`,id:saved.id});
+  }
+  if(next.length!==7)throw new Error('The published plan does not contain seven complete meals');
+  db.week=next;db.remoteWeekId=data.weekId;db.remoteGeneratedAt=data.generatedAt||'';localStorage.setItem(KEY,JSON.stringify(db));render();
+  if(status)status.textContent=`Updated automatically: this week's seven dinners (${data.weekId}).`;if($('#homeSyncStatus'))$('#homeSyncStatus').textContent=`Latest menu loaded (${data.weekId}).`;
+ }catch(err){if(status&&showMessage)status.textContent='Automatic update not available right now. Your current plan is safe.';if($('#homeSyncStatus'))$('#homeSyncStatus').textContent='Weekly menu check unavailable. Your saved plan is safe.';}
+}
+$('#syncNow').onclick=()=>syncWeeklyPlan(true);
+
 function parseQty(line){
  let text=String(line).trim();
  const m=text.match(/^((?:\d+\s+\d+\/\d+|\d+\/\d+|\d+(?:\.\d+)?))\s*(kg|g|ml|l|tbsp|tsp|tablespoons?|teaspoons?|cans?|tins?|packs?|packets?|cloves?|bunches?|slices?|pieces?)?\s+(.+)$/i);
@@ -19,11 +70,11 @@ function parseQty(line){
 }
 function normName(s){return s.toLowerCase().replace(/\([^)]*\)/g,'').replace(/\b(diced|chopped|sliced|minced|crushed|drained|peeled|grated)\b/g,'').replace(/\s+/g,' ').replace(/\s+,/g,',').replace(/^,|,$/g,'').trim().replace(/\b(chickpeas|tomatoes|potatoes|mushrooms|onions|carrots|peppers|cloves)\b/g,(w)=>({chickpeas:'chickpea',tomatoes:'tomato',potatoes:'potato',mushrooms:'mushroom',onions:'onion',carrots:'carrot',peppers:'pepper',cloves:'clove'}[w]));}
 function formatAmount(n){return Number.isInteger(n)?String(n):String(Math.round(n*100)/100)}
-function renderWeek(){let meals=db.week.map(m=>({day:m.day,r:db.recipes.find(r=>r.id===m.id)})).filter(x=>x.r);$('#weekMeals').innerHTML=meals.length?meals.map(m=>`<div class="meal"><div><b>${esc(m.day)} · ${esc(m.r.title)}</b><small>${esc(m.r.time||'Vegan dinner')}</small></div><button class="secondary" data-weekdetail="${m.r.id}">View</button></div>`).join(''):'<p class="muted">Your dinners appear here after importing a plan.</p>';$$('[data-weekdetail]').forEach(b=>b.onclick=()=>detail(b.dataset.weekdetail));
+function renderWeek(){let meals=db.week.map(m=>({day:m.day,r:db.recipes.find(r=>r.id===m.id)})).filter(x=>x.r);$('#weekMeals').innerHTML=meals.length?meals.map(m=>`<div class="meal"><div class="meal-info"><b>${esc(m.day)} · ${esc(m.r.title)}</b><small>${esc(m.r.time||'Vegan dinner')}</small></div><div class="meal-actions"><button class="secondary" data-weekdetail="${m.r.id}">View</button><button class="mini" data-replace="${esc(m.day)}">Replace</button></div></div>`).join(''):'<p class="muted">Your dinners appear here after importing a plan.</p>';$$('[data-weekdetail]').forEach(b=>b.onclick=()=>detail(b.dataset.weekdetail));$$('[data-replace]').forEach(b=>b.onclick=()=>openReplace(b.dataset.replace));
  let combined=new Map();meals.forEach(({r})=>(r.ingredients||[]).forEach(line=>{let parsed=parseQty(line),key=normName(parsed.name)+'|'+parsed.unit;if(combined.has(key)){let old=combined.get(key);if(old.amount!==null&&parsed.amount!==null)old.amount+=parsed.amount;else if(!old.lines.includes(line))old.lines.push(line);}else combined.set(key,{...parsed,lines:[line]});}));
  let groups={'Fresh produce':[],'Chilled & alternatives':[],'Frozen':[],'Cupboard & other':[]};for(const item of combined.values()){let s=item.name.toLowerCase(),g=/tofu|milk|cream|yogurt|cheese|butter/.test(s)?'Chilled & alternatives':/frozen|peas|spinach/.test(s)?'Frozen':/onion|garlic|potato|carrot|pepper|broccoli|tomato|mushroom|lemon|lime|ginger|coriander|herb/.test(s)?'Fresh produce':'Cupboard & other';let label=item.amount!==null?`${formatAmount(item.amount)} ${item.unit?item.unit+' ':''}${item.name}`:item.lines.join(' / ');groups[g].push({label,name:item.name});}
  $('#shopping').innerHTML=Object.entries(groups).filter(x=>x[1].length).map(([g,items])=>`<div class="group">${g}</div>${items.map(i=>`<label class="shopitem"><input type="checkbox"><div class="shopline"><span>${esc(i.label)}</span><a class="tesco-link" href="https://www.tesco.com/groceries/en-GB/search?query=${encodeURIComponent(i.name)}" target="_blank" rel="noopener">Tesco search</a></div></label>`).join('')}`).join('')||'<p class="muted">Import a weekly plan to build your list.</p>';
 }
 $('#copyList').onclick=()=>{let lines=$$('#shopping .shopitem .shopline span').map(x=>x.textContent.trim());if(lines.length)navigator.clipboard.writeText(lines.join('\n')).then(()=>$('#copyList').textContent='Copied!')};
 function query(){return $('#query').value.trim()||'easy exciting vegan dinner recipes'}function online(){window.open('https://www.google.com/search?q='+encodeURIComponent(query()+' vegan recipes'),'_blank','noopener')}$('#webSearch').onclick=online;$('#query').onkeydown=e=>{if(e.key==='Enter')online()};$('#aiSearch').onclick=()=>{let p=`Create an original, genuinely tasty vegan recipe based on: ${query()}. Use UK ingredients, exact quantities for 4 servings, prep and cooking times, and beginner-friendly numbered steps. Add timer durations in steps where useful. Finish with valid JSON only in this format: {"meals":[{"day":"New recipe","recipe":{"title":"...","servings":4,"time":"...","description":"...","category":"...","ingredients":["..."],"steps":["..."]}}]}. No markdown fences.`;window.open('https://chatgpt.com/?q='+encodeURIComponent(p),'_blank','noopener')};
-window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;$('#install').hidden=false});$('#install').onclick=async()=>{if(installPrompt){installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;$('#install').hidden=true}};if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));render();
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;$('#install').hidden=false});$('#install').onclick=async()=>{if(installPrompt){installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;$('#install').hidden=true}};if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));render();loadRecipeBank().then(()=>syncWeeklyPlan(false));

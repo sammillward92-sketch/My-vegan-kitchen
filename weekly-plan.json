@@ -1,0 +1,252 @@
+{
+  "weekId": "2026-12-09",
+  "generatedAt": "2026-12-09T17:40:02.322848+00:00",
+  "source": "My Vegan Kitchen free rotating recipe bank",
+  "meals": [
+    {
+      "day": "Monday",
+      "recipe": {
+        "title": "Harissa Aubergine and Butter Bean Traybake",
+        "servings": 4,
+        "time": "40 minutes",
+        "description": "Soft roasted aubergine and butter beans in a smoky harissa tomato sauce, finished with lemony vegan yoghurt.",
+        "category": "Mediterranean",
+        "ingredients": [
+          "2 aubergines, cut into chunks",
+          "2 x 400g tins butter beans, drained",
+          "1 red onion, cut into wedges",
+          "400g tin chopped tomatoes",
+          "2 tbsp harissa paste",
+          "2 tbsp olive oil",
+          "1 tsp ground cumin",
+          "1 tsp smoked paprika",
+          "150g vegan yoghurt",
+          "1 lemon",
+          "2 tbsp fresh parsley, chopped",
+          "Salt and black pepper"
+        ],
+        "steps": [
+          "Heat the oven to 210°C fan.",
+          "Place the aubergine and red onion in a large roasting tin.",
+          "Mix the olive oil, harissa, cumin and smoked paprika, then toss through the vegetables.",
+          "Roast for 20 minutes until the aubergine begins to soften (20 min).",
+          "Stir in the chopped tomatoes and drained butter beans.",
+          "Return the tray to the oven for 15 minutes until bubbling and tender (15 min).",
+          "Mix the vegan yoghurt with the zest and juice of half the lemon.",
+          "Season the traybake with salt and pepper.",
+          "Scatter over parsley and serve with lemon yoghurt."
+        ]
+      }
+    },
+    {
+      "day": "Tuesday",
+      "recipe": {
+        "title": "Cajun Sweet Potato and Black Bean Rice Skillet",
+        "servings": 4,
+        "time": "35 minutes",
+        "description": "A one-pan smoky Cajun rice dish with sweet potato, black beans, peppers and a squeeze of lime.",
+        "category": "One Pot",
+        "ingredients": [
+          "250g long-grain rice",
+          "1 large sweet potato, peeled and diced small",
+          "1 x 400g tin black beans, drained",
+          "1 red pepper, diced",
+          "1 onion, diced",
+          "2 garlic cloves, minced",
+          "600ml vegetable stock",
+          "1 tbsp Cajun seasoning",
+          "1 tbsp tomato purée",
+          "1 tbsp olive oil",
+          "1 lime",
+          "Salt and black pepper"
+        ],
+        "steps": [
+          "Heat the olive oil in a large lidded frying pan or saucepan.",
+          "Add the onion, pepper and sweet potato and cook for 6 minutes.",
+          "Stir in the garlic, Cajun seasoning and tomato purée for 1 minute.",
+          "Add the rice and stir until coated in the spices.",
+          "Pour in the vegetable stock and bring to a boil.",
+          "Cover, reduce the heat to low and cook for 15 minutes without stirring (15 min).",
+          "Stir in the black beans, cover again and cook for 5 minutes (5 min).",
+          "Turn off the heat and leave covered for 5 minutes.",
+          "Fluff with a fork, squeeze over lime juice and season to taste."
+        ]
+      }
+    },
+    {
+      "day": "Wednesday",
+      "recipe": {
+        "title": "Sweet Chilli Tempeh and Crunchy Slaw Wraps",
+        "servings": 4,
+        "time": "30 minutes",
+        "description": "Crispy tempeh glazed with sweet chilli and lime, tucked into wraps with a fresh crunchy slaw.",
+        "category": "Wraps",
+        "ingredients": [
+          "400g tempeh",
+          "8 medium tortilla wraps",
+          "3 tbsp cornflour",
+          "2 tbsp vegetable oil",
+          "4 tbsp sweet chilli sauce",
+          "1 tbsp soy sauce",
+          "1 lime",
+          "150g white cabbage, shredded",
+          "1 carrot, grated",
+          "2 spring onions, sliced",
+          "100g vegan mayonnaise"
+        ],
+        "steps": [
+          "Cut the tempeh into thin bite-sized strips.",
+          "Toss the tempeh with cornflour until lightly coated.",
+          "Heat the vegetable oil in a frying pan over medium-high heat.",
+          "Fry the tempeh for 6–8 minutes, turning until golden and crisp (8 min).",
+          "Mix the sweet chilli sauce, soy sauce and juice of half the lime.",
+          "Pour the sauce over the tempeh and toss for 1 minute until sticky.",
+          "Mix the cabbage, carrot and spring onions with vegan mayonnaise and the remaining lime juice.",
+          "Warm the tortilla wraps in a dry pan for 20 seconds per side.",
+          "Fill the wraps with slaw and sticky tempeh, then serve."
+        ]
+      }
+    },
+    {
+      "day": "Thursday",
+      "recipe": {
+        "title": "Creamy Roasted Garlic and Mushroom Pie",
+        "servings": 4,
+        "time": "55 minutes",
+        "description": "A rich mushroom and leek filling in a creamy mustard sauce, topped with golden puff pastry.",
+        "category": "Comfort Food",
+        "ingredients": [
+          "500g chestnut mushrooms, sliced",
+          "1 leek, sliced",
+          "2 garlic bulbs",
+          "1 tbsp olive oil",
+          "1 tbsp plain flour",
+          "250ml vegetable stock",
+          "150ml oat cream",
+          "1 tsp Dijon mustard",
+          "1 tsp dried thyme",
+          "320g ready-rolled vegan puff pastry",
+          "1 tbsp plant milk",
+          "Salt and black pepper"
+        ],
+        "steps": [
+          "Heat the oven to 200°C fan.",
+          "Cut the tops from the garlic bulbs, drizzle with a little oil, wrap in foil and roast for 25 minutes (25 min).",
+          "Heat the remaining oil in a frying pan and cook the mushrooms for 7 minutes until browned.",
+          "Add the leek and thyme and cook for 4 minutes.",
+          "Squeeze the soft roasted garlic cloves into the pan and stir.",
+          "Sprinkle over the flour and stir for 1 minute.",
+          "Gradually add the stock, then stir in oat cream and Dijon mustard.",
+          "Simmer for 3 minutes until thickened, then season and transfer to a pie dish.",
+          "Lay the pastry over the filling, trim the edges and cut a small steam hole.",
+          "Brush with plant milk and bake for 20–25 minutes until puffed and golden (25 min)."
+        ]
+      }
+    },
+    {
+      "day": "Friday",
+      "recipe": {
+        "title": "Creamy Spinach and Butter Bean Gnocchi",
+        "servings": 4,
+        "time": "25 minutes",
+        "description": "Pillowy gnocchi in a creamy garlic and spinach sauce with butter beans for extra substance.",
+        "category": "Pasta",
+        "ingredients": [
+          "500g vegan potato gnocchi",
+          "1 x 400g tin butter beans, drained",
+          "150g fresh spinach",
+          "1 small onion, diced",
+          "3 garlic cloves, minced",
+          "200ml oat cream",
+          "150ml vegetable stock",
+          "2 tbsp nutritional yeast",
+          "1 tbsp olive oil",
+          "1 tsp dried oregano",
+          "Salt and black pepper"
+        ],
+        "steps": [
+          "Heat the olive oil in a large frying pan over medium heat.",
+          "Add the onion and cook for 4 minutes until soft.",
+          "Add the garlic and oregano and stir for 30 seconds.",
+          "Pour in the vegetable stock and oat cream.",
+          "Stir in the nutritional yeast and drained butter beans.",
+          "Add the gnocchi and simmer gently for 5–7 minutes, stirring often, until tender (7 min).",
+          "Stir in the spinach until wilted.",
+          "Season with salt and black pepper.",
+          "Serve immediately while the sauce is creamy."
+        ]
+      }
+    },
+    {
+      "day": "Saturday",
+      "recipe": {
+        "title": "Roasted Carrot, Red Lentil and Coconut Soup",
+        "servings": 4,
+        "time": "35 minutes",
+        "description": "Naturally sweet roasted carrots blended with red lentils, coconut milk and warming ginger.",
+        "category": "Soup",
+        "ingredients": [
+          "700g carrots, peeled and chopped",
+          "200g red split lentils, rinsed",
+          "1 onion, cut into wedges",
+          "2 garlic cloves",
+          "1 tbsp fresh ginger, grated",
+          "400ml tin coconut milk",
+          "800ml vegetable stock",
+          "1 tbsp olive oil",
+          "1 tsp ground cumin",
+          "1 lime",
+          "Salt and black pepper"
+        ],
+        "steps": [
+          "Heat the oven to 210°C fan.",
+          "Toss the carrots and onion with olive oil and roast for 20 minutes until tender (20 min).",
+          "Place the lentils, garlic, ginger, cumin and vegetable stock in a large saucepan.",
+          "Bring to the boil and simmer for 15 minutes until the lentils are soft (15 min).",
+          "Add the roasted carrots and onion to the saucepan.",
+          "Pour in the coconut milk.",
+          "Blend carefully until smooth, adding a splash of water if too thick.",
+          "Warm gently for 2 minutes.",
+          "Add lime juice, season with salt and pepper and serve."
+        ]
+      }
+    },
+    {
+      "day": "Sunday",
+      "recipe": {
+        "title": "Mexican Three-Bean Chilli",
+        "servings": 4,
+        "time": "40 minutes",
+        "description": "A rich, smoky chilli packed with three kinds of beans, peppers and tomatoes. Great with rice, jacket potatoes or nachos.",
+        "category": "Mexican",
+        "ingredients": [
+          "1 x 400g tin kidney beans, drained",
+          "1 x 400g tin black beans, drained",
+          "1 x 400g tin cannellini beans, drained",
+          "1 onion, diced",
+          "1 red pepper, diced",
+          "2 garlic cloves, minced",
+          "400g tin chopped tomatoes",
+          "2 tbsp tomato purée",
+          "300ml vegetable stock",
+          "2 tsp smoked paprika",
+          "1 tsp ground cumin",
+          "1 tbsp olive oil",
+          "1 lime",
+          "Salt and black pepper"
+        ],
+        "steps": [
+          "Heat the olive oil in a large saucepan over medium heat.",
+          "Add the onion and pepper and cook for 6 minutes until softened.",
+          "Add the garlic, smoked paprika and cumin and stir for 1 minute.",
+          "Stir in the tomato purée.",
+          "Add the chopped tomatoes, vegetable stock and all three drained beans.",
+          "Bring to a gentle boil, then simmer uncovered for 25 minutes, stirring occasionally (25 min).",
+          "Mash a few beans with the back of a spoon to thicken the chilli.",
+          "Squeeze in the lime juice and season with salt and pepper.",
+          "Serve with rice, jacket potatoes or tortilla chips."
+        ]
+      }
+    }
+  ]
+}
