@@ -1,19 +1,10 @@
-MY VEGAN KITCHEN — VERSION 4.8 PATCH
+My Vegan Kitchen — Version 4.9 update
 
-WHAT'S NEW
-- The app now calculates packs required automatically from the shortfall and pack size. The user can adjust pack size (for example, 3 limes per pack), but can no longer manually enter a number of packs.
-- Example: 2 limes needed and pack size set to 3 automatically means 1 pack to buy; confirming the purchase adds all 3 limes to Already In.
-- Shopping list pack labels now describe the contents of each pack more clearly.
-- Dried herbs and spices measured in teaspoons/tablespoons are converted to estimated grams for shopping and stock tracking, rather than being shown as ml. Existing ml-based stock entries for recognised herbs and spices are migrated to grams automatically.
-- Fresh coriander, parsley, basil, mint and dill measured by spoon are also estimated in grams.
-- Conversion factors are practical kitchen estimates; actual product weights vary by grind, brand and how tightly a spoon is filled.
+Changes:
+- Renamed the stock section throughout the app from “Already In” to “Inventory”. Your existing inventory data is preserved; the local storage key and data structure are unchanged.
+- Improved the shopping pack summary spacing so “Packs required: 2” is clearly readable.
+- Retains Version 4.8 automatic pack calculations, ingredient unit handling, shopping checklist, purchase confirmation, weekly planning and recipe bank.
+- Marking a planned meal as cooked deducts its recipe quantities from Inventory once. If recorded stock is insufficient, the app asks for confirmation and deducts only the available recorded amount.
 
-INSTALL / UPDATE
-1. Extract this ZIP.
-2. Upload the three files in this ZIP to the root of your existing GitHub Pages repository, replacing files with the same names: app.js, sw.js, README.txt.
-3. Commit the changes to the main branch.
-4. Fully close and reopen My Vegan Kitchen, or open the website in Chrome and reload it. Do not clear site data.
-
-IMPORTANT
-- Keep all other app files, styles.css, manifest.json, recipe-bank.json and icon files unchanged.
-- Existing recipes, favourites, weekly plan, shopping ticks and stock are preserved. Recognised herb/spice stock quantities previously stored in ml are converted to estimated grams automatically.
+Install:
+Upload index.html, app.js, sw.js and README.txt to the root of your existing GitHub repository, replacing those files, then commit to main. Keep styles.css, recipe-bank.json, manifest.json and icons unchanged. Do not clear browser storage or uninstall the app.
