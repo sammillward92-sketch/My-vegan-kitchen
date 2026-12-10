@@ -42,3 +42,10 @@ Budget optimisation now requires the researcher to calculate the shopping shortf
 
 DATA SAFETY
 This update retains the existing myVeganKitchen_v1 localStorage key. Existing recipes, Inventory, weekly plans, favourites, shopping selections, leftovers and saved research remain intact. The optional postcode is stored locally only; it is never sent automatically. It is included only in the prompt you explicitly copy and paste into ChatGPT. Do not clear browser storage or uninstall the app.
+
+
+Version 4.18 – Respect selected supermarkets in price research
+The weekly prompt now builds its supermarket branch list, loyalty schemes, price-research JSON example and basket-comparison instructions dynamically from the boxes actually ticked when the prompt is generated. Unselected supermarkets are not named in the research instructions or output example, and the prompt explicitly forbids searching or including them. If no supermarket is selected, the prompt instructs ChatGPT to omit priceResearch entirely and perform no supermarket price search. The planner's helper text now makes clear that only ticked stores are included.
+
+DATA SAFETY
+This update retains the existing myVeganKitchen_v1 localStorage key. Existing recipes, Inventory, weekly plans, favourites, shopping selections, leftovers, postcode and saved research remain intact. No reset or reinstall is required.
