@@ -1,12 +1,14 @@
-My Vegan Kitchen — Version 4.11 update
+MY VEGAN KITCHEN — VERSION 4.12 PATCH
 
-Changes:
-- Adds a Saved leftovers section to the weekly planner.
-- When you mark a planned meal as cooked, the app asks how many portions you saved (0 to the recipe's stated yield). Saved portions are tracked separately from uncooked Inventory.
-- Tap Use 1 as you eat a saved portion, or remove the leftover entry when it is finished.
-- Recipe pages now have a Portions selector. Ingredient quantities scale automatically, with 4 portions selected by default. The saved recipe itself is not changed.
-- Shopping-list calculation checked: it combines ingredients for all uncooked planned meals, subtracts matching quantities already in Inventory, and only shows the remaining shortfall. Confirmed purchases are added back to Inventory.
-- Keeps the existing localStorage key and existing saved recipes, inventory, weekly plans, favourites and shopping data. No reset or data migration is performed.
+Included files: app.js, index.html, sw.js, README.txt
 
-Install:
-Upload app.js, index.html, sw.js and README.txt to the root of your existing GitHub repository, replacing those files, then commit to main. Keep styles.css, recipe-bank.json, manifest.json, icons and all other files unchanged. Do not clear browser storage or uninstall the app.
+NEW IN 4.12
+1. Cook Along now offers a Keep screen awake toggle. It uses the browser Screen Wake Lock API where supported and releases the lock when Cook Along closes or finishes. Android/browser restrictions may still prevent it in some circumstances.
+2. Prepare ingredients first opens a scaled ingredient checklist for the selected portion count. Tick off ingredients as you measure, wash, peel and chop them, then start Cook Along when ready.
+3. Weekly meal prompts now use the entered weekly shopping budget to adjust how strongly Inventory influences the meal choices. A tight budget gives Inventory greater priority; a comfortable or unset budget prioritises variety and new discoveries. Inventory never dictates every meal.
+
+INSTALL
+Upload and replace app.js, index.html and sw.js in the root of your GitHub Pages repository. README.txt is for reference and does not need to be uploaded. Commit the changes to main.
+
+DATA SAFETY
+This update keeps the existing localStorage key myVeganKitchen_v1 and does not clear or migrate your saved recipes, weekly plan, Inventory, favourites or leftovers. Do not clear browser storage or uninstall the app.
