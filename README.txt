@@ -24,3 +24,10 @@ The weekly meal prompt now targets only the user's selected regular branches: As
 
 DATA SAFETY
 This update retains the existing myVeganKitchen_v1 localStorage key. Existing recipes, Inventory, weekly plans, favourites, shopping selections and other saved data are not cleared.
+
+
+Version 4.16 – Evidence-based supermarket price verification
+The weekly prompt now requires the researcher to open current official retailer product pages and provide direct product links and item-level evidence notes. It distinguishes local online prices confirmed with the relevant Isle of Wight area/store from national online prices where local pricing or availability could not be confirmed, and from fully unverified items. National-only and unverified prices must not be included in local basket totals. A full local basket total must be null if any required item lacks local verification; a separately labelled subtotal may show only confirmed lines. The price display now shows each item's verification status and evidence note. This deliberately favours honest incomplete results over plausible but unsupported prices.
+
+DATA SAFETY
+This update retains the existing myVeganKitchen_v1 localStorage key. Existing recipes, Inventory, weekly plans, favourites, shopping selections and other saved data are not cleared.
