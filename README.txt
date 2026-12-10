@@ -13,3 +13,7 @@ Upload and replace app.js, index.html and sw.js in the root of your GitHub Pages
 
 DATA SAFETY
 This update keeps the existing localStorage key myVeganKitchen_v1 and does not clear or migrate your saved recipes, weekly plan, Inventory, favourites or leftovers. Do not clear browser storage or uninstall the app.
+
+
+Version 4.14 – Multiple kitchen timers
+Cook Along now supports multiple independent timers at once. Start the suggested timer for a timed recipe step, or add named timers such as rice, vegetables and tofu with your own durations. Timers continue while you move between recipe steps, show separate countdowns, vibrate when finished where Android/browser support is available, and can be removed individually. Existing recipes, inventory and settings remain stored under the same myVeganKitchen_v1 localStorage key.
