@@ -49,3 +49,12 @@ The weekly prompt now builds its supermarket branch list, loyalty schemes, price
 
 DATA SAFETY
 This update retains the existing myVeganKitchen_v1 localStorage key. Existing recipes, Inventory, weekly plans, favourites, shopping selections, leftovers, postcode and saved research remain intact. No reset or reinstall is required.
+
+
+Version 4.19 – Fallback market-reference estimates for missing supermarket prices
+For any shopping-list item without a locally verified price at a selected store, the weekly research prompt now searches other UK grocery retailers for current exact or genuinely equivalent vegan products. These other retailers are reference sources only: they are not added as shopping choices or to the selected-store results. The prompt aims for at least three independent comparable sources, normalises prices by weight/volume/item before calculating an arithmetic mean, records retailer/product/pack size/price/date/source URL, and labels confidence based on source count and match quality. Loyalty-only and promotional prices are excluded from the ordinary reference average.
+
+Confirmed selected-store totals remain separate and are never filled with fallback estimates. Each selected store can additionally show a clearly labelled budget planning estimate combining verified local lines with sourced fallback estimates for missing lines. This is not a checkout quote; it helps estimate the likely shopping budget while preserving the distinction between confirmed and estimated prices. Items with no defensible source remain unpriced. The price display shows fallback estimate, source count, confidence and links to the reference sources.
+
+DATA SAFETY
+This update retains the existing myVeganKitchen_v1 localStorage key. Existing recipes, Inventory, weekly plans, favourites, shopping selections, leftovers, postcode and saved research remain intact. No reset or reinstall is required.
