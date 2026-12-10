@@ -58,3 +58,12 @@ Confirmed selected-store totals remain separate and are never filled with fallba
 
 DATA SAFETY
 This update retains the existing myVeganKitchen_v1 localStorage key. Existing recipes, Inventory, weekly plans, favourites, shopping selections, leftovers, postcode and saved research remain intact. No reset or reinstall is required.
+
+
+VERSION 4.20 — EVERY-ITEM BUDGET ESTIMATES
+- Selected-store prices remain first priority and only locally confirmed prices enter confirmed totals.
+- Missing prices now trigger wider UK product-price comparison research using MyGroceryPal, HelloSupermarket, Trolley and other retailer product pages.
+- If product-level prices cannot be found, the prompt directs research to the ONS Shopping Prices Comparison Tool and its average-price data for the closest matching grocery category.
+- If no direct source is available, a cautious modelled proxy is required so the user still receives a numeric budget estimate; it must be labelled very low confidence and not represented as a verified store price.
+- The price display shows the estimate in the item price column instead of simply saying Unverified. Confirmed store totals remain separate from estimated planning totals.
+- Selected-store filtering and existing localStorage key myVeganKitchen_v1 are unchanged.
