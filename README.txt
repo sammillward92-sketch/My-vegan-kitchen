@@ -17,3 +17,10 @@ This update keeps the existing localStorage key myVeganKitchen_v1 and does not c
 
 Version 4.14 – Multiple kitchen timers
 Cook Along now supports multiple independent timers at once. Start the suggested timer for a timed recipe step, or add named timers such as rice, vegetables and tofu with your own durations. Timers continue while you move between recipe steps, show separate countdowns, vibrate when finished where Android/browser support is available, and can be removed individually. Existing recipes, inventory and settings remain stored under the same myVeganKitchen_v1 localStorage key.
+
+
+Version 4.15 – Isle of Wight supermarket and loyalty-price research
+The weekly meal prompt now targets only the user's selected regular branches: Asda Newport, Morrisons Newport and Sainsbury's Newport (Isle of Wight), plus Tesco Extra Ryde (Isle of Wight). The store picker labels show the branch and loyalty scheme. The prompt asks the researcher to check official local/online listings and distinguish standard prices from Asda Rewards, Morrisons More, Nectar and Clubcard prices. It separates immediate member discounts from points, rewards, multibuys and personalised vouchers, and asks for standard and loyalty basket totals plus item-level comparisons where verifiable. It explicitly forbids guessing local stock, prices, URLs or postcode-dependent availability. The price display shows standard and loyalty totals and item comparisons when supplied by the imported research.
+
+DATA SAFETY
+This update retains the existing myVeganKitchen_v1 localStorage key. Existing recipes, Inventory, weekly plans, favourites, shopping selections and other saved data are not cleared.
