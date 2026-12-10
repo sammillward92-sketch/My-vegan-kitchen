@@ -31,3 +31,14 @@ The weekly prompt now requires the researcher to open current official retailer 
 
 DATA SAFETY
 This update retains the existing myVeganKitchen_v1 localStorage key. Existing recipes, Inventory, weekly plans, favourites, shopping selections and other saved data are not cleared.
+
+
+Version 4.17 – More accurate local supermarket pricing and budget optimisation
+The weekly prompt now includes an optional delivery postcode field and a shopping-method preference (compare online/in-store, mainly online, or mainly in-store). The postcode is saved locally in the existing app data under pricePrefs and inserted into the copied prompt only when supplied; it is not displayed in the price research results. The user can leave it blank.
+
+Price research is more rigorous: it distinguishes local online, local in-store, national-only and unverified prices; requires official product-page evidence, current checked dates, fulfilment type and availability; checks pack size, unit price, vegan suitability, loyalty eligibility, offer limits/expiry and delivery charges; and forbids national or unverified prices from local basket totals. It compares complete single-store baskets with an optional split basket, while keeping delivery/service fees separate unless verified.
+
+Budget optimisation now requires the researcher to calculate the shopping shortfall after exact Inventory deductions, price the proposed meals, and revise the menu toward the budget if the complete locally verified basket is too expensive. It must never claim the budget is met when prices are incomplete; it reports not_confirmable instead. It prioritises economical equivalent vegan products, suitable seasonal ingredients and sensible ingredient reuse without sacrificing meal variety.
+
+DATA SAFETY
+This update retains the existing myVeganKitchen_v1 localStorage key. Existing recipes, Inventory, weekly plans, favourites, shopping selections, leftovers and saved research remain intact. The optional postcode is stored locally only; it is never sent automatically. It is included only in the prompt you explicitly copy and paste into ChatGPT. Do not clear browser storage or uninstall the app.
