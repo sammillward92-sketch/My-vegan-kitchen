@@ -1,6 +1,6 @@
-MY VEGAN KITCHEN — VERSION 4.21 PATCH
+MY VEGAN KITCHEN — VERSION 4.22 PATCH
 
-Included files: app.js, index.html, sw.js, README.txt
+Included files: app.js, index.html, styles.css, sw.js, README.txt
 
 NEW IN 4.13
 1. Cook Along now offers a Keep screen awake toggle. It uses the browser Screen Wake Lock API where supported and releases the lock when Cook Along closes or finishes. Android/browser restrictions may still prevent it in some circumstances.
@@ -9,7 +9,7 @@ NEW IN 4.13
 4. Preparation mode now shows a specific advance-preparation instruction beside each ingredient (for example, peel and grate, finely dice, slice, drain and rinse). New weekly prompts request a matching ingredientPrep entry for every ingredient. Older recipes without these details remain usable and show a note to check the recipe steps.
 
 INSTALL
-Upload and replace app.js, index.html and sw.js in the root of your GitHub Pages repository. README.txt is for reference and does not need to be uploaded. Commit the changes to main.
+Upload and replace app.js, index.html, styles.css and sw.js in the root of your GitHub Pages repository. README.txt is for reference and does not need to be uploaded. Commit the changes to main.
 
 DATA SAFETY
 This update keeps the existing localStorage key myVeganKitchen_v1 and does not clear or migrate your saved recipes, weekly plan, Inventory, favourites or leftovers. Do not clear browser storage or uninstall the app.
@@ -75,3 +75,7 @@ VERSION 4.21 — BREAKFAST, LUNCH AND DINNER PLANNING
 - The JSON import accepts mealType and retains compatibility with older weekday-based plans, treating legacy weekday entries as dinners.
 - Breakfast, lunch and dinner ingredients all use the existing combined shopping list, Inventory deductions, purchase confirmation, price research, cook-along, preparation checklist, timers, favourites and replacement features.
 - The existing myVeganKitchen_v1 localStorage key and stored recipes/Inventory are preserved. Do not clear browser storage or uninstall the app.
+
+
+Version 4.22 – Per-meal portion settings
+The weekly plan prompt now lets you choose separate default portion counts for breakfasts, lunches and dinners (defaulting to 2, 2 and 4). Imported meals keep their portion count individually. Each meal in the weekly plan also has its own portion selector, so you can change one meal without changing the others. The combined shopping list scales every ingredient to that meal's selected portions before subtracting Inventory. Mark Cooked also deducts the scaled quantities and limits leftover portions to the selected meal size. Opening a meal from the weekly plan starts its ingredient view at that meal's selected portion count. Existing saved plans without a portion setting continue to use the recipe's serving count. The existing myVeganKitchen_v1 storage key is unchanged.
