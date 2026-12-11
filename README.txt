@@ -1,4 +1,4 @@
-MY VEGAN KITCHEN — VERSION 4.22 PATCH
+MY VEGAN KITCHEN — VERSION 4.23 PATCH
 
 Included files: app.js, index.html, styles.css, sw.js, README.txt
 
@@ -79,3 +79,10 @@ VERSION 4.21 — BREAKFAST, LUNCH AND DINNER PLANNING
 
 Version 4.22 – Per-meal portion settings
 The weekly plan prompt now lets you choose separate default portion counts for breakfasts, lunches and dinners (defaulting to 2, 2 and 4). Imported meals keep their portion count individually. Each meal in the weekly plan also has its own portion selector, so you can change one meal without changing the others. The combined shopping list scales every ingredient to that meal's selected portions before subtracting Inventory. Mark Cooked also deducts the scaled quantities and limits leftover portions to the selected meal size. Opening a meal from the weekly plan starts its ingredient view at that meal's selected portion count. Existing saved plans without a portion setting continue to use the recipe's serving count. The existing myVeganKitchen_v1 storage key is unchanged.
+
+
+VERSION 4.23 — MEAL PLAN TIDY-UP
+- Breakfast, lunch and dinner counts are now grouped with their portions-per-meal setting in the prompt form.
+- The weekly plan is split into collapsible Breakfast, Lunch and Dinner sections; each section remembers whether it was open or collapsed while the plan refreshes.
+- Each planned meal now has a Remove button. Removing an uncooked meal immediately recalculates the combined shopping list and clears stale price research/checkmarks. Removing an already-cooked meal warns that consumed stock is not restored; saved leftovers remain available.
+- The removed recipe stays in the cookbook.
