@@ -1,4 +1,4 @@
-MY VEGAN KITCHEN — VERSION 4.13 PATCH
+MY VEGAN KITCHEN — VERSION 4.21 PATCH
 
 Included files: app.js, index.html, sw.js, README.txt
 
@@ -67,3 +67,11 @@ VERSION 4.20 — EVERY-ITEM BUDGET ESTIMATES
 - If no direct source is available, a cautious modelled proxy is required so the user still receives a numeric budget estimate; it must be labelled very low confidence and not represented as a verified store price.
 - The price display shows the estimate in the item price column instead of simply saying Unverified. Confirmed store totals remain separate from estimated planning totals.
 - Selected-store filtering and existing localStorage key myVeganKitchen_v1 are unchanged.
+
+
+VERSION 4.21 — BREAKFAST, LUNCH AND DINNER PLANNING
+- The weekly prompt form now has independent breakfast, lunch and dinner counts. Each can be zero; at least one meal is required.
+- Meal plans are no longer assigned to weekdays. Imported meals are labelled Breakfast, Lunch or Dinner in an unscheduled list.
+- The JSON import accepts mealType and retains compatibility with older weekday-based plans, treating legacy weekday entries as dinners.
+- Breakfast, lunch and dinner ingredients all use the existing combined shopping list, Inventory deductions, purchase confirmation, price research, cook-along, preparation checklist, timers, favourites and replacement features.
+- The existing myVeganKitchen_v1 localStorage key and stored recipes/Inventory are preserved. Do not clear browser storage or uninstall the app.
