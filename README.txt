@@ -1,3 +1,13 @@
+MY VEGAN KITCHEN — VERSION 4.24 PATCH
+
+VERSION 4.24 — PREPARATION QUANTITY ADJUSTMENTS
+- The Prepare Ingredients checklist now lets you edit the quantity for each ingredient with a recognised numeric amount.
+- For a meal opened from the weekly plan, adjusted quantities are saved against that individual meal slot.
+- The combined shopping list uses saved adjusted quantities for planned, not-yet-cooked meals.
+- Marking a meal cooked deducts the adjusted quantities from Inventory rather than the original recipe quantities.
+- Unrecognised/free-text ingredient quantities remain visible but cannot be numerically adjusted.
+- Existing local storage key and saved data are preserved.
+
 MY VEGAN KITCHEN — VERSION 4.23 PATCH
 
 Included files: app.js, index.html, styles.css, sw.js, README.txt
