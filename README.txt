@@ -1,3 +1,18 @@
+MY VEGAN KITCHEN — VERSION 4.25 PATCH
+
+VERSION 4.25 — ADJUST PLANNED RECIPES
+- Each uncooked planned meal now has an Adjust recipe button.
+- The adjustment form creates a ChatGPT prompt containing the selected recipe, its current planned portions, and any saved preparation-quantity overrides.
+- The prompt requests one adjusted recipe in a targeted JSON format, rather than a new weekly plan.
+- Importing the adjustment replaces only the targeted meal slot, preserves its portion count and leaves other planned meals untouched.
+- The adjusted recipe is saved as a separate recipe, so other uses of the original recipe are not changed.
+- The app clears that slot's old preparation overrides and recalculates the combined shopping list against current Inventory. Price research and shopping ticks are reset because quantities may have changed.
+- Adjustments are disabled after a meal is marked cooked, preventing an already-made Inventory deduction from being silently changed.
+- Existing local storage key myVeganKitchen_v1 and all saved data are preserved.
+
+INSTALL
+Replace app.js, index.html, styles.css and sw.js in the repository root. README.txt is for reference only. Commit to main.
+
 MY VEGAN KITCHEN — VERSION 4.24 PATCH
 
 VERSION 4.24 — PREPARATION QUANTITY ADJUSTMENTS
