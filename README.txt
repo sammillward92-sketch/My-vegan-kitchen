@@ -1,3 +1,21 @@
+MY VEGAN KITCHEN — VERSION 5.0.0
+
+VERSION 5.0.0 — RECIPE INTELLIGENCE FOUNDATION
+- Recipe adjustment prompts now use a structured recipe-engineering brief covering complete substitutions, sauce balance, moisture, ingredient behaviour, cooking order/timings, UK quantities and a final consistency check.
+- Targeted adjustment imports validate the selected planner slot, meal type, portions, ingredient list, method and ingredient-preparation list before changing anything.
+- Each adjusted recipe is saved as a personal version in a recipe family. The original recipe remains available and unchanged.
+- Recipe details show the version history. An older version can be viewed or applied to the currently selected uncooked planner meal. Applying a version recalculates shopping needs and clears stale shopping ticks and price research.
+- Added full JSON backup and restore for recipes, meal plan, Inventory, favourites, shopping settings, cooked history and leftovers. Restore requires confirmation because it replaces the current on-device data.
+- Kept the existing localStorage key myVeganKitchen_v1 so existing installations retain their data.
+- Updated the service-worker cache name to v5.0.0 so installed PWAs fetch the new build.
+
+IMPORTANT LIMITATION
+- Recipe intelligence remains ChatGPT-assisted: the app creates a detailed prompt, ChatGPT returns the adapted recipe JSON, and the app validates and imports it. The app does not run an AI model locally or silently research recipes in the background.
+- Shopping list and Inventory continue to use the app's existing ingredient quantity parser. Ingredients with free-text or unsupported units may still need manual review.
+
+INSTALL
+Replace app.js, index.html, styles.css and sw.js in the repository root. Keep recipe-bank.json, manifest.json, icons, weekly-plan.json and recipe-history.json unless you have separately changed them. Commit to main.
+
 MY VEGAN KITCHEN — VERSION 4.25 PATCH
 
 VERSION 4.25 — ADJUST PLANNED RECIPES
