@@ -129,3 +129,22 @@ VERSION 4.23 — MEAL PLAN TIDY-UP
 - The weekly plan is split into collapsible Breakfast, Lunch and Dinner sections; each section remembers whether it was open or collapsed while the plan refreshes.
 - Each planned meal now has a Remove button. Removing an uncooked meal immediately recalculates the combined shopping list and clears stale price research/checkmarks. Removing an already-cooked meal warns that consumed stock is not restored; saved leftovers remain available.
 - The removed recipe stays in the cookbook.
+
+
+VERSION 5.1.0 — INVENTORY 2.0
+- Inventory items can now have an optional low-stock alert threshold. Alerts appear when the recorded quantity reaches or falls below that threshold.
+- Low-stock thresholds can be added when stock is first recorded or changed later using Adjust. Existing items remain valid and simply have alerts switched off until a threshold is set.
+- Added a recent stock activity log for additions, confirmed shopping purchases, recipe-use deductions, manual quantity changes and removals. The latest 150 events are retained; the screen shows the latest 12.
+- Existing expiry-date reminders, partial quantities, shopping-list deductions, pack-size calculations and cooked-meal Inventory deductions remain in place.
+- The activity log is included in normal app data and backup/restore. The existing myVeganKitchen_v1 localStorage key is unchanged. Existing stock is not reset or rewritten.
+
+DATA SAFETY
+This release preserves existing recipes, Inventory, meal plans, favourites, recipe versions, leftovers and settings. It adds optional low-stock thresholds and an inventoryHistory array without changing existing stock quantities. Export a backup before upgrading as a sensible precaution; do not clear browser storage or uninstall the app.
+
+
+Version 5.1.1 — Adjust favourite recipes
+- Favourite recipe cards now include an Adjust recipe action.
+- Generates a ChatGPT prompt from the saved favourite and its current serving count.
+- Imports the result as a new favourited recipe version, preserving the original.
+- Favourite adjustments do not change planner meals, Inventory, shopping list, or shopping research.
+- Planner-based recipe adjustments continue to work as before.
